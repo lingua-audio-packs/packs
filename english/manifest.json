@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "app": "english-path",
+ "note": "synthetic Piper fallback voices (labelled in the app)",
+ "files": [
+  {
+   "name": "synth_uk.bin",
+   "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/synth_uk.bin",
+   "size": 28388795,
+   "sha256": "5029b3e92183c8baad342d503d76c5b8a577769ef63c6f3dc05cbe12c23bd09b"
+  },
+  {
+   "name": "synth_uk.idx",
+   "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/synth_uk.idx",
+   "size": 288595,
+   "sha256": "353e25f6f1df8323e54f7f11638d81cce6c622b58991f3ff8b87b1730ee80047"
+  },
+  {
+   "name": "synth_us.bin",
+   "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/synth_us.bin",
+   "size": 26575984,
+   "sha256": "af530aa4f4079f73e584624c5bcd28f2857551ad874e746adcf7d064826cd76f"
+  },
+  {
+   "name": "synth_us.idx",
+   "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/synth_us.idx",
+   "size": 287837,
+   "sha256": "357ec1dc7faf6685707ad73d1f80eecef4fd09d922900d9650f9cf49e6473a98"
+  }
+ ]
+}
