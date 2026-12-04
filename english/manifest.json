@@ -1,7 +1,7 @@
 {
- "version": 1,
+ "version": 2,
  "app": "english-path",
- "note": "synthetic Piper fallback voices (labelled in the app)",
+ "note": "synthetic Piper fallback voices (labelled in the app) + full course audio (human recordings); one tap, then offline",
  "files": [
   {
    "name": "synth_uk.bin",
@@ -26,6 +26,18 @@
    "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/synth_us.idx",
    "size": 287837,
    "sha256": "357ec1dc7faf6685707ad73d1f80eecef4fd09d922900d9650f9cf49e6473a98"
+  },
+  {
+   "name": "course.bin",
+   "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/course.bin",
+   "size": 49654445,
+   "sha256": "5fbd7e18aee99c8bc44ae7110ff37e4b8d89569d5c08114c94461fda6aeacaf6"
+  },
+  {
+   "name": "course.idx",
+   "url": "https://github.com/lingua-audio-packs/packs/releases/download/english-v1/course.idx",
+   "size": 1669,
+   "sha256": "1df1d8383df25a0a6b636b79722159059223d8b6272e35dbf2ccf3921af78524"
   }
  ]
 }
