@@ -1,0 +1,4463 @@
+{
+ "units": [
+  {
+   "n": 1,
+   "lv": "A2",
+   "t": "First sounds",
+   "ar": "أول الأصوات",
+   "goal": "تقرأ رموز IPA الأساسية وتفرّق بين الأصوات القصيرة والطويلة.",
+   "L": [
+    {
+     "k": "ipa"
+    },
+    {
+     "k": "sound",
+     "i": 4
+    },
+    {
+     "k": "sound",
+     "i": 5
+    },
+    {
+     "k": "sound",
+     "i": 6
+    },
+    {
+     "k": "sound",
+     "i": 12
+    },
+    {
+     "k": "dia",
+     "i": 0
+    },
+    {
+     "k": "text",
+     "i": 5
+    },
+    {
+     "k": "ldia",
+     "i": 12,
+     "L": "gendialogs"
+    },
+    {
+     "k": "phr",
+     "id": "clar"
+    },
+    {
+     "k": "phr",
+     "id": "alpha"
+    },
+    {
+     "k": "phr",
+     "id": "numbers"
+    },
+    {
+     "k": "phr",
+     "id": "dates"
+    },
+    {
+     "k": "phr",
+     "id": "greet"
+    },
+    {
+     "k": "phr",
+     "id": "class"
+    },
+    {
+     "k": "phr",
+     "id": "about"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "lv": "A2",
+   "t": "Your first conversations",
+   "ar": "أول محادثاتك",
+   "goal": "تطلب في مقهى، تسأل عن الطريق، وتبدأ حديثاً بسيطاً.",
+   "L": [
+    {
+     "k": "dia",
+     "i": 1
+    },
+    {
+     "k": "dia",
+     "i": 3
+    },
+    {
+     "k": "dia",
+     "i": 4
+    },
+    {
+     "k": "ldia",
+     "i": 8,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 9,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 13,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 14,
+     "L": "gendialogs"
+    },
+    {
+     "k": "text",
+     "i": 6
+    },
+    {
+     "k": "phr",
+     "id": "small"
+    },
+    {
+     "k": "idi",
+     "a": 0,
+     "b": 10
+    },
+    {
+     "k": "phr",
+     "id": "order"
+    },
+    {
+     "k": "phr",
+     "id": "direct"
+    },
+    {
+     "k": "phr",
+     "id": "shop"
+    },
+    {
+     "k": "phr",
+     "id": "travel"
+    },
+    {
+     "k": "phr",
+     "id": "intro"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "lv": "B1",
+   "t": "Hard sounds for Arabic speakers",
+   "ar": "الأصوات الصعبة علينا",
+   "goal": "تنطق th وp وv وng وr وh بوضوح وتفرّقها عن أصوات العربية.",
+   "L": [
+    {
+     "k": "sound",
+     "i": 0
+    },
+    {
+     "k": "sound",
+     "i": 1
+    },
+    {
+     "k": "sound",
+     "i": 2
+    },
+    {
+     "k": "sound",
+     "i": 3
+    },
+    {
+     "k": "sound",
+     "i": 7
+    },
+    {
+     "k": "sound",
+     "i": 8
+    },
+    {
+     "k": "sound",
+     "i": 9
+    },
+    {
+     "k": "sound",
+     "i": 10
+    },
+    {
+     "k": "sound",
+     "i": 13
+    },
+    {
+     "k": "sound",
+     "i": 14
+    },
+    {
+     "k": "sound",
+     "i": 15
+    },
+    {
+     "k": "phr",
+     "id": "tw_th"
+    },
+    {
+     "k": "phr",
+     "id": "tw_pb"
+    },
+    {
+     "k": "phr",
+     "id": "tw_rl"
+    },
+    {
+     "k": "phr",
+     "id": "tw_sh"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "lv": "B1",
+   "t": "Daily life English",
+   "ar": "إنكليزية الحياة اليومية",
+   "goal": "تتصرف في الطبيب والمطعم والفندق والبنك وتفهم نصاً قصيراً.",
+   "L": [
+    {
+     "k": "ldia",
+     "i": 0,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 1,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 2,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 3,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 4,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 5,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 0
+    },
+    {
+     "k": "ldia",
+     "i": 1
+    },
+    {
+     "k": "text",
+     "i": 0
+    },
+    {
+     "k": "text",
+     "i": 1
+    },
+    {
+     "k": "ldia",
+     "i": 16,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 17,
+     "L": "gendialogs"
+    },
+    {
+     "k": "text",
+     "i": 7
+    },
+    {
+     "k": "phr",
+     "id": "phone"
+    },
+    {
+     "k": "idi",
+     "a": 10,
+     "b": 30
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "lv": "B1",
+   "t": "Three accents",
+   "ar": "ثلاث لهجات",
+   "goal": "تسمع الفرق بين الأمريكي والبريطاني والأسترالي وتتدرب على الإيقاع.",
+   "L": [
+    {
+     "k": "acc",
+     "id": "us"
+    },
+    {
+     "k": "acc",
+     "id": "uk"
+    },
+    {
+     "k": "acc",
+     "id": "au"
+    },
+    {
+     "k": "compare"
+    },
+    {
+     "k": "sound",
+     "i": 11
+    },
+    {
+     "k": "sound",
+     "i": 16
+    },
+    {
+     "k": "sound",
+     "i": 17
+    },
+    {
+     "k": "sound",
+     "i": 18
+    },
+    {
+     "k": "sound",
+     "i": 19
+    },
+    {
+     "k": "text",
+     "i": 8
+    },
+    {
+     "k": "shadow"
+    },
+    {
+     "k": "phr",
+     "id": "usuk"
+    },
+    {
+     "k": "phr",
+     "id": "spell"
+    },
+    {
+     "k": "phr",
+     "id": "ausw"
+    },
+    {
+     "k": "phr",
+     "id": "usukg"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "lv": "B2",
+   "t": "Work and meetings",
+   "ar": "العمل والاجتماعات",
+   "goal": "تعبّر عن رأيك وتختلف بأدب وتفاوض وتفهم نصوصاً أطول.",
+   "L": [
+    {
+     "k": "dia",
+     "i": 2
+    },
+    {
+     "k": "ldia",
+     "i": 2
+    },
+    {
+     "k": "ldia",
+     "i": 3
+    },
+    {
+     "k": "ldia",
+     "i": 6,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 7,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 10,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 11,
+     "L": "gendialogs"
+    },
+    {
+     "k": "text",
+     "i": 2
+    },
+    {
+     "k": "text",
+     "i": 3
+    },
+    {
+     "k": "ldia",
+     "i": 15,
+     "L": "gendialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 18,
+     "L": "gendialogs"
+    },
+    {
+     "k": "text",
+     "i": 10
+    },
+    {
+     "k": "phr",
+     "id": "meet"
+    },
+    {
+     "k": "phr",
+     "id": "agree"
+    },
+    {
+     "k": "phr",
+     "id": "mail"
+    },
+    {
+     "k": "idi",
+     "a": 30,
+     "b": 60
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "lv": "B2",
+   "t": "Engineering English I",
+   "ar": "الإنكليزية الهندسية (1)",
+   "goal": "تحكي في اجتماع الموقع وتكتب RFI وتشرح بيانات GIS والسلامة.",
+   "L": [
+    {
+     "k": "terms"
+    },
+    {
+     "k": "ldia",
+     "i": 0,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 1,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 2,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 3,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 5,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 6,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 7,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 8,
+     "L": "engdialogs"
+    },
+    {
+     "k": "sound",
+     "i": 20
+    },
+    {
+     "k": "ldia",
+     "i": 10,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 11,
+     "L": "engdialogs"
+    },
+    {
+     "k": "text",
+     "i": 9
+    },
+    {
+     "k": "phr",
+     "id": "site"
+    },
+    {
+     "k": "phr",
+     "id": "safety"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "lv": "B2+",
+   "t": "Engineering English II",
+   "ar": "الإنكليزية الهندسية (2)",
+   "goal": "تراجع تقارير التقدم وتفاوض على المواعيد وتجري مقابلة تقنية.",
+   "L": [
+    {
+     "k": "terms"
+    },
+    {
+     "k": "ldia",
+     "i": 4,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 9,
+     "L": "engdialogs"
+    },
+    {
+     "k": "ldia",
+     "i": 4
+    },
+    {
+     "k": "text",
+     "i": 4
+    },
+    {
+     "k": "text",
+     "i": 11
+    },
+    {
+     "k": "phr",
+     "id": "progress"
+    },
+    {
+     "k": "phr",
+     "id": "negot"
+    },
+    {
+     "k": "phr",
+     "id": "variation"
+    },
+    {
+     "k": "phr",
+     "id": "risk"
+    },
+    {
+     "k": "phr",
+     "id": "interview"
+    },
+    {
+     "k": "phr",
+     "id": "quality"
+    },
+    {
+     "k": "phr",
+     "id": "handover"
+    },
+    {
+     "k": "phr",
+     "id": "claims"
+    },
+    {
+     "k": "phr",
+     "id": "present"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "lv": "A2",
+   "t": "Grammar A2",
+   "ar": "قواعد المستوى A2",
+   "goal": "تتقن قواعد الأساس: المضارع، الماضي، أدوات التعريف، there is، can وحروف الجر.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "presimple"
+    },
+    {
+     "k": "gram",
+     "id": "articles"
+    },
+    {
+     "k": "gram",
+     "id": "plurals"
+    },
+    {
+     "k": "gram",
+     "id": "thereis"
+    },
+    {
+     "k": "gram",
+     "id": "presentcont"
+    },
+    {
+     "k": "gram",
+     "id": "pastsimple"
+    },
+    {
+     "k": "gram",
+     "id": "prepositions"
+    },
+    {
+     "k": "gram",
+     "id": "can"
+    },
+    {
+     "k": "gram",
+     "id": "wh"
+    },
+    {
+     "k": "gram",
+     "id": "possess"
+    },
+    {
+     "k": "gram",
+     "id": "freq"
+    },
+    {
+     "k": "gram",
+     "id": "tobe"
+    },
+    {
+     "k": "gram",
+     "id": "demonst"
+    },
+    {
+     "k": "gram",
+     "id": "objpron"
+    },
+    {
+     "k": "gram",
+     "id": "timeprep"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "lv": "B1",
+   "t": "Grammar B1",
+   "ar": "قواعد المستوى B1",
+   "goal": "تقارن وتتكلم عن الخبرات والخطط والشروط الممكنة والخيالية والمبني للمجهول.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "comparison"
+    },
+    {
+     "k": "gram",
+     "id": "presentperfect"
+    },
+    {
+     "k": "gram",
+     "id": "future"
+    },
+    {
+     "k": "gram",
+     "id": "firstcond"
+    },
+    {
+     "k": "gram",
+     "id": "secondcond"
+    },
+    {
+     "k": "gram",
+     "id": "modals1"
+    },
+    {
+     "k": "gram",
+     "id": "quantity"
+    },
+    {
+     "k": "gram",
+     "id": "relative"
+    },
+    {
+     "k": "gram",
+     "id": "passive1"
+    },
+    {
+     "k": "gram",
+     "id": "pastcont"
+    },
+    {
+     "k": "gram",
+     "id": "gerinf"
+    },
+    {
+     "k": "gram",
+     "id": "zerocond"
+    },
+    {
+     "k": "gram",
+     "id": "tags"
+    },
+    {
+     "k": "gram",
+     "id": "reflex"
+    },
+    {
+     "k": "gram",
+     "id": "adverbs"
+    },
+    {
+     "k": "gram",
+     "id": "linkers"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "lv": "B2",
+   "t": "Grammar B2",
+   "ar": "قواعد المستوى B2",
+   "goal": "تنقل الكلام وتتخيل الماضي وتستنتج وتستخدم الجمل الموصولة والمستقبل التام.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "pastperfect"
+    },
+    {
+     "k": "gram",
+     "id": "reported"
+    },
+    {
+     "k": "gram",
+     "id": "thirdcond"
+    },
+    {
+     "k": "gram",
+     "id": "deduction"
+    },
+    {
+     "k": "gram",
+     "id": "usedto"
+    },
+    {
+     "k": "gram",
+     "id": "nondefining"
+    },
+    {
+     "k": "gram",
+     "id": "wish"
+    },
+    {
+     "k": "gram",
+     "id": "futureperfect"
+    },
+    {
+     "k": "gram",
+     "id": "pastperfcont"
+    },
+    {
+     "k": "gram",
+     "id": "passive2"
+    },
+    {
+     "k": "gram",
+     "id": "causative"
+    },
+    {
+     "k": "gram",
+     "id": "repverbs"
+    },
+    {
+     "k": "gram",
+     "id": "stoprem"
+    },
+    {
+     "k": "gram",
+     "id": "condlinks"
+    },
+    {
+     "k": "gram",
+     "id": "adjorder"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "lv": "C1",
+   "t": "Grammar C1",
+   "ar": "قواعد المستوى C1",
+   "goal": "تستخدم الانعكاس والشرط المختلط والـ subjunctive والجمل المشقوقة وصيغ الكتابة الرسمية.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "inversion"
+    },
+    {
+     "k": "gram",
+     "id": "mixedcond"
+    },
+    {
+     "k": "gram",
+     "id": "subjunctive"
+    },
+    {
+     "k": "gram",
+     "id": "cleft"
+    },
+    {
+     "k": "gram",
+     "id": "nominal"
+    },
+    {
+     "k": "gram",
+     "id": "modals2"
+    },
+    {
+     "k": "gram",
+     "id": "participle"
+    },
+    {
+     "k": "gram",
+     "id": "formal"
+    },
+    {
+     "k": "gram",
+     "id": "passrep"
+    },
+    {
+     "k": "gram",
+     "id": "emphdo"
+    },
+    {
+     "k": "gram",
+     "id": "sothat"
+    },
+    {
+     "k": "gram",
+     "id": "hadbetter"
+    },
+    {
+     "k": "gram",
+     "id": "perfger"
+    },
+    {
+     "k": "gram",
+     "id": "butfor"
+    },
+    {
+     "k": "gram",
+     "id": "purpose"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "lv": "B1",
+   "t": "Everyday idioms",
+   "ar": "تعابير الحياة اليومية",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 60,
+     "b": 67,
+     "t": "Starting and planning 1",
+     "ar": "البدء والتخطيط"
+    },
+    {
+     "k": "idi",
+     "a": 67,
+     "b": 73,
+     "t": "Starting and planning 2",
+     "ar": "البدء والتخطيط"
+    },
+    {
+     "k": "idi",
+     "a": 73,
+     "b": 79,
+     "t": "Easy and difficult 1",
+     "ar": "السهل والصعب"
+    },
+    {
+     "k": "idi",
+     "a": 79,
+     "b": 84,
+     "t": "Easy and difficult 2",
+     "ar": "السهل والصعب"
+    },
+    {
+     "k": "idi",
+     "a": 84,
+     "b": 91,
+     "t": "Time 1",
+     "ar": "الوقت"
+    },
+    {
+     "k": "idi",
+     "a": 91,
+     "b": 98,
+     "t": "Time 2",
+     "ar": "الوقت"
+    },
+    {
+     "k": "idi",
+     "a": 98,
+     "b": 104,
+     "t": "Health and energy 1",
+     "ar": "الصحة والطاقة"
+    },
+    {
+     "k": "idi",
+     "a": 104,
+     "b": 110,
+     "t": "Health and energy 2",
+     "ar": "الصحة والطاقة"
+    },
+    {
+     "k": "idi",
+     "a": 110,
+     "b": 118,
+     "t": "Amounts and degree 1",
+     "ar": "الكمية والدرجة"
+    },
+    {
+     "k": "idi",
+     "a": 118,
+     "b": 126,
+     "t": "Amounts and degree 2",
+     "ar": "الكمية والدرجة"
+    },
+    {
+     "k": "idi",
+     "a": 126,
+     "b": 136,
+     "t": "Weather",
+     "ar": "الطقس"
+    },
+    {
+     "k": "idi",
+     "a": 136,
+     "b": 144,
+     "t": "Animals 1",
+     "ar": "الحيوانات"
+    },
+    {
+     "k": "idi",
+     "a": 144,
+     "b": 151,
+     "t": "Animals 2",
+     "ar": "الحيوانات"
+    },
+    {
+     "k": "phr",
+     "id": "fx_time"
+    },
+    {
+     "k": "phr",
+     "id": "fx_degree"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "lv": "B2",
+   "t": "Idioms for work and people",
+   "ar": "تعابير العمل والناس",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 151,
+     "b": 160,
+     "t": "Money 1",
+     "ar": "المال"
+    },
+    {
+     "k": "idi",
+     "a": 160,
+     "b": 169,
+     "t": "Money 2",
+     "ar": "المال"
+    },
+    {
+     "k": "idi",
+     "a": 169,
+     "b": 178,
+     "t": "Work 1",
+     "ar": "العمل"
+    },
+    {
+     "k": "idi",
+     "a": 178,
+     "b": 187,
+     "t": "Work 2",
+     "ar": "العمل"
+    },
+    {
+     "k": "idi",
+     "a": 187,
+     "b": 194,
+     "t": "Work 3",
+     "ar": "العمل"
+    },
+    {
+     "k": "idi",
+     "a": 194,
+     "b": 203,
+     "t": "Talking and secrets 1",
+     "ar": "الكلام والأسرار"
+    },
+    {
+     "k": "idi",
+     "a": 203,
+     "b": 212,
+     "t": "Talking and secrets 2",
+     "ar": "الكلام والأسرار"
+    },
+    {
+     "k": "idi",
+     "a": 212,
+     "b": 221,
+     "t": "People and friends 1",
+     "ar": "الناس والصداقة"
+    },
+    {
+     "k": "idi",
+     "a": 221,
+     "b": 230,
+     "t": "People and friends 2",
+     "ar": "الناس والصداقة"
+    },
+    {
+     "k": "idi",
+     "a": 230,
+     "b": 238,
+     "t": "Truth and trouble 1",
+     "ar": "الصدق والمشاكل"
+    },
+    {
+     "k": "idi",
+     "a": 238,
+     "b": 245,
+     "t": "Truth and trouble 2",
+     "ar": "الصدق والمشاكل"
+    },
+    {
+     "k": "idi",
+     "a": 245,
+     "b": 253,
+     "t": "Knowing and learning 1",
+     "ar": "المعرفة والتعلم"
+    },
+    {
+     "k": "idi",
+     "a": 253,
+     "b": 261,
+     "t": "Knowing and learning 2",
+     "ar": "المعرفة والتعلم"
+    },
+    {
+     "k": "phr",
+     "id": "fx_work"
+    },
+    {
+     "k": "phr",
+     "id": "fx_people"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "lv": "C1",
+   "t": "Idioms for feelings and decisions",
+   "ar": "تعابير المشاعر والقرارات",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 261,
+     "b": 270,
+     "t": "Feelings 1",
+     "ar": "المشاعر"
+    },
+    {
+     "k": "idi",
+     "a": 270,
+     "b": 278,
+     "t": "Feelings 2",
+     "ar": "المشاعر"
+    },
+    {
+     "k": "idi",
+     "a": 278,
+     "b": 287,
+     "t": "Success and failure 1",
+     "ar": "النجاح والفشل"
+    },
+    {
+     "k": "idi",
+     "a": 287,
+     "b": 295,
+     "t": "Success and failure 2",
+     "ar": "النجاح والفشل"
+    },
+    {
+     "k": "idi",
+     "a": 295,
+     "b": 305,
+     "t": "Decisions and risk 1",
+     "ar": "القرارات والمخاطرة"
+    },
+    {
+     "k": "idi",
+     "a": 305,
+     "b": 314,
+     "t": "Decisions and risk 2",
+     "ar": "القرارات والمخاطرة"
+    },
+    {
+     "k": "idi",
+     "a": 314,
+     "b": 323,
+     "t": "Attitude and character 1",
+     "ar": "الموقف والشخصية"
+    },
+    {
+     "k": "idi",
+     "a": 323,
+     "b": 332,
+     "t": "Attitude and character 2",
+     "ar": "الموقف والشخصية"
+    },
+    {
+     "k": "idi",
+     "a": 571,
+     "b": 576,
+     "t": "Strong feelings 1",
+     "ar": "المشاعر القوية"
+    },
+    {
+     "k": "idi",
+     "a": 576,
+     "b": 580,
+     "t": "Strong feelings 2",
+     "ar": "المشاعر القوية"
+    },
+    {
+     "k": "idi",
+     "a": 580,
+     "b": 584,
+     "t": "Strong feelings 3",
+     "ar": "المشاعر القوية"
+    },
+    {
+     "k": "idi",
+     "a": 584,
+     "b": 588,
+     "t": "More success and failure 1",
+     "ar": "المزيد عن النجاح والفشل"
+    },
+    {
+     "k": "idi",
+     "a": 588,
+     "b": 592,
+     "t": "More success and failure 2",
+     "ar": "المزيد عن النجاح والفشل"
+    },
+    {
+     "k": "idi",
+     "a": 592,
+     "b": 600,
+     "t": "More decisions and risk 1",
+     "ar": "المزيد عن القرارات والمخاطرة"
+    },
+    {
+     "k": "idi",
+     "a": 600,
+     "b": 606,
+     "t": "More attitude and character 1",
+     "ar": "المزيد عن الموقف والشخصية"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "lv": "B2",
+   "t": "Professional English",
+   "ar": "الإنكليزية المهنية",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 474,
+     "b": 484,
+     "t": "Professional English 1",
+     "ar": "الإنكليزية المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 484,
+     "b": 494,
+     "t": "Professional English 2",
+     "ar": "الإنكليزية المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 494,
+     "b": 502,
+     "t": "Professional English 3",
+     "ar": "الإنكليزية المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 606,
+     "b": 611,
+     "t": "More professional idioms 1",
+     "ar": "المزيد من التعابير المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 611,
+     "b": 616,
+     "t": "More professional idioms 2",
+     "ar": "المزيد من التعابير المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 616,
+     "b": 621,
+     "t": "More professional idioms 3",
+     "ar": "المزيد من التعابير المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 621,
+     "b": 625,
+     "t": "More professional idioms 4",
+     "ar": "المزيد من التعابير المهنية"
+    },
+    {
+     "k": "idi",
+     "a": 625,
+     "b": 629,
+     "t": "More professional idioms 5",
+     "ar": "المزيد من التعابير المهنية"
+    },
+    {
+     "k": "phr",
+     "id": "feedback"
+    },
+    {
+     "k": "phr",
+     "id": "complaint"
+    },
+    {
+     "k": "phr",
+     "id": "delegate"
+    },
+    {
+     "k": "phr",
+     "id": "raise"
+    },
+    {
+     "k": "phr",
+     "id": "network"
+    },
+    {
+     "k": "phr",
+     "id": "summary"
+    },
+    {
+     "k": "phr",
+     "id": "mistake"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "lv": "B2",
+   "t": "Engineering idioms",
+   "ar": "تعابير هندسية",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 502,
+     "b": 512,
+     "t": "Engineering and construction 1",
+     "ar": "الهندسة والإنشاءات"
+    },
+    {
+     "k": "idi",
+     "a": 512,
+     "b": 522,
+     "t": "Engineering and construction 2",
+     "ar": "الهندسة والإنشاءات"
+    },
+    {
+     "k": "idi",
+     "a": 522,
+     "b": 532,
+     "t": "Engineering and construction 3",
+     "ar": "الهندسة والإنشاءات"
+    },
+    {
+     "k": "idi",
+     "a": 532,
+     "b": 539,
+     "t": "Engineering and construction 4",
+     "ar": "الهندسة والإنشاءات"
+    },
+    {
+     "k": "idi",
+     "a": 629,
+     "b": 633,
+     "t": "More engineering idioms 1",
+     "ar": "المزيد من تعابير الهندسة"
+    },
+    {
+     "k": "idi",
+     "a": 633,
+     "b": 637,
+     "t": "More engineering idioms 2",
+     "ar": "المزيد من تعابير الهندسة"
+    },
+    {
+     "k": "idi",
+     "a": 637,
+     "b": 640,
+     "t": "More engineering idioms 3",
+     "ar": "المزيد من تعابير الهندسة"
+    },
+    {
+     "k": "idi",
+     "a": 640,
+     "b": 643,
+     "t": "More engineering idioms 4",
+     "ar": "المزيد من تعابير الهندسة"
+    },
+    {
+     "k": "phr",
+     "id": "materials"
+    },
+    {
+     "k": "phr",
+     "id": "measure"
+    },
+    {
+     "k": "phr",
+     "id": "drawings"
+    },
+    {
+     "k": "phr",
+     "id": "fault"
+    },
+    {
+     "k": "phr",
+     "id": "procedure"
+    },
+    {
+     "k": "phr",
+     "id": "purchase"
+    },
+    {
+     "k": "phr",
+     "id": "testing"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "lv": "C1",
+   "t": "Science and analysis idioms",
+   "ar": "تعابير علمية وتحليلية",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 539,
+     "b": 547,
+     "t": "Science and analysis 1",
+     "ar": "العلم والتحليل"
+    },
+    {
+     "k": "idi",
+     "a": 547,
+     "b": 555,
+     "t": "Science and analysis 2",
+     "ar": "العلم والتحليل"
+    },
+    {
+     "k": "idi",
+     "a": 555,
+     "b": 563,
+     "t": "Science and analysis 3",
+     "ar": "العلم والتحليل"
+    },
+    {
+     "k": "idi",
+     "a": 563,
+     "b": 571,
+     "t": "Science and analysis 4",
+     "ar": "العلم والتحليل"
+    },
+    {
+     "k": "idi",
+     "a": 643,
+     "b": 647,
+     "t": "More science and analysis idioms 1",
+     "ar": "المزيد من تعابير العلم والتحليل"
+    },
+    {
+     "k": "idi",
+     "a": 647,
+     "b": 651,
+     "t": "More science and analysis idioms 2",
+     "ar": "المزيد من تعابير العلم والتحليل"
+    },
+    {
+     "k": "idi",
+     "a": 651,
+     "b": 654,
+     "t": "More science and analysis idioms 3",
+     "ar": "المزيد من تعابير العلم والتحليل"
+    },
+    {
+     "k": "phr",
+     "id": "trends"
+    },
+    {
+     "k": "phr",
+     "id": "compare2"
+    },
+    {
+     "k": "phr",
+     "id": "hypo"
+    },
+    {
+     "k": "phr",
+     "id": "cause"
+    },
+    {
+     "k": "phr",
+     "id": "certain"
+    },
+    {
+     "k": "phr",
+     "id": "method"
+    },
+    {
+     "k": "phr",
+     "id": "limits"
+    },
+    {
+     "k": "phr",
+     "id": "conclude"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "lv": "B1",
+   "t": "Spoken phrasal verbs",
+   "ar": "أفعال مركبة من الكلام اليومي",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 332,
+     "b": 341,
+     "t": "Phrasal verbs: daily life 1",
+     "ar": "أفعال مركبة: الحياة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 341,
+     "b": 350,
+     "t": "Phrasal verbs: daily life 2",
+     "ar": "أفعال مركبة: الحياة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 350,
+     "b": 357,
+     "t": "Phrasal verbs: daily life 3",
+     "ar": "أفعال مركبة: الحياة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 357,
+     "b": 365,
+     "t": "Phrasal verbs: people 1",
+     "ar": "أفعال مركبة: الناس"
+    },
+    {
+     "k": "idi",
+     "a": 365,
+     "b": 373,
+     "t": "Phrasal verbs: people 2",
+     "ar": "أفعال مركبة: الناس"
+    },
+    {
+     "k": "idi",
+     "a": 373,
+     "b": 381,
+     "t": "Phrasal verbs: people 3",
+     "ar": "أفعال مركبة: الناس"
+    },
+    {
+     "k": "idi",
+     "a": 381,
+     "b": 391,
+     "t": "Phrasal verbs: work and study 1",
+     "ar": "أفعال مركبة: العمل والدراسة"
+    },
+    {
+     "k": "idi",
+     "a": 391,
+     "b": 401,
+     "t": "Phrasal verbs: work and study 2",
+     "ar": "أفعال مركبة: العمل والدراسة"
+    },
+    {
+     "k": "idi",
+     "a": 401,
+     "b": 411,
+     "t": "Phrasal verbs: work and study 3",
+     "ar": "أفعال مركبة: العمل والدراسة"
+    },
+    {
+     "k": "idi",
+     "a": 411,
+     "b": 420,
+     "t": "Phrasal verbs: work and study 4",
+     "ar": "أفعال مركبة: العمل والدراسة"
+    },
+    {
+     "k": "phr",
+     "id": "pv_travel"
+    },
+    {
+     "k": "phr",
+     "id": "pv_home"
+    },
+    {
+     "k": "phr",
+     "id": "pv_people"
+    },
+    {
+     "k": "phr",
+     "id": "pv_work"
+    },
+    {
+     "k": "phr",
+     "id": "pv_tech"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "lv": "B1",
+   "t": "Everyday spoken expressions",
+   "ar": "عبارات المحادثة اليومية",
+   "goal": "تتعلم تعابير شائعة وتفهمها وتستخدمها بالمعنى الصحيح.",
+   "L": [
+    {
+     "k": "idi",
+     "a": 420,
+     "b": 429,
+     "t": "Everyday spoken expressions 1",
+     "ar": "عبارات المحادثة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 429,
+     "b": 438,
+     "t": "Everyday spoken expressions 2",
+     "ar": "عبارات المحادثة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 438,
+     "b": 447,
+     "t": "Everyday spoken expressions 3",
+     "ar": "عبارات المحادثة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 447,
+     "b": 456,
+     "t": "Everyday spoken expressions 4",
+     "ar": "عبارات المحادثة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 456,
+     "b": 465,
+     "t": "Everyday spoken expressions 5",
+     "ar": "عبارات المحادثة اليومية"
+    },
+    {
+     "k": "idi",
+     "a": 465,
+     "b": 474,
+     "t": "Everyday spoken expressions 6",
+     "ar": "عبارات المحادثة اليومية"
+    },
+    {
+     "k": "phr",
+     "id": "sp_react"
+    },
+    {
+     "k": "phr",
+     "id": "sp_plans"
+    },
+    {
+     "k": "phr",
+     "id": "sp_apol"
+    },
+    {
+     "k": "phr",
+     "id": "sp_thanks"
+    },
+    {
+     "k": "phr",
+     "id": "sp_time"
+    },
+    {
+     "k": "phr",
+     "id": "sp_opin"
+    },
+    {
+     "k": "phr",
+     "id": "sp_help"
+    },
+    {
+     "k": "phr",
+     "id": "sp_feel"
+    },
+    {
+     "k": "phr",
+     "id": "sp_end"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "lv": "C1+",
+   "t": "Grammar C1+",
+   "ar": "قواعد المستوى C1+",
+   "goal": "تتقن الشروط المقلوبة والتأكيد بالتقديم وجمل participle المستقلة والتحوّط وتراكيب الإتقان المتقدمة.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "invcond"
+    },
+    {
+     "k": "gram",
+     "id": "wereto"
+    },
+    {
+     "k": "gram",
+     "id": "thmore"
+    },
+    {
+     "k": "gram",
+     "id": "ellipsis"
+    },
+    {
+     "k": "gram",
+     "id": "fronting"
+    },
+    {
+     "k": "gram",
+     "id": "absolute"
+    },
+    {
+     "k": "gram",
+     "id": "onlyinv"
+    },
+    {
+     "k": "gram",
+     "id": "concess"
+    },
+    {
+     "k": "gram",
+     "id": "futpast"
+    },
+    {
+     "k": "gram",
+     "id": "hedging"
+    },
+    {
+     "k": "gram",
+     "id": "discourse"
+    },
+    {
+     "k": "gram",
+     "id": "parallel"
+    },
+    {
+     "k": "gram",
+     "id": "relformal"
+    },
+    {
+     "k": "gram",
+     "id": "svagree"
+    },
+    {
+     "k": "gram",
+     "id": "owing"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "lv": "B1",
+   "t": "Accent lab",
+   "ar": "مختبر اللهجات",
+   "goal": "تفحص 10 أصوات أساسية وميزات الأمريكية والبريطانية والأسترالية، وتسجّل نفسك وتقارن وتقيّم بنفسك.",
+   "L": [
+    {
+     "k": "sound",
+     "i": 21
+    },
+    {
+     "k": "sound",
+     "i": 22
+    },
+    {
+     "k": "sound",
+     "i": 23
+    },
+    {
+     "k": "sound",
+     "i": 24
+    },
+    {
+     "k": "sound",
+     "i": 25
+    },
+    {
+     "k": "sound",
+     "i": 26
+    },
+    {
+     "k": "sound",
+     "i": 27
+    },
+    {
+     "k": "sound",
+     "i": 28
+    },
+    {
+     "k": "sound",
+     "i": 29
+    },
+    {
+     "k": "sound",
+     "i": 30
+    },
+    {
+     "k": "sound",
+     "i": 31
+    },
+    {
+     "k": "sound",
+     "i": 32
+    },
+    {
+     "k": "sound",
+     "i": 33
+    },
+    {
+     "k": "sound",
+     "i": 34
+    },
+    {
+     "k": "sound",
+     "i": 35
+    },
+    {
+     "k": "sound",
+     "i": 36
+    },
+    {
+     "k": "sound",
+     "i": 37
+    },
+    {
+     "k": "sound",
+     "i": 38
+    },
+    {
+     "k": "sound",
+     "i": 39
+    },
+    {
+     "k": "sound",
+     "i": 40
+    },
+    {
+     "k": "sound",
+     "i": 41
+    },
+    {
+     "k": "sound",
+     "i": 42
+    },
+    {
+     "k": "sound",
+     "i": 43
+    },
+    {
+     "k": "sound",
+     "i": 44
+    },
+    {
+     "k": "sound",
+     "i": 45
+    },
+    {
+     "k": "sound",
+     "i": 46
+    },
+    {
+     "k": "sound",
+     "i": 47
+    },
+    {
+     "k": "sound",
+     "i": 48
+    },
+    {
+     "k": "sound",
+     "i": 49
+    },
+    {
+     "k": "sound",
+     "i": 50
+    },
+    {
+     "k": "sound",
+     "i": 51
+    },
+    {
+     "k": "sound",
+     "i": 52
+    },
+    {
+     "k": "gram",
+     "id": "acc_ie"
+    },
+    {
+     "k": "sound",
+     "i": 202
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "lv": "B1",
+   "t": "Vowel pairs",
+   "ar": "أزواج الحركات",
+   "goal": "تتدرب على أزواج الحركات الأمريكية بالاستماع والمقارنة والتسجيل الذاتي.",
+   "L": [
+    {
+     "k": "sound",
+     "i": 66
+    },
+    {
+     "k": "sound",
+     "i": 67
+    },
+    {
+     "k": "sound",
+     "i": 68
+    },
+    {
+     "k": "gram",
+     "id": "as_schwa"
+    },
+    {
+     "k": "sound",
+     "i": 101
+    },
+    {
+     "k": "sound",
+     "i": 102
+    },
+    {
+     "k": "sound",
+     "i": 103
+    },
+    {
+     "k": "gram",
+     "id": "as_ough"
+    },
+    {
+     "k": "sound",
+     "i": 119
+    },
+    {
+     "k": "sound",
+     "i": 120
+    },
+    {
+     "k": "sound",
+     "i": 121
+    },
+    {
+     "k": "sound",
+     "i": 122
+    },
+    {
+     "k": "gram",
+     "id": "as_uu"
+    },
+    {
+     "k": "sound",
+     "i": 127
+    },
+    {
+     "k": "sound",
+     "i": 128
+    },
+    {
+     "k": "sound",
+     "i": 129
+    },
+    {
+     "k": "gram",
+     "id": "as_schwa2"
+    },
+    {
+     "k": "sound",
+     "i": 130
+    },
+    {
+     "k": "sound",
+     "i": 131
+    },
+    {
+     "k": "sound",
+     "i": 132
+    },
+    {
+     "k": "sound",
+     "i": 133
+    },
+    {
+     "k": "gram",
+     "id": "as_uh"
+    },
+    {
+     "k": "sound",
+     "i": 144
+    },
+    {
+     "k": "sound",
+     "i": 145
+    },
+    {
+     "k": "sound",
+     "i": 146
+    },
+    {
+     "k": "sound",
+     "i": 147
+    },
+    {
+     "k": "gram",
+     "id": "as_aeeh"
+    },
+    {
+     "k": "sound",
+     "i": 148
+    },
+    {
+     "k": "sound",
+     "i": 149
+    },
+    {
+     "k": "sound",
+     "i": 150
+    },
+    {
+     "k": "sound",
+     "i": 151
+    },
+    {
+     "k": "gram",
+     "id": "as_oaw"
+    },
+    {
+     "k": "sound",
+     "i": 162
+    },
+    {
+     "k": "sound",
+     "i": 163
+    },
+    {
+     "k": "sound",
+     "i": 164
+    },
+    {
+     "k": "sound",
+     "i": 165
+    },
+    {
+     "k": "gram",
+     "id": "as_uhaw"
+    },
+    {
+     "k": "sound",
+     "i": 169
+    },
+    {
+     "k": "sound",
+     "i": 170
+    },
+    {
+     "k": "sound",
+     "i": 171
+    },
+    {
+     "k": "sound",
+     "i": 172
+    },
+    {
+     "k": "gram",
+     "id": "as_cc"
+    },
+    {
+     "k": "sound",
+     "i": 173
+    },
+    {
+     "k": "sound",
+     "i": 174
+    },
+    {
+     "k": "sound",
+     "i": 175
+    },
+    {
+     "k": "sound",
+     "i": 176
+    },
+    {
+     "k": "gram",
+     "id": "as_sitset"
+    },
+    {
+     "k": "sound",
+     "i": 187
+    },
+    {
+     "k": "sound",
+     "i": 188
+    },
+    {
+     "k": "sound",
+     "i": 189
+    },
+    {
+     "k": "sound",
+     "i": 190
+    },
+    {
+     "k": "gram",
+     "id": "as_sacksuck"
+    },
+    {
+     "k": "sound",
+     "i": 191
+    },
+    {
+     "k": "sound",
+     "i": 192
+    },
+    {
+     "k": "sound",
+     "i": 193
+    },
+    {
+     "k": "sound",
+     "i": 194
+    },
+    {
+     "k": "gram",
+     "id": "as_catcot"
+    },
+    {
+     "k": "sound",
+     "i": 198
+    },
+    {
+     "k": "sound",
+     "i": 199
+    },
+    {
+     "k": "sound",
+     "i": 200
+    },
+    {
+     "k": "sound",
+     "i": 201
+    },
+    {
+     "k": "gram",
+     "id": "as_ballbowl"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "lv": "B1",
+   "t": "Consonants",
+   "ar": "الأصوات الساكنة",
+   "goal": "تتدرب على الأصوات الساكنة الصعبة وأسباب الخلط بينها.",
+   "L": [
+    {
+     "k": "sound",
+     "i": 56
+    },
+    {
+     "k": "sound",
+     "i": 57
+    },
+    {
+     "k": "sound",
+     "i": 58
+    },
+    {
+     "k": "sound",
+     "i": 59
+    },
+    {
+     "k": "gram",
+     "id": "as_ed"
+    },
+    {
+     "k": "sound",
+     "i": 69
+    },
+    {
+     "k": "sound",
+     "i": 70
+    },
+    {
+     "k": "sound",
+     "i": 71
+    },
+    {
+     "k": "sound",
+     "i": 72
+    },
+    {
+     "k": "gram",
+     "id": "as_pb"
+    },
+    {
+     "k": "sound",
+     "i": 73
+    },
+    {
+     "k": "sound",
+     "i": 74
+    },
+    {
+     "k": "sound",
+     "i": 75
+    },
+    {
+     "k": "gram",
+     "id": "as_tdnl"
+    },
+    {
+     "k": "sound",
+     "i": 85
+    },
+    {
+     "k": "sound",
+     "i": 86
+    },
+    {
+     "k": "sound",
+     "i": 87
+    },
+    {
+     "k": "sound",
+     "i": 88
+    },
+    {
+     "k": "gram",
+     "id": "as_jy"
+    },
+    {
+     "k": "sound",
+     "i": 104
+    },
+    {
+     "k": "sound",
+     "i": 105
+    },
+    {
+     "k": "sound",
+     "i": 106
+    },
+    {
+     "k": "sound",
+     "i": 107
+    },
+    {
+     "k": "gram",
+     "id": "as_yj2"
+    },
+    {
+     "k": "sound",
+     "i": 108
+    },
+    {
+     "k": "sound",
+     "i": 109
+    },
+    {
+     "k": "sound",
+     "i": 110
+    },
+    {
+     "k": "sound",
+     "i": 111
+    },
+    {
+     "k": "gram",
+     "id": "as_shch"
+    },
+    {
+     "k": "sound",
+     "i": 115
+    },
+    {
+     "k": "sound",
+     "i": 116
+    },
+    {
+     "k": "sound",
+     "i": 117
+    },
+    {
+     "k": "sound",
+     "i": 118
+    },
+    {
+     "k": "gram",
+     "id": "as_vw"
+    },
+    {
+     "k": "sound",
+     "i": 123
+    },
+    {
+     "k": "sound",
+     "i": 124
+    },
+    {
+     "k": "sound",
+     "i": 125
+    },
+    {
+     "k": "sound",
+     "i": 126
+    },
+    {
+     "k": "gram",
+     "id": "as_lr"
+    },
+    {
+     "k": "sound",
+     "i": 134
+    },
+    {
+     "k": "sound",
+     "i": 135
+    },
+    {
+     "k": "sound",
+     "i": 136
+    },
+    {
+     "k": "gram",
+     "id": "as_finalc"
+    },
+    {
+     "k": "sound",
+     "i": 137
+    },
+    {
+     "k": "sound",
+     "i": 138
+    },
+    {
+     "k": "sound",
+     "i": 139
+    },
+    {
+     "k": "sound",
+     "i": 140
+    },
+    {
+     "k": "gram",
+     "id": "as_sz"
+    },
+    {
+     "k": "sound",
+     "i": 141
+    },
+    {
+     "k": "sound",
+     "i": 142
+    },
+    {
+     "k": "sound",
+     "i": 143
+    },
+    {
+     "k": "gram",
+     "id": "as_clust"
+    },
+    {
+     "k": "sound",
+     "i": 152
+    },
+    {
+     "k": "sound",
+     "i": 153
+    },
+    {
+     "k": "sound",
+     "i": 154
+    },
+    {
+     "k": "sound",
+     "i": 155
+    },
+    {
+     "k": "gram",
+     "id": "as_th"
+    },
+    {
+     "k": "sound",
+     "i": 156
+    },
+    {
+     "k": "sound",
+     "i": 157
+    },
+    {
+     "k": "sound",
+     "i": 158
+    },
+    {
+     "k": "gram",
+     "id": "as_amr"
+    },
+    {
+     "k": "sound",
+     "i": 159
+    },
+    {
+     "k": "sound",
+     "i": 160
+    },
+    {
+     "k": "sound",
+     "i": 161
+    },
+    {
+     "k": "gram",
+     "id": "as_amt"
+    },
+    {
+     "k": "sound",
+     "i": 180
+    },
+    {
+     "k": "sound",
+     "i": 181
+    },
+    {
+     "k": "sound",
+     "i": 182
+    },
+    {
+     "k": "sound",
+     "i": 183
+    },
+    {
+     "k": "gram",
+     "id": "as_sinsing"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "lv": "B1",
+   "t": "Rhythm and connected speech",
+   "ar": "الإيقاع والكلام المتصل",
+   "goal": "تتدرب على الربط والنبر والتنغيم وفهم الكلام السريع.",
+   "L": [
+    {
+     "k": "sound",
+     "i": 53
+    },
+    {
+     "k": "sound",
+     "i": 54
+    },
+    {
+     "k": "sound",
+     "i": 55
+    },
+    {
+     "k": "gram",
+     "id": "as_art"
+    },
+    {
+     "k": "sound",
+     "i": 60
+    },
+    {
+     "k": "sound",
+     "i": 61
+    },
+    {
+     "k": "sound",
+     "i": 62
+    },
+    {
+     "k": "gram",
+     "id": "as_redu"
+    },
+    {
+     "k": "sound",
+     "i": 63
+    },
+    {
+     "k": "sound",
+     "i": 64
+    },
+    {
+     "k": "sound",
+     "i": 65
+    },
+    {
+     "k": "gram",
+     "id": "as_link"
+    },
+    {
+     "k": "sound",
+     "i": 76
+    },
+    {
+     "k": "sound",
+     "i": 77
+    },
+    {
+     "k": "sound",
+     "i": 78
+    },
+    {
+     "k": "gram",
+     "id": "as_wstress"
+    },
+    {
+     "k": "sound",
+     "i": 79
+    },
+    {
+     "k": "sound",
+     "i": 80
+    },
+    {
+     "k": "sound",
+     "i": 81
+    },
+    {
+     "k": "gram",
+     "id": "as_shconj"
+    },
+    {
+     "k": "sound",
+     "i": 82
+    },
+    {
+     "k": "sound",
+     "i": 83
+    },
+    {
+     "k": "sound",
+     "i": 84
+    },
+    {
+     "k": "gram",
+     "id": "as_cancant"
+    },
+    {
+     "k": "sound",
+     "i": 89
+    },
+    {
+     "k": "sound",
+     "i": 90
+    },
+    {
+     "k": "sound",
+     "i": 91
+    },
+    {
+     "k": "gram",
+     "id": "as_food"
+    },
+    {
+     "k": "sound",
+     "i": 92
+    },
+    {
+     "k": "sound",
+     "i": 93
+    },
+    {
+     "k": "sound",
+     "i": 94
+    },
+    {
+     "k": "gram",
+     "id": "as_link2"
+    },
+    {
+     "k": "sound",
+     "i": 95
+    },
+    {
+     "k": "sound",
+     "i": 96
+    },
+    {
+     "k": "sound",
+     "i": 97
+    },
+    {
+     "k": "gram",
+     "id": "as_glide"
+    },
+    {
+     "k": "sound",
+     "i": 98
+    },
+    {
+     "k": "sound",
+     "i": 99
+    },
+    {
+     "k": "sound",
+     "i": 100
+    },
+    {
+     "k": "gram",
+     "id": "as_linkerr"
+    },
+    {
+     "k": "sound",
+     "i": 112
+    },
+    {
+     "k": "sound",
+     "i": 113
+    },
+    {
+     "k": "sound",
+     "i": 114
+    },
+    {
+     "k": "gram",
+     "id": "as_fastlis"
+    },
+    {
+     "k": "sound",
+     "i": 166
+    },
+    {
+     "k": "sound",
+     "i": 167
+    },
+    {
+     "k": "sound",
+     "i": 168
+    },
+    {
+     "k": "gram",
+     "id": "as_homo"
+    },
+    {
+     "k": "sound",
+     "i": 177
+    },
+    {
+     "k": "sound",
+     "i": 178
+    },
+    {
+     "k": "sound",
+     "i": 179
+    },
+    {
+     "k": "gram",
+     "id": "as_sstress"
+    },
+    {
+     "k": "sound",
+     "i": 184
+    },
+    {
+     "k": "sound",
+     "i": 185
+    },
+    {
+     "k": "sound",
+     "i": 186
+    },
+    {
+     "k": "gram",
+     "id": "as_intn"
+    },
+    {
+     "k": "sound",
+     "i": 195
+    },
+    {
+     "k": "sound",
+     "i": 196
+    },
+    {
+     "k": "sound",
+     "i": 197
+    },
+    {
+     "k": "gram",
+     "id": "as_contr"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "lv": "A1",
+   "t": "Grammar A1 (1)",
+   "ar": "قواعد A1 (١)",
+   "goal": "تتعلم قواعد جديدة بالشرح والأمثلة وتمارين لكل درس.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "a1_subject_pronouns"
+    },
+    {
+     "k": "gram",
+     "id": "a1_be_negative"
+    },
+    {
+     "k": "gram",
+     "id": "a1_be_questions"
+    },
+    {
+     "k": "gram",
+     "id": "a1_a_an"
+    },
+    {
+     "k": "gram",
+     "id": "a1_regular_plurals"
+    },
+    {
+     "k": "gram",
+     "id": "a1_irregular_plurals"
+    },
+    {
+     "k": "gram",
+     "id": "a1_possessive_adjectives"
+    },
+    {
+     "k": "gram",
+     "id": "a1_possessive_s"
+    },
+    {
+     "k": "gram",
+     "id": "a1_have_got"
+    },
+    {
+     "k": "gram",
+     "id": "a1_present_simple_pos"
+    },
+    {
+     "k": "gram",
+     "id": "a1_present_simple_neg"
+    },
+    {
+     "k": "gram",
+     "id": "a1_present_simple_q"
+    },
+    {
+     "k": "gram",
+     "id": "a1_like_love_hate"
+    },
+    {
+     "k": "gram",
+     "id": "a1_imperatives"
+    },
+    {
+     "k": "gram",
+     "id": "a1_prepositions_place"
+    },
+    {
+     "k": "gram",
+     "id": "a1_time_prep"
+    },
+    {
+     "k": "gram",
+     "id": "a1_count_uncount"
+    },
+    {
+     "k": "gram",
+     "id": "a1_some_any"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "lv": "A1",
+   "t": "Grammar A1-A2",
+   "ar": "قواعد A1 إلى A2",
+   "goal": "تتعلم قواعد جديدة بالشرح والأمثلة وتمارين لكل درس.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "a1_much_many"
+    },
+    {
+     "k": "gram",
+     "id": "a1_adjectives_pos"
+    },
+    {
+     "k": "gram",
+     "id": "a1_svo_order"
+    },
+    {
+     "k": "gram",
+     "id": "a1_conjunctions"
+    },
+    {
+     "k": "gram",
+     "id": "a1_want_would_like"
+    },
+    {
+     "k": "gram",
+     "id": "a1_numbers_dates"
+    },
+    {
+     "k": "gram",
+     "id": "a1_telling_time"
+    },
+    {
+     "k": "gram",
+     "id": "a1_was_were"
+    },
+    {
+     "k": "gram",
+     "id": "a1_why_because"
+    },
+    {
+     "k": "gram",
+     "id": "a1_can_requests"
+    },
+    {
+     "k": "gram",
+     "id": "a1_there_is_some_any"
+    },
+    {
+     "k": "gram",
+     "id": "a1_pres_cont_now"
+    },
+    {
+     "k": "gram",
+     "id": "a2_past_irreg"
+    },
+    {
+     "k": "gram",
+     "id": "a2_past_neg_q"
+    },
+    {
+     "k": "gram",
+     "id": "a2_quantifiers"
+    },
+    {
+     "k": "gram",
+     "id": "a2_too_enough"
+    },
+    {
+     "k": "gram",
+     "id": "a2_going_to"
+    },
+    {
+     "k": "gram",
+     "id": "a2_will_offers"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "lv": "A2",
+   "t": "Grammar A2-B1",
+   "ar": "قواعد A2 إلى B1",
+   "goal": "تتعلم قواعد جديدة بالشرح والأمثلة وتمارين لكل درس.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "a2_adv_manner"
+    },
+    {
+     "k": "gram",
+     "id": "a2_have_to"
+    },
+    {
+     "k": "gram",
+     "id": "a2_should"
+    },
+    {
+     "k": "gram",
+     "id": "a2_inf_purpose"
+    },
+    {
+     "k": "gram",
+     "id": "a2_poss_pron"
+    },
+    {
+     "k": "gram",
+     "id": "a2_superlatives"
+    },
+    {
+     "k": "gram",
+     "id": "a2_time_conj"
+    },
+    {
+     "k": "gram",
+     "id": "a2_indef_pron"
+    },
+    {
+     "k": "gram",
+     "id": "a2_must"
+    },
+    {
+     "k": "gram",
+     "id": "b1_forsince"
+    },
+    {
+     "k": "gram",
+     "id": "b1_pp_vs_ps"
+    },
+    {
+     "k": "gram",
+     "id": "b1_pp_cont"
+    },
+    {
+     "k": "gram",
+     "id": "b1_ps_vs_pc"
+    },
+    {
+     "k": "gram",
+     "id": "b1_could_able"
+    },
+    {
+     "k": "gram",
+     "id": "b1_may_might"
+    },
+    {
+     "k": "gram",
+     "id": "b1_rel_where_when"
+    },
+    {
+     "k": "gram",
+     "id": "b1_indirect_q"
+    },
+    {
+     "k": "gram",
+     "id": "b1_as_as"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "lv": "B2",
+   "t": "Grammar B1-B2",
+   "ar": "قواعد B1 إلى B2",
+   "goal": "تتعلم قواعد جديدة بالشرح والأمثلة وتمارين لكل درس.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "b1_quantifiers"
+    },
+    {
+     "k": "gram",
+     "id": "b1_so_neither"
+    },
+    {
+     "k": "gram",
+     "id": "b1_future_clauses"
+    },
+    {
+     "k": "gram",
+     "id": "b1_few_little"
+    },
+    {
+     "k": "gram",
+     "id": "b1_articles_gen"
+    },
+    {
+     "k": "gram",
+     "id": "b2_pppassive"
+    },
+    {
+     "k": "gram",
+     "id": "b2_repqcmd"
+    },
+    {
+     "k": "gram",
+     "id": "b2_modperf"
+    },
+    {
+     "k": "gram",
+     "id": "b2_redrel"
+    },
+    {
+     "k": "gram",
+     "id": "b2_gerinfperf"
+    },
+    {
+     "k": "gram",
+     "id": "b2_despite"
+    },
+    {
+     "k": "gram",
+     "id": "b2_respurp"
+    },
+    {
+     "k": "gram",
+     "id": "b2_advpos"
+    },
+    {
+     "k": "gram",
+     "id": "b2_likeas"
+    },
+    {
+     "k": "gram",
+     "id": "b2_makelet"
+    },
+    {
+     "k": "gram",
+     "id": "b2_nouncl"
+    },
+    {
+     "k": "gram",
+     "id": "b2_whatever"
+    },
+    {
+     "k": "gram",
+     "id": "b2_futrev"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "lv": "C1",
+   "t": "Grammar B2-C1+",
+   "ar": "قواعد B2 إلى C1+",
+   "goal": "تتعلم قواعد جديدة بالشرح والأمثلة وتمارين لكل درس.",
+   "L": [
+    {
+     "k": "gram",
+     "id": "b2_comppat"
+    },
+    {
+     "k": "gram",
+     "id": "b2_phrasal"
+    },
+    {
+     "k": "gram",
+     "id": "c1_inv_so_such"
+    },
+    {
+     "k": "gram",
+     "id": "c1_complex_pass"
+    },
+    {
+     "k": "gram",
+     "id": "c1_narr_tenses"
+    },
+    {
+     "k": "gram",
+     "id": "c1_modal_adv"
+    },
+    {
+     "k": "gram",
+     "id": "c1_nom_rel"
+    },
+    {
+     "k": "gram",
+     "id": "c1_adv_det"
+    },
+    {
+     "k": "gram",
+     "id": "c1_adv_comp"
+    },
+    {
+     "k": "gram",
+     "id": "c1_prep_verbs"
+    },
+    {
+     "k": "gram",
+     "id": "c1_disc_markers"
+    },
+    {
+     "k": "gram",
+     "id": "c1_tags_echo"
+    },
+    {
+     "k": "gram",
+     "id": "c1_ellipsis"
+    },
+    {
+     "k": "gram",
+     "id": "c1_register"
+    },
+    {
+     "k": "gram",
+     "id": "c1p_subjunctive"
+    },
+    {
+     "k": "gram",
+     "id": "c1p_cohesion"
+    },
+    {
+     "k": "gram",
+     "id": "c1p_styl_inv"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "lv": "A1",
+   "t": "Dialogues A1 (1)",
+   "ar": "حوارات A1 (1)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 0
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 1
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 2
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 3
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 4
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 5
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 6
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 7
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 8
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 9
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 10
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 11
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 12
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 13
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 14
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 15
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 16
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 17
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 18
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 19
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "lv": "A1",
+   "t": "Dialogues A1 (2)",
+   "ar": "حوارات A1 (2)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 20
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 21
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 22
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 23
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 24
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 25
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 26
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 27
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 28
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 29
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 30
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 31
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 32
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 33
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 34
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 35
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 36
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 37
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 38
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 39
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "lv": "A2",
+   "t": "Dialogues A2 (1)",
+   "ar": "حوارات A2 (1)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 40
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 41
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 42
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 43
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 44
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 45
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 46
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 47
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 48
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 49
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 50
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 51
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 52
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 53
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 54
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 55
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 56
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 57
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 58
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "lv": "A2",
+   "t": "Dialogues A2 (2)",
+   "ar": "حوارات A2 (2)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 59
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 60
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 61
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 62
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 63
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 64
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 65
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 66
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 67
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 68
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 69
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 70
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 71
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 72
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 73
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 74
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 75
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 76
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 77
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "lv": "A2",
+   "t": "Dialogues A2 (3)",
+   "ar": "حوارات A2 (3)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 78
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 79
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 80
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 81
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 82
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 83
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 84
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 85
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 86
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 87
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 88
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 89
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 90
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 91
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 92
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 93
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 94
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "lv": "B1",
+   "t": "Dialogues B1 (1)",
+   "ar": "حوارات B1 (1)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 95
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 96
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 97
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 98
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 99
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 100
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 101
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 102
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 103
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 104
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 105
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 106
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 107
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 108
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 109
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 110
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 111
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 112
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 113
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 114
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "lv": "B1",
+   "t": "Dialogues B1 (2)",
+   "ar": "حوارات B1 (2)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 115
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 116
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 117
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 118
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 119
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 120
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 121
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 122
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 123
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 124
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 125
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 126
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 127
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 128
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 129
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 130
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 131
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 132
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 133
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 134
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "lv": "B2",
+   "t": "Dialogues B2 (1)",
+   "ar": "حوارات B2 (1)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 135
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 136
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 137
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 138
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 139
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 140
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 141
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 142
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 143
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 144
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 145
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 146
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 147
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 148
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 149
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 150
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 151
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 152
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 153
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 154
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "lv": "B2",
+   "t": "Dialogues B2 (2)",
+   "ar": "حوارات B2 (2)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 155
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 156
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 157
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 158
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 159
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 160
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 161
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 162
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 163
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 164
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 165
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 166
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 167
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 168
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 169
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 170
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 171
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 172
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 173
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 174
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "lv": "C1",
+   "t": "Dialogues C1 (1)",
+   "ar": "حوارات C1 (1)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 175
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 176
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 177
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 178
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 179
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 180
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 181
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 182
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 183
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 184
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 185
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 186
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 187
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 188
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 189
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 190
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 191
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 192
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 193
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 194
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "lv": "C1",
+   "t": "Dialogues C1 (2)",
+   "ar": "حوارات C1 (2)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 195
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 196
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 197
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 198
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 199
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 200
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 201
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 202
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 203
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 204
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 205
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 206
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 207
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 208
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 209
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 210
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 211
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 212
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 213
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 214
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "lv": "C2",
+   "t": "Dialogues C2 (1)",
+   "ar": "حوارات C2 (1)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 215
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 216
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 217
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 218
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 219
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 220
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 221
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 222
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 223
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 224
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 225
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 226
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 227
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 228
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 229
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 230
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 231
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 232
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 233
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 234
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "lv": "C2",
+   "t": "Dialogues C2 (2)",
+   "ar": "حوارات C2 (2)",
+   "goal": "تقرأ حوارات يومية واقعية وتتعلم عبارات مفيدة وتجيب عن أسئلة الفهم.",
+   "L": [
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 235
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 236
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 237
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 238
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 239
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 240
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 241
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 242
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 243
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 244
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 245
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 246
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 247
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 248
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 249
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 250
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 251
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 252
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 253
+    },
+    {
+     "k": "ldia",
+     "L": "ndialogs",
+     "i": 254
+    }
+   ]
+  }
+ ]
+}
