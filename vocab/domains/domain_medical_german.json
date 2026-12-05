@@ -1,0 +1,1065 @@
+{
+ "language": "German",
+ "domain": "medical",
+ "levels": {
+  "A2": [
+   {
+    "id": "de-medical-a2-01",
+    "title": "A2 - Medical #01",
+    "titleAr": "A2 - الطب #01",
+    "words": [
+     {
+      "id": "de-medical-0001",
+      "word": "Tablette",
+      "articleGender": "die",
+      "meaningEn": "tablet",
+      "meaningAr": "حبة دواء",
+      "ar": "حبة دواء",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "tablet",
+        "meaningAr": "حبة دواء",
+        "example": "Hast du eine Tablette gegen Kopfschmerzen?",
+        "exampleEn": "Do you have a tablet for headaches?",
+        "exampleAr": "معك حبة للصداع؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "tablet",
+        "meaningAr": "حبة دواء",
+        "example": "Die Tablette ist vor den Mahlzeiten einzunehmen.",
+        "exampleEn": "The tablet is to be taken before meals.",
+        "exampleAr": "الحبة تؤخذ قبل الوجبات."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0002",
+      "word": "Spritze",
+      "articleGender": "die",
+      "meaningEn": "injection, syringe",
+      "meaningAr": "إبرة/حقنة",
+      "ar": "إبرة/حقنة",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "injection, syringe",
+        "meaningAr": "إبرة/حقنة",
+        "example": "Die Spritze hat gar nicht wehgetan.",
+        "exampleEn": "The injection didn't hurt at all.",
+        "exampleAr": "الإبرة ما وجعت أبداً."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "injection, syringe",
+        "meaningAr": "إبرة/حقنة",
+        "example": "Die Spritze wird intramuskulär verabreicht.",
+        "exampleEn": "The injection is administered intramuscularly.",
+        "exampleAr": "الحقنة تعطى في العضل."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "A2",
+      "ipa": "",
+      "domain": "medical"
+     }
+    ]
+   }
+  ],
+  "B1": [
+   {
+    "id": "de-medical-b1-01",
+    "title": "B1 - Medical #01",
+    "titleAr": "B1 - الطب #01",
+    "words": [
+     {
+      "id": "de-medical-0003",
+      "word": "Notarzt",
+      "articleGender": "der",
+      "meaningEn": "emergency doctor",
+      "meaningAr": "طبيب الإسعاف",
+      "ar": "طبيب الإسعاف",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "emergency doctor",
+        "meaningAr": "طبيب الإسعاف",
+        "example": "Ruf den Notarzt, schnell!",
+        "exampleEn": "Call the emergency doctor, quick!",
+        "exampleAr": "اتصل بطبيب الإسعاف، بسرعة!"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "emergency doctor",
+        "meaningAr": "طبيب الإسعاف",
+        "example": "Der Notarzt traf nach acht Minuten am Unfallort ein.",
+        "exampleEn": "The emergency doctor arrived at the scene after eight minutes.",
+        "exampleAr": "وصل طبيب الإسعاف لمكان الحادث بعد ثماني دقائق."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0004",
+      "word": "Krankenversicherung",
+      "articleGender": "die",
+      "meaningEn": "health insurance",
+      "meaningAr": "التأمين الصحي",
+      "ar": "التأمين الصحي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "health insurance",
+        "meaningAr": "التأمين الصحي",
+        "example": "Hast du eine Krankenversicherung hier?",
+        "exampleEn": "Do you have health insurance here?",
+        "exampleAr": "عندك تأمين صحي هون؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "health insurance",
+        "meaningAr": "التأمين الصحي",
+        "example": "Die Krankenversicherung ist in Deutschland Pflicht.",
+        "exampleEn": "Health insurance is compulsory in Germany.",
+        "exampleAr": "التأمين الصحي إلزامي بألمانيا."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0005",
+      "word": "Allergie",
+      "articleGender": "die",
+      "meaningEn": "allergy",
+      "meaningAr": "حساسية",
+      "ar": "حساسية",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "allergy",
+        "meaningAr": "حساسية",
+        "example": "Ich hab eine Allergie gegen Katzen.",
+        "exampleEn": "I'm allergic to cats.",
+        "exampleAr": "عندي حساسية من القطط."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "allergy",
+        "meaningAr": "حساسية",
+        "example": "Eine Allergie kann lebensbedrohlich verlaufen.",
+        "exampleEn": "An allergy can become life-threatening.",
+        "exampleAr": "الحساسية ممكن تصير مهددة للحياة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0006",
+      "word": "Überweisung",
+      "articleGender": "die",
+      "meaningEn": "referral",
+      "meaningAr": "تحويل طبي",
+      "ar": "تحويل طبي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "referral",
+        "meaningAr": "تحويل طبي",
+        "example": "Der Hausarzt hat mir eine Überweisung gegeben.",
+        "exampleEn": "The GP gave me a referral.",
+        "exampleAr": "الدكتور العام أعطاني تحويل."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "referral",
+        "meaningAr": "تحويل طبي",
+        "example": "Für den Facharzt benötigen Sie eine Überweisung.",
+        "exampleEn": "You need a referral for the specialist.",
+        "exampleAr": "بتحتاج تحويل للأخصائي."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0007",
+      "word": "Nebenwirkung",
+      "articleGender": "die",
+      "meaningEn": "side effect",
+      "meaningAr": "أثر جانبي",
+      "ar": "أثر جانبي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "side effect",
+        "meaningAr": "أثر جانبي",
+        "example": "Hat das Zeug Nebenwirkungen?",
+        "exampleEn": "Does this stuff have side effects?",
+        "exampleAr": "هالدوا إله أعراض جانبية؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "side effect",
+        "meaningAr": "أثر جانبي",
+        "example": "Mögliche Nebenwirkungen entnehmen Sie dem Beipackzettel.",
+        "exampleEn": "See the package leaflet for possible side effects.",
+        "exampleAr": "الأعراض الجانبية المحتملة مذكورة بالنشرة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B1",
+      "ipa": "",
+      "domain": "medical"
+     }
+    ]
+   }
+  ],
+  "B2": [
+   {
+    "id": "de-medical-b2-01",
+    "title": "B2 - Medical #01",
+    "titleAr": "B2 - الطب #01",
+    "words": [
+     {
+      "id": "de-medical-0008",
+      "word": "Krankheitsverlauf",
+      "articleGender": "der",
+      "meaningEn": "course of the illness",
+      "meaningAr": "سير المرض",
+      "ar": "سير المرض",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "course of the illness",
+        "meaningAr": "سير المرض",
+        "example": "Der Krankheitsverlauf ist bisher ganz gut.",
+        "exampleEn": "The course of the illness has been quite good so far.",
+        "exampleAr": "سير المرض لهلق منيح."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "course of the illness",
+        "meaningAr": "سير المرض",
+        "example": "Der Krankheitsverlauf wird dokumentiert.",
+        "exampleEn": "The course of the illness is documented.",
+        "exampleAr": "يتم توثيق سير المرض."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0009",
+      "word": "Dosierung",
+      "articleGender": "die",
+      "meaningEn": "dosage",
+      "meaningAr": "الجرعة",
+      "ar": "الجرعة",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "dosage",
+        "meaningAr": "الجرعة",
+        "example": "Wie ist die Dosierung, einmal oder zweimal am Tag?",
+        "exampleEn": "What's the dosage, once or twice a day?",
+        "exampleAr": "كيف الجرعة، مرة ولا مرتين باليوم؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "dosage",
+        "meaningAr": "الجرعة",
+        "example": "Die Dosierung ist individuell anzupassen.",
+        "exampleEn": "The dosage must be adjusted individually.",
+        "exampleAr": "يجب تعديل الجرعة بشكل فردي."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0010",
+      "word": "Narkose",
+      "articleGender": "die",
+      "meaningEn": "anaesthesia",
+      "meaningAr": "تخدير",
+      "ar": "تخدير",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "anaesthesia",
+        "meaningAr": "تخدير",
+        "example": "Ich hab Angst vor der Narkose.",
+        "exampleEn": "I'm afraid of the anaesthesia.",
+        "exampleAr": "خايف من التخدير."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "anaesthesia",
+        "meaningAr": "تخدير",
+        "example": "Der Eingriff erfolgt in Vollnarkose.",
+        "exampleEn": "The procedure is performed under general anaesthesia.",
+        "exampleAr": "يتم التدخل تحت تخدير كامل."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0011",
+      "word": "Blutentnahme",
+      "articleGender": "die",
+      "meaningEn": "blood draw",
+      "meaningAr": "سحب دم",
+      "ar": "سحب دم",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "blood draw",
+        "meaningAr": "سحب دم",
+        "example": "Morgen früh ist die Blutentnahme, ich darf nichts essen.",
+        "exampleEn": "Blood draw tomorrow morning, I can't eat anything.",
+        "exampleAr": "بكرة الصبح سحب الدم، ما فيني آكل."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "blood draw",
+        "meaningAr": "سحب دم",
+        "example": "Die Blutentnahme erfolgt nüchtern.",
+        "exampleEn": "The blood sample is taken on an empty stomach.",
+        "exampleAr": "يتم سحب الدم على الريق."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0012",
+      "word": "Krankschreibung",
+      "articleGender": "die",
+      "meaningEn": "sick note",
+      "meaningAr": "إجازة مرضية",
+      "ar": "إجازة مرضية",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "sick note",
+        "meaningAr": "إجازة مرضية",
+        "example": "Ich lass mich eine Woche krankschreiben.",
+        "exampleEn": "I'm getting a sick note for a week.",
+        "exampleAr": "رح آخد إجازة مرضية لأسبوع."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "sick note",
+        "meaningAr": "إجازة مرضية",
+        "example": "Die Krankschreibung ist dem Arbeitgeber vorzulegen.",
+        "exampleEn": "The sick note must be submitted to the employer.",
+        "exampleAr": "يجب تقديم الإجازة المرضية لصاحب العمل."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0013",
+      "word": "Ausschlag",
+      "articleGender": "der",
+      "meaningEn": "rash",
+      "meaningAr": "طفح جلدي",
+      "ar": "طفح جلدي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "rash",
+        "meaningAr": "طفح جلدي",
+        "example": "Ich hab seit gestern einen Ausschlag am Arm.",
+        "exampleEn": "I've had a rash on my arm since yesterday.",
+        "exampleAr": "عندي طفح على إيدي من مبارح."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "rash",
+        "meaningAr": "طفح جلدي",
+        "example": "Ein Ausschlag trat nach der Einnahme auf.",
+        "exampleEn": "A rash appeared after taking it.",
+        "exampleAr": "ظهر طفح بعد التناول."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0014",
+      "word": "Entzündung",
+      "articleGender": "die",
+      "meaningEn": "inflammation",
+      "meaningAr": "التهاب",
+      "ar": "التهاب",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "inflammation",
+        "meaningAr": "التهاب",
+        "example": "Mein Knie ist entzündet, es tut richtig weh.",
+        "exampleEn": "My knee is inflamed, it really hurts.",
+        "exampleAr": "ركبتي ملتهبة وعم توجعني كتير."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "inflammation",
+        "meaningAr": "التهاب",
+        "example": "Die Entzündung wurde mit Antibiotika behandelt.",
+        "exampleEn": "The inflammation was treated with antibiotics.",
+        "exampleAr": "عولج الالتهاب بالمضادات الحيوية."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0015",
+      "word": "Befund",
+      "articleGender": "der",
+      "meaningEn": "findings, test result",
+      "meaningAr": "نتيجة الفحص",
+      "ar": "نتيجة الفحص",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "findings, test result",
+        "meaningAr": "نتيجة الفحص",
+        "example": "Wann kriege ich den Befund?",
+        "exampleEn": "When do I get the results?",
+        "exampleAr": "متى بتطلع النتيجة؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "findings, test result",
+        "meaningAr": "نتيجة الفحص",
+        "example": "Der Befund ist unauffällig.",
+        "exampleEn": "The findings are normal.",
+        "exampleAr": "النتيجة طبيعية."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0016",
+      "word": "Diagnose",
+      "articleGender": "die",
+      "meaningEn": "diagnosis",
+      "meaningAr": "تشخيص",
+      "ar": "تشخيص",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "diagnosis",
+        "meaningAr": "تشخيص",
+        "example": "Und was ist die Diagnose?",
+        "exampleEn": "So what's the diagnosis?",
+        "exampleAr": "طيب شو التشخيص؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "diagnosis",
+        "meaningAr": "تشخيص",
+        "example": "Die Diagnose wurde durch eine Biopsie gesichert.",
+        "exampleEn": "The diagnosis was confirmed by a biopsy.",
+        "exampleAr": "تأكد التشخيص بخزعة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0017",
+      "word": "Impfung",
+      "articleGender": "die",
+      "meaningEn": "vaccination",
+      "meaningAr": "تطعيم",
+      "ar": "تطعيم",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "vaccination",
+        "meaningAr": "تطعيم",
+        "example": "Hast du deine Impfung schon gehabt?",
+        "exampleEn": "Have you had your vaccination yet?",
+        "exampleAr": "أخدت التطعيم؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "vaccination",
+        "meaningAr": "تطعيم",
+        "example": "Die Impfung wird von der Krankenkasse übernommen.",
+        "exampleEn": "The vaccination is covered by health insurance.",
+        "exampleAr": "التطعيم بتتحمّله شركة التأمين."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "B2",
+      "ipa": "",
+      "domain": "medical"
+     }
+    ]
+   }
+  ],
+  "C1": [
+   {
+    "id": "de-medical-c1-01",
+    "title": "C1 - Medical #01",
+    "titleAr": "C1 - الطب #01",
+    "words": [
+     {
+      "id": "de-medical-0018",
+      "word": "Schmerztherapie",
+      "articleGender": "die",
+      "meaningEn": "pain therapy",
+      "meaningAr": "علاج الألم",
+      "ar": "علاج الألم",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "pain therapy",
+        "meaningAr": "علاج الألم",
+        "example": "Die Schmerztherapie hat bei mir super angeschlagen.",
+        "exampleEn": "The pain therapy worked great for me.",
+        "exampleAr": "علاج الألم نفع معي كتير."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "pain therapy",
+        "meaningAr": "علاج الألم",
+        "example": "Die Schmerztherapie folgt dem WHO-Stufenschema.",
+        "exampleEn": "Pain therapy follows the WHO step scheme.",
+        "exampleAr": "يتبع علاج الألم مخطط منظمة الصحة العالمية."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0019",
+      "word": "Komplikation",
+      "articleGender": "die",
+      "meaningEn": "complication",
+      "meaningAr": "مضاعفة",
+      "ar": "مضاعفة",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "complication",
+        "meaningAr": "مضاعفة",
+        "example": "Hoffentlich gibt es keine Komplikationen.",
+        "exampleEn": "Hopefully there will be no complications.",
+        "exampleAr": "إن شاء الله ما يصير مضاعفات."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "complication",
+        "meaningAr": "مضاعفة",
+        "example": "Postoperativ trat eine Komplikation auf.",
+        "exampleEn": "A complication occurred postoperatively.",
+        "exampleAr": "حدثت مضاعفة بعد العملية."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0020",
+      "word": "Inkubationszeit",
+      "articleGender": "die",
+      "meaningEn": "incubation period",
+      "meaningAr": "فترة الحضانة",
+      "ar": "فترة الحضانة",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "incubation period",
+        "meaningAr": "فترة الحضانة",
+        "example": "Wie lang ist da die Inkubationszeit?",
+        "exampleEn": "How long is the incubation period there?",
+        "exampleAr": "قديش فترة الحضانة؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "incubation period",
+        "meaningAr": "فترة الحضانة",
+        "example": "Die Inkubationszeit beträgt zwei bis vierzehn Tage.",
+        "exampleEn": "The incubation period is two to fourteen days.",
+        "exampleAr": "فترة الحضانة من يومين إلى أربعة عشر يوماً."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0021",
+      "word": "Prognose",
+      "articleGender": "die",
+      "meaningEn": "prognosis",
+      "meaningAr": "إنذار المرض",
+      "ar": "إنذار المرض",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "prognosis",
+        "meaningAr": "إنذار المرض",
+        "example": "Wie sieht die Prognose aus?",
+        "exampleEn": "What does the prognosis look like?",
+        "exampleAr": "كيف الإنذار؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "prognosis",
+        "meaningAr": "إنذار المرض",
+        "example": "Die Prognose hängt vom Stadium ab.",
+        "exampleEn": "The prognosis depends on the stage.",
+        "exampleAr": "يعتمد الإنذار على المرحلة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0022",
+      "word": "Erreger",
+      "articleGender": "der",
+      "meaningEn": "pathogen",
+      "meaningAr": "مُسبّب المرض",
+      "ar": "مُسبّب المرض",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "pathogen",
+        "meaningAr": "مُسبّب المرض",
+        "example": "Welcher Erreger steckt dahinter?",
+        "exampleEn": "Which pathogen is behind it?",
+        "exampleAr": "أي مُسبّب ورا هالشي؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "pathogen",
+        "meaningAr": "مُسبّب المرض",
+        "example": "Der Erreger wurde mittels PCR nachgewiesen.",
+        "exampleEn": "The pathogen was detected by PCR.",
+        "exampleAr": "تم إثبات المُسبّب بتقنية PCR."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0023",
+      "word": "Sterblichkeit",
+      "articleGender": "die",
+      "meaningEn": "mortality",
+      "meaningAr": "معدل الوفيات",
+      "ar": "معدل الوفيات",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "mortality",
+        "meaningAr": "معدل الوفيات",
+        "example": "Die Sterblichkeit ist zum Glück gesunken.",
+        "exampleEn": "Mortality has fortunately fallen.",
+        "exampleAr": "معدل الوفيات انخفض والحمدلله."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "mortality",
+        "meaningAr": "معدل الوفيات",
+        "example": "Die Sterblichkeit lag bei unter einem Prozent.",
+        "exampleEn": "Mortality was under one percent.",
+        "exampleAr": "كان معدل الوفيات أقل من واحد بالمئة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0024",
+      "word": "Vorerkrankung",
+      "articleGender": "die",
+      "meaningEn": "pre-existing condition",
+      "meaningAr": "مرض سابق",
+      "ar": "مرض سابق",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "pre-existing condition",
+        "meaningAr": "مرض سابق",
+        "example": "Hast du irgendwelche Vorerkrankungen?",
+        "exampleEn": "Do you have any pre-existing conditions?",
+        "exampleAr": "عندك أي أمراض سابقة؟"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "pre-existing condition",
+        "meaningAr": "مرض سابق",
+        "example": "Patienten mit Vorerkrankungen gehören zur Risikogruppe.",
+        "exampleEn": "Patients with pre-existing conditions belong to the risk group.",
+        "exampleAr": "المرضى ذوو الأمراض السابقة من فئة الخطر."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0025",
+      "word": "Überdosierung",
+      "articleGender": "die",
+      "meaningEn": "overdose",
+      "meaningAr": "جرعة زائدة",
+      "ar": "جرعة زائدة",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "overdose",
+        "meaningAr": "جرعة زائدة",
+        "example": "Bloß keine Überdosierung, lies den Zettel genau!",
+        "exampleEn": "No overdose, read the leaflet carefully!",
+        "exampleAr": "لا تعمل جرعة زائدة، اقرأ النشرة منيح!"
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "overdose",
+        "meaningAr": "جرعة زائدة",
+        "example": "Bei Überdosierung ist sofort ärztliche Hilfe zu suchen.",
+        "exampleEn": "In case of overdose, seek medical help immediately.",
+        "exampleAr": "عند الجرعة الزائدة يجب طلب المساعدة الطبية فوراً."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0026",
+      "word": "Schweigepflicht",
+      "articleGender": "die",
+      "meaningEn": "medical confidentiality",
+      "meaningAr": "واجب كتمان السر الطبي",
+      "ar": "واجب كتمان السر الطبي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "medical confidentiality",
+        "meaningAr": "واجب كتمان السر الطبي",
+        "example": "Der Arzt darf nichts sagen, er hat Schweigepflicht.",
+        "exampleEn": "The doctor can't say anything, he's bound by confidentiality.",
+        "exampleAr": "الدكتور ما بيحكي، عليه واجب السر الطبي."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "medical confidentiality",
+        "meaningAr": "واجب كتمان السر الطبي",
+        "example": "Die ärztliche Schweigepflicht gilt auch gegenüber Angehörigen.",
+        "exampleEn": "Medical confidentiality also applies towards relatives.",
+        "exampleAr": "السر الطبي يسري أيضاً تجاه الأقارب."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0027",
+      "word": "Patientenverfügung",
+      "articleGender": "die",
+      "meaningEn": "advance directive",
+      "meaningAr": "وصية المريض (توجيه مسبق)",
+      "ar": "وصية المريض (توجيه مسبق)",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "advance directive",
+        "meaningAr": "وصية المريض (توجيه مسبق)",
+        "example": "Meine Oma hat eine Patientenverfügung gemacht.",
+        "exampleEn": "My grandma made an advance directive.",
+        "exampleAr": "جدتي عملت وصية مريض."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "advance directive",
+        "meaningAr": "وصية المريض (توجيه مسبق)",
+        "example": "In der Patientenverfügung wird die gewünschte Behandlung festgelegt.",
+        "exampleEn": "The desired treatment is set out in the advance directive.",
+        "exampleAr": "يتم تحديد العلاج المرغوب بوصية المريض."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0028",
+      "word": "Aufklärung",
+      "articleGender": "die",
+      "meaningEn": "informed briefing (before treatment)",
+      "meaningAr": "إعلام المريض بالمخاطر",
+      "ar": "إعلام المريض بالمخاطر",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "informed briefing (before treatment)",
+        "meaningAr": "إعلام المريض بالمخاطر",
+        "example": "Vor der OP kommt noch das Aufklärungsgespräch.",
+        "exampleEn": "Before surgery there's still the briefing talk.",
+        "exampleAr": "قبل العملية في كمان حديث الإعلام بالمخاطر."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "informed briefing (before treatment)",
+        "meaningAr": "إعلام المريض بالمخاطر",
+        "example": "Die Aufklärung über Risiken muss rechtzeitig erfolgen.",
+        "exampleEn": "Information about risks must be given in good time.",
+        "exampleAr": "يجب أن يتم الإعلام بالمخاطر في الوقت المناسب."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0029",
+      "word": "Nachsorge",
+      "articleGender": "die",
+      "meaningEn": "follow-up care",
+      "meaningAr": "المتابعة بعد العلاج",
+      "ar": "المتابعة بعد العلاج",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "follow-up care",
+        "meaningAr": "المتابعة بعد العلاج",
+        "example": "Zur Nachsorge muss ich alle drei Monate hin.",
+        "exampleEn": "I have to go every three months for follow-up care.",
+        "exampleAr": "لازم روح كل ثلاث شهور للمتابعة."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "follow-up care",
+        "meaningAr": "المتابعة بعد العلاج",
+        "example": "Die Nachsorge umfasst Untersuchungen und Beratung.",
+        "exampleEn": "Follow-up care includes examinations and counselling.",
+        "exampleAr": "تشمل المتابعة فحوصات واستشارة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0030",
+      "word": "Anamnese",
+      "articleGender": "die",
+      "meaningEn": "medical history",
+      "meaningAr": "التاريخ المرضي",
+      "ar": "التاريخ المرضي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "medical history",
+        "meaningAr": "التاريخ المرضي",
+        "example": "Zuerst fragt der Arzt viel zu deiner Anamnese.",
+        "exampleEn": "First the doctor asks a lot about your history.",
+        "exampleAr": "أول شي الدكتور بيسأل كتير عن تاريخك المرضي."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "medical history",
+        "meaningAr": "التاريخ المرضي",
+        "example": "Die Anamnese ergab keine Vorerkrankungen.",
+        "exampleEn": "The history revealed no pre-existing conditions.",
+        "exampleAr": "التاريخ المرضي ما أظهر أمراض سابقة."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0031",
+      "word": "Kontraindikation",
+      "articleGender": "die",
+      "meaningEn": "contraindication",
+      "meaningAr": "مانع استعمال",
+      "ar": "مانع استعمال",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "contraindication",
+        "meaningAr": "مانع استعمال",
+        "example": "Bei Schwangerschaft ist das ein No-Go, eine Kontraindikation.",
+        "exampleEn": "In pregnancy that's a no-go, a contraindication.",
+        "exampleAr": "بالحمل هاد ممنوع، مانع استعمال."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "contraindication",
+        "meaningAr": "مانع استعمال",
+        "example": "Absolute Kontraindikationen sind im Fachinformationstext aufgeführt.",
+        "exampleEn": "Absolute contraindications are listed in the prescribing information.",
+        "exampleAr": "موانع الاستعمال المطلقة مذكورة بالنشرة المهنية."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0032",
+      "word": "Einwilligung",
+      "articleGender": "die",
+      "meaningEn": "consent",
+      "meaningAr": "موافقة (المريض)",
+      "ar": "موافقة (المريض)",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "consent",
+        "meaningAr": "موافقة (المريض)",
+        "example": "Ohne deine Einwilligung machen die nichts.",
+        "exampleEn": "They won't do anything without your consent.",
+        "exampleAr": "بدون موافقتك ما بيعملوا شي."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "consent",
+        "meaningAr": "موافقة (المريض)",
+        "example": "Die Einwilligung des Patienten ist schriftlich einzuholen.",
+        "exampleEn": "The patient's consent must be obtained in writing.",
+        "exampleAr": "لازم تؤخذ موافقة المريض كتابياً."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     },
+     {
+      "id": "de-medical-0033",
+      "word": "Differenzialdiagnose",
+      "articleGender": "die",
+      "meaningEn": "differential diagnosis",
+      "meaningAr": "تشخيص تفريقي",
+      "ar": "تشخيص تفريقي",
+      "ar_source": "authored",
+      "senses": [
+       {
+        "context": "spoken",
+        "meaningEn": "differential diagnosis",
+        "meaningAr": "تشخيص تفريقي",
+        "example": "Der Arzt denkt noch an andere Möglichkeiten, eine Differenzialdiagnose.",
+        "exampleEn": "The doctor is still considering other options, a differential diagnosis.",
+        "exampleAr": "الدكتور لسا بيفكر بإمكانيات تانية، تشخيص تفريقي."
+       },
+       {
+        "context": "written / formal",
+        "meaningEn": "differential diagnosis",
+        "meaningAr": "تشخيص تفريقي",
+        "example": "Als Differenzialdiagnose kommt eine Autoimmunerkrankung in Betracht.",
+        "exampleEn": "An autoimmune disease is considered as a differential diagnosis.",
+        "exampleAr": "يؤخذ بالاعتبار مرض مناعي ذاتي كتشخيص تفريقي."
+       }
+      ],
+      "partOfSpeech": "noun",
+      "level": "C1",
+      "ipa": "",
+      "domain": "medical"
+     }
+    ]
+   }
+  ]
+ }
+}
