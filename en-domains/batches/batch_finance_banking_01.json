@@ -1,0 +1,777 @@
+{
+"domain": "finance_banking",
+"batch": 1,
+"of": 3,
+"terms": [
+{
+"id": "finance_banking-0001",
+"term": "asset",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An item of economic value owned or controlled by a person or organization"
+},
+{
+"id": "finance_banking-0002",
+"term": "liability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A present obligation that is expected to require an economic outflow"
+},
+{
+"id": "finance_banking-0003",
+"term": "equity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The residual ownership interest after liabilities are deducted from assets"
+},
+{
+"id": "finance_banking-0004",
+"term": "capital",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money or other resources used to finance activity or investment"
+},
+{
+"id": "finance_banking-0005",
+"term": "revenue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Income earned from ordinary business activities"
+},
+{
+"id": "finance_banking-0006",
+"term": "expenditure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money spent to acquire goods services or other resources"
+},
+{
+"id": "finance_banking-0007",
+"term": "profit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The excess of income over costs for a period"
+},
+{
+"id": "finance_banking-0008",
+"term": "loss",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An excess of costs over income or a reduction in value"
+},
+{
+"id": "finance_banking-0009",
+"term": "margin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The difference between a price and a cost or a required collateral amount"
+},
+{
+"id": "finance_banking-0010",
+"term": "cash flow",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The movement of cash into and out of an organization"
+},
+{
+"id": "finance_banking-0011",
+"term": "liquidity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The ease with which an asset can be converted into cash without major loss"
+},
+{
+"id": "finance_banking-0012",
+"term": "solvency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The ability to meet debts and other obligations as they fall due"
+},
+{
+"id": "finance_banking-0013",
+"term": "leverage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The use of borrowed funds to increase the scale of an investment"
+},
+{
+"id": "finance_banking-0014",
+"term": "valuation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of estimating the economic worth of an asset or business"
+},
+{
+"id": "finance_banking-0015",
+"term": "portfolio",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A collection of investments held by an investor"
+},
+{
+"id": "finance_banking-0016",
+"term": "benchmark",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A standard used to compare investment or financial performance"
+},
+{
+"id": "finance_banking-0017",
+"term": "yield",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The income produced by an investment expressed as a rate or amount"
+},
+{
+"id": "finance_banking-0018",
+"term": "return",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The gain or loss produced by an investment over a period"
+},
+{
+"id": "finance_banking-0019",
+"term": "risk",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The possibility that an outcome will differ adversely from what is expected"
+},
+{
+"id": "finance_banking-0020",
+"term": "volatility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The degree to which a price or value changes over time"
+},
+{
+"id": "finance_banking-0021",
+"term": "diversification",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The spreading of investments across assets or risks to reduce concentration"
+},
+{
+"id": "finance_banking-0022",
+"term": "allocation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The distribution of money or resources among investments or purposes"
+},
+{
+"id": "finance_banking-0023",
+"term": "appreciation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An increase in the value of an asset"
+},
+{
+"id": "finance_banking-0024",
+"term": "depreciation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A decrease in the recorded or market value of an asset"
+},
+{
+"id": "finance_banking-0025",
+"term": "inflation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A sustained increase in the general level of prices"
+},
+{
+"id": "finance_banking-0026",
+"term": "deflation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A sustained decrease in the general level of prices"
+},
+{
+"id": "finance_banking-0027",
+"term": "interest rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The percentage charged or paid for the use of money"
+},
+{
+"id": "finance_banking-0028",
+"term": "principal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The original amount of money lent or invested excluding interest"
+},
+{
+"id": "finance_banking-0029",
+"term": "compound interest",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Interest calculated on the principal and previously accumulated interest"
+},
+{
+"id": "finance_banking-0030",
+"term": "simple interest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Interest calculated only on the original principal"
+},
+{
+"id": "finance_banking-0031",
+"term": "discount rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A rate used to reduce future cash flows to present value"
+},
+{
+"id": "finance_banking-0032",
+"term": "exchange rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The price of one currency expressed in another currency"
+},
+{
+"id": "finance_banking-0033",
+"term": "foreign exchange",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The market and transactions involving different national currencies"
+},
+{
+"id": "finance_banking-0034",
+"term": "currency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A system of money used in a country or economic area"
+},
+{
+"id": "finance_banking-0035",
+"term": "monetary policy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Central-bank actions that influence money supply and interest rates"
+},
+{
+"id": "finance_banking-0036",
+"term": "fiscal policy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Government decisions about taxation spending and public borrowing"
+},
+{
+"id": "finance_banking-0037",
+"term": "central bank",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An institution responsible for monetary policy and currency stability"
+},
+{
+"id": "finance_banking-0038",
+"term": "commercial bank",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A bank that provides deposit lending and payment services to customers"
+},
+{
+"id": "finance_banking-0039",
+"term": "retail banking",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Banking services offered to individual consumers"
+},
+{
+"id": "finance_banking-0040",
+"term": "investment banking",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Banking services involving capital raising securities and corporate transactions"
+},
+{
+"id": "finance_banking-0041",
+"term": "merchant bank",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bank that provides corporate finance and specialized investment services"
+},
+{
+"id": "finance_banking-0042",
+"term": "private banking",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Banking services tailored to wealthy individual clients"
+},
+{
+"id": "finance_banking-0043",
+"term": "correspondent bank",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bank that provides services for another bank in a different location"
+},
+{
+"id": "finance_banking-0044",
+"term": "online banking",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Banking conducted through an internet-based service"
+},
+{
+"id": "finance_banking-0045",
+"term": "mobile banking",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Banking conducted through a mobile device or application"
+},
+{
+"id": "finance_banking-0046",
+"term": "branch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A local office of a bank or other financial institution"
+},
+{
+"id": "finance_banking-0047",
+"term": "account",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A record of money held owed or transacted for a customer"
+},
+{
+"id": "finance_banking-0048",
+"term": "current account",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A bank account used for frequent payments and withdrawals"
+},
+{
+"id": "finance_banking-0049",
+"term": "savings account",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A bank account designed to hold money and usually earn interest"
+},
+{
+"id": "finance_banking-0050",
+"term": "deposit account",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An account in which money is placed with a bank"
+},
+{
+"id": "finance_banking-0051",
+"term": "checking account",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A bank account that permits frequent payments by cheque or card"
+},
+{
+"id": "finance_banking-0052",
+"term": "account holder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The person or organization legally named on an account"
+},
+{
+"id": "finance_banking-0053",
+"term": "beneficiary",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or entity designated to receive money or property"
+},
+{
+"id": "finance_banking-0054",
+"term": "depositor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or organization that places money in a bank account"
+},
+{
+"id": "finance_banking-0055",
+"term": "withdrawal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The act of taking money out of an account"
+},
+{
+"id": "finance_banking-0056",
+"term": "deposit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money placed with a bank or paid as security or part of a purchase"
+},
+{
+"id": "finance_banking-0057",
+"term": "transfer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The movement of money from one account or institution to another"
+},
+{
+"id": "finance_banking-0058",
+"term": "standing order",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An instruction for a bank to make regular fixed payments"
+},
+{
+"id": "finance_banking-0059",
+"term": "direct debit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An instruction allowing a recipient to collect variable payments from an account"
+},
+{
+"id": "finance_banking-0060",
+"term": "wire transfer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An electronic transfer of funds between financial institutions"
+},
+{
+"id": "finance_banking-0061",
+"term": "clearing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of reconciling and settling payment obligations between institutions"
+},
+{
+"id": "finance_banking-0062",
+"term": "settlement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The final completion of a financial transaction by transferring funds or assets"
+},
+{
+"id": "finance_banking-0063",
+"term": "reconciliation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of comparing records and explaining any differences"
+},
+{
+"id": "finance_banking-0064",
+"term": "ledger",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A record containing accounts and their financial entries"
+},
+{
+"id": "finance_banking-0065",
+"term": "journal entry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A record of a financial transaction in an accounting journal"
+},
+{
+"id": "finance_banking-0066",
+"term": "balance sheet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A statement showing assets liabilities and equity at a given date"
+},
+{
+"id": "finance_banking-0067",
+"term": "income statement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A statement showing revenue expenses and profit over a period"
+},
+{
+"id": "finance_banking-0068",
+"term": "cash-flow statement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A report showing cash movements from operating investing and financing activities"
+},
+{
+"id": "finance_banking-0069",
+"term": "annual report",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A yearly report on an organization’s activities and financial results"
+},
+{
+"id": "finance_banking-0070",
+"term": "financial statement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A formal report describing an entity’s financial position or performance"
+},
+{
+"id": "finance_banking-0071",
+"term": "audit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An independent examination of financial records and statements"
+},
+{
+"id": "finance_banking-0072",
+"term": "auditor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A professional who examines financial records and controls"
+},
+{
+"id": "finance_banking-0073",
+"term": "accounting",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The system of recording classifying and reporting financial transactions"
+},
+{
+"id": "finance_banking-0074",
+"term": "accrual",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An expense or income recognized before the related cash is paid or received"
+},
+{
+"id": "finance_banking-0075",
+"term": "accrual accounting",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Accounting that recognizes transactions when they occur rather than when cash moves"
+},
+{
+"id": "finance_banking-0076",
+"term": "provision",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An amount recognized for a probable future obligation or loss"
+},
+{
+"id": "finance_banking-0077",
+"term": "impairment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A reduction in the recoverable value of an asset"
+},
+{
+"id": "finance_banking-0078",
+"term": "amortization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The systematic reduction of a loan balance or intangible asset value"
+},
+{
+"id": "finance_banking-0079",
+"term": "depletion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The allocation of the cost of a natural resource as it is used"
+},
+{
+"id": "finance_banking-0080",
+"term": "book value",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The recorded value of an asset or liability in the accounts"
+},
+{
+"id": "finance_banking-0081",
+"term": "fair value",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The price an asset could reasonably exchange for in an orderly transaction"
+},
+{
+"id": "finance_banking-0082",
+"term": "market value",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The price an asset could command in an open market"
+},
+{
+"id": "finance_banking-0083",
+"term": "carrying amount",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The amount at which an asset or liability is reported in the accounts"
+},
+{
+"id": "finance_banking-0084",
+"term": "working capital",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Current assets minus current liabilities"
+},
+{
+"id": "finance_banking-0085",
+"term": "fixed asset",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A long-term asset used in operations rather than held for immediate sale"
+},
+{
+"id": "finance_banking-0086",
+"term": "intangible asset",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A non-physical asset such as a patent brand or license"
+},
+{
+"id": "finance_banking-0087",
+"term": "current asset",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An asset expected to be realized or used within the normal operating cycle"
+},
+{
+"id": "finance_banking-0088",
+"term": "current liability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An obligation expected to be settled within the normal operating cycle"
+},
+{
+"id": "finance_banking-0089",
+"term": "accounts receivable",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Money owed to an organization by its customers"
+},
+{
+"id": "finance_banking-0090",
+"term": "accounts payable",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Money an organization owes to its suppliers or creditors"
+},
+{
+"id": "finance_banking-0091",
+"term": "bad debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A debt that is unlikely to be collected"
+},
+{
+"id": "finance_banking-0092",
+"term": "debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money owed by one party to another"
+},
+{
+"id": "finance_banking-0093",
+"term": "debtor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or organization that owes money"
+},
+{
+"id": "finance_banking-0094",
+"term": "creditor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or organization to whom money is owed"
+},
+{
+"id": "finance_banking-0095",
+"term": "default",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Failure to meet a required payment or contractual obligation"
+},
+{
+"id": "finance_banking-0096",
+"term": "delinquency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Failure to make a payment by its required date"
+},
+{
+"id": "finance_banking-0097",
+"term": "arrears",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Money that is overdue and remains unpaid"
+},
+{
+"id": "finance_banking-0098",
+"term": "insolvency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The state of being unable to pay debts when they are due"
+},
+{
+"id": "finance_banking-0099",
+"term": "bankruptcy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A legal process for dealing with a person or entity unable to pay debts"
+},
+{
+"id": "finance_banking-0100",
+"term": "restructuring",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A significant change to an organization’s finances or operations"
+},
+{
+"id": "finance_banking-0101",
+"term": "liquidation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of winding up an entity and converting assets into cash"
+},
+{
+"id": "finance_banking-0102",
+"term": "receivership",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A legal arrangement in which a receiver manages an insolvent entity or assets"
+},
+{
+"id": "finance_banking-0103",
+"term": "bailout",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Financial assistance given to prevent an institution or system from failing"
+},
+{
+"id": "finance_banking-0104",
+"term": "loan",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money provided temporarily with an obligation to repay it"
+},
+{
+"id": "finance_banking-0105",
+"term": "lender",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or institution that provides money to a borrower"
+},
+{
+"id": "finance_banking-0106",
+"term": "borrower",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or entity that receives money with an obligation to repay it"
+},
+{
+"id": "finance_banking-0107",
+"term": "mortgage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A loan secured by property"
+},
+{
+"id": "finance_banking-0108",
+"term": "collateral",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An asset pledged to secure repayment of a loan"
+},
+{
+"id": "finance_banking-0109",
+"term": "secured loan",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A loan backed by specified collateral"
+},
+{
+"id": "finance_banking-0110",
+"term": "unsecured loan",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A loan not backed by specific collateral"
+}
+]
+}

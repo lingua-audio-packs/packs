@@ -1,0 +1,721 @@
+{
+"domain": "pharmacy",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "pharmacy-0001",
+"term": "absorption",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The movement of a drug from its administration site into the bloodstream."
+},
+{
+"id": "pharmacy-0002",
+"term": "adherence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The extent to which a patient follows an agreed treatment plan."
+},
+{
+"id": "pharmacy-0003",
+"term": "adjuvant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance added to a medicine or vaccine to enhance its effect."
+},
+{
+"id": "pharmacy-0004",
+"term": "administration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The act or method of giving a medicine to a patient."
+},
+{
+"id": "pharmacy-0005",
+"term": "agonist",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance that activates a receptor and produces a biological response."
+},
+{
+"id": "pharmacy-0006",
+"term": "allergen",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance capable of causing an allergic reaction."
+},
+{
+"id": "pharmacy-0007",
+"term": "allopathy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A system of medicine using agents intended to produce effects opposite to symptoms."
+},
+{
+"id": "pharmacy-0008",
+"term": "analgesic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A medicine used to relieve pain."
+},
+{
+"id": "pharmacy-0009",
+"term": "anaphylaxis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A rapid, severe allergic reaction that can affect several body systems."
+},
+{
+"id": "pharmacy-0010",
+"term": "anesthetic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance that causes loss of sensation, usually for a procedure."
+},
+{
+"id": "pharmacy-0011",
+"term": "antacid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance that neutralizes stomach acid."
+},
+{
+"id": "pharmacy-0012",
+"term": "antagonist",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance that blocks or reduces the action of a receptor or agonist."
+},
+{
+"id": "pharmacy-0013",
+"term": "antibacterial",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Active against bacteria."
+},
+{
+"id": "pharmacy-0014",
+"term": "antibiotic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance used to inhibit or kill susceptible bacteria."
+},
+{
+"id": "pharmacy-0015",
+"term": "antibody",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A protein made by the immune system that recognizes a specific antigen."
+},
+{
+"id": "pharmacy-0016",
+"term": "anticoagulant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance that reduces the formation of blood clots."
+},
+{
+"id": "pharmacy-0017",
+"term": "anticonvulsant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A medicine used to prevent or reduce seizures."
+},
+{
+"id": "pharmacy-0018",
+"term": "antidepressant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A medicine used to treat depressive disorders."
+},
+{
+"id": "pharmacy-0019",
+"term": "antidiabetic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Used to control or reduce high blood glucose."
+},
+{
+"id": "pharmacy-0020",
+"term": "antihistamine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A medicine that reduces effects caused by histamine."
+},
+{
+"id": "pharmacy-0021",
+"term": "antimicrobial",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Active against microorganisms such as bacteria, fungi, or viruses."
+},
+{
+"id": "pharmacy-0022",
+"term": "antineoplastic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Relating to an agent that inhibits the growth of tumors."
+},
+{
+"id": "pharmacy-0023",
+"term": "antiseptic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance applied to living tissue to reduce microorganisms."
+},
+{
+"id": "pharmacy-0024",
+"term": "antiviral",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Active against viruses or used to limit viral replication."
+},
+{
+"id": "pharmacy-0025",
+"term": "anxiolytic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A medicine that reduces anxiety."
+},
+{
+"id": "pharmacy-0026",
+"term": "apothecary",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A historical term for a person who prepared and sold medicines."
+},
+{
+"id": "pharmacy-0027",
+"term": "aqueous",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Containing or dissolved in water."
+},
+{
+"id": "pharmacy-0028",
+"term": "aseptic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Free from contamination by disease-causing microorganisms."
+},
+{
+"id": "pharmacy-0029",
+"term": "assay",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A procedure used to measure the amount or activity of a substance."
+},
+{
+"id": "pharmacy-0030",
+"term": "astringent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance that contracts tissue and reduces secretions."
+},
+{
+"id": "pharmacy-0031",
+"term": "auxiliary",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Providing additional support or treatment."
+},
+{
+"id": "pharmacy-0032",
+"term": "bioavailability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The fraction of an administered dose that reaches systemic circulation in active form."
+},
+{
+"id": "pharmacy-0033",
+"term": "bioequivalence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A condition in which two products show comparable availability of the active ingredient."
+},
+{
+"id": "pharmacy-0034",
+"term": "biomarker",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A measurable biological indicator of a process or response."
+},
+{
+"id": "pharmacy-0035",
+"term": "biopharmaceutical",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A medicinal product made using biological sources or processes."
+},
+{
+"id": "pharmacy-0036",
+"term": "biotransformation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The chemical alteration of a substance by an organism, often during metabolism."
+},
+{
+"id": "pharmacy-0037",
+"term": "biosimilar",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A biological medicine highly similar to an approved reference product."
+},
+{
+"id": "pharmacy-0038",
+"term": "bolus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A discrete quantity of medicine given at one time."
+},
+{
+"id": "pharmacy-0039",
+"term": "buffer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A solution that resists changes in pH when acid or base is added."
+},
+{
+"id": "pharmacy-0040",
+"term": "calibration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Comparison and adjustment of an instrument against a stated standard."
+},
+{
+"id": "pharmacy-0041",
+"term": "capsule",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A dosage form in which medicine is enclosed in a soluble shell."
+},
+{
+"id": "pharmacy-0042",
+"term": "carcinogen",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An agent capable of causing cancer."
+},
+{
+"id": "pharmacy-0043",
+"term": "carrier",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance or system used to transport an active ingredient."
+},
+{
+"id": "pharmacy-0044",
+"term": "catalyst",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance that changes reaction rate without being consumed overall."
+},
+{
+"id": "pharmacy-0045",
+"term": "cation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A positively charged ion."
+},
+{
+"id": "pharmacy-0046",
+"term": "chelation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The binding of a metal ion by a molecule at several sites."
+},
+{
+"id": "pharmacy-0047",
+"term": "chiral",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Having a structure that is not superimposable on its mirror image."
+},
+{
+"id": "pharmacy-0048",
+"term": "chromatography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A method for separating mixture components by their movement through a medium."
+},
+{
+"id": "pharmacy-0049",
+"term": "clinical trial",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A planned study of a medicine or intervention in human participants."
+},
+{
+"id": "pharmacy-0050",
+"term": "coating",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A layer applied to a dosage form or material for a functional purpose."
+},
+{
+"id": "pharmacy-0051",
+"term": "cohort",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A defined group followed in a clinical or observational study."
+},
+{
+"id": "pharmacy-0052",
+"term": "compounding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The preparation of a medicine by combining or altering ingredients for a patient or use."
+},
+{
+"id": "pharmacy-0053",
+"term": "concentration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The amount of a substance in a specified volume or mass."
+},
+{
+"id": "pharmacy-0054",
+"term": "contraindication",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A condition or factor that makes a treatment inadvisable."
+},
+{
+"id": "pharmacy-0055",
+"term": "controlled release",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Release of an active ingredient at a planned rate or over a planned period."
+},
+{
+"id": "pharmacy-0056",
+"term": "conventional",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Based on established and commonly used practice."
+},
+{
+"id": "pharmacy-0057",
+"term": "corrosive",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Capable of damaging living tissue or materials by chemical action."
+},
+{
+"id": "pharmacy-0058",
+"term": "creaming",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Separation in an emulsion in which droplets rise or settle without coalescing."
+},
+{
+"id": "pharmacy-0059",
+"term": "crystallization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Formation of a solid with an ordered crystal structure from a solution or melt."
+},
+{
+"id": "pharmacy-0060",
+"term": "cytotoxic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Toxic to cells."
+},
+{
+"id": "pharmacy-0061",
+"term": "deliquescent",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Absorbing enough moisture from air to dissolve."
+},
+{
+"id": "pharmacy-0062",
+"term": "demulcent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A soothing substance that forms a protective film on irritated tissue."
+},
+{
+"id": "pharmacy-0063",
+"term": "depot",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A formulation or site designed to release a medicine gradually."
+},
+{
+"id": "pharmacy-0064",
+"term": "dermal",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Relating to or applied to the skin."
+},
+{
+"id": "pharmacy-0065",
+"term": "dialysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Separation of dissolved substances through a semipermeable membrane."
+},
+{
+"id": "pharmacy-0066",
+"term": "diluent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance used to dilute another substance."
+},
+{
+"id": "pharmacy-0067",
+"term": "disintegration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Breakdown of a dosage form into smaller particles."
+},
+{
+"id": "pharmacy-0068",
+"term": "dispensing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The preparation and supply of a medicine for a patient."
+},
+{
+"id": "pharmacy-0069",
+"term": "dissolution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process by which a solid enters solution."
+},
+{
+"id": "pharmacy-0070",
+"term": "diuretic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance that increases urine production."
+},
+{
+"id": "pharmacy-0071",
+"term": "dosage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The amount and schedule of a medicine to be taken."
+},
+{
+"id": "pharmacy-0072",
+"term": "dose",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A measured amount of a medicine given at one time."
+},
+{
+"id": "pharmacy-0073",
+"term": "drug interaction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A change in the effect of one medicine caused by another substance."
+},
+{
+"id": "pharmacy-0074",
+"term": "drug product",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A finished medicinal product intended for use in humans or animals."
+},
+{
+"id": "pharmacy-0075",
+"term": "efficacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The ability of an intervention to produce a desired effect under stated conditions."
+},
+{
+"id": "pharmacy-0076",
+"term": "elixir",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A clear, sweetened liquid preparation containing an active ingredient."
+},
+{
+"id": "pharmacy-0077",
+"term": "emulsion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A dispersion of one liquid in another immiscible liquid."
+},
+{
+"id": "pharmacy-0078",
+"term": "enteric",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Designed to resist the stomach and release contents in the intestine."
+},
+{
+"id": "pharmacy-0079",
+"term": "excretion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Removal of a substance from the body, often in urine or feces."
+},
+{
+"id": "pharmacy-0080",
+"term": "extract",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A preparation obtained by removing soluble constituents from a source material."
+},
+{
+"id": "pharmacy-0081",
+"term": "fermentation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A biochemical process in which microorganisms transform a substrate."
+},
+{
+"id": "pharmacy-0082",
+"term": "formulary",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A reference listing medicines and guidance for their use."
+},
+{
+"id": "pharmacy-0083",
+"term": "formulation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The composition and dosage form of a medicinal product."
+},
+{
+"id": "pharmacy-0084",
+"term": "fungicide",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance that kills or inhibits fungi."
+},
+{
+"id": "pharmacy-0085",
+"term": "galenical",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Relating to medicines prepared from natural substances or traditional pharmaceutical methods."
+},
+{
+"id": "pharmacy-0086",
+"term": "gel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A semisolid system in which liquid is held within a three-dimensional network."
+},
+{
+"id": "pharmacy-0087",
+"term": "generic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Relating to a medicine identified by its active ingredient rather than a brand name."
+},
+{
+"id": "pharmacy-0088",
+"term": "granule",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A small aggregate of particles used as a pharmaceutical material or dose form."
+},
+{
+"id": "pharmacy-0089",
+"term": "hemolysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Destruction of red blood cells with release of their contents."
+},
+{
+"id": "pharmacy-0090",
+"term": "hygroscopic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Readily absorbing moisture from the air."
+},
+{
+"id": "pharmacy-0091",
+"term": "immunogenicity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The ability of a substance to provoke an immune response."
+},
+{
+"id": "pharmacy-0092",
+"term": "inactive ingredient",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A component of a medicine that is not responsible for its therapeutic effect."
+},
+{
+"id": "pharmacy-0093",
+"term": "incidence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The occurrence of new cases in a population over a specified period."
+},
+{
+"id": "pharmacy-0094",
+"term": "incompatibility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An undesirable physical or chemical interaction between ingredients or products."
+},
+{
+"id": "pharmacy-0095",
+"term": "inhalation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Administration of a medicine by breathing it into the lungs."
+},
+{
+"id": "pharmacy-0096",
+"term": "injection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Administration of a medicine through a needle into tissue or a vessel."
+},
+{
+"id": "pharmacy-0097",
+"term": "innate",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Present naturally rather than acquired through treatment or experience."
+},
+{
+"id": "pharmacy-0098",
+"term": "intravenous",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Delivered directly into a vein."
+},
+{
+"id": "pharmacy-0099",
+"term": "in vitro",
+"level": "C1",
+"pos": "adv",
+"definition_en": "Performed outside a living organism, usually in a laboratory vessel."
+},
+{
+"id": "pharmacy-0100",
+"term": "in vivo",
+"level": "C1",
+"pos": "adv",
+"definition_en": "Performed within a living organism."
+},
+{
+"id": "pharmacy-0101",
+"term": "ionization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The formation of ions from atoms or molecules."
+},
+{
+"id": "pharmacy-0102",
+"term": "isotonic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Having a solute concentration comparable to that of a reference body fluid."
+}
+]
+}

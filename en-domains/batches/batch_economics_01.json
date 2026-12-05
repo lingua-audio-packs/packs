@@ -1,0 +1,798 @@
+{
+"domain": "economics",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "economics-0001",
+"term": "aggregate demand",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الطلب الكلي."
+},
+{
+"id": "economics-0002",
+"term": "aggregate supply",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to العرض الكلي."
+},
+{
+"id": "economics-0003",
+"term": "allocation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التخصيص."
+},
+{
+"id": "economics-0004",
+"term": "allocative efficiency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الكفاءة التخصيصية."
+},
+{
+"id": "economics-0005",
+"term": "appreciation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to ارتفاع قيمة العملة."
+},
+{
+"id": "economics-0006",
+"term": "arbitrage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المراجحة."
+},
+{
+"id": "economics-0007",
+"term": "asymmetric information",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المعلومات غير المتماثلة."
+},
+{
+"id": "economics-0008",
+"term": "austerity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التقشف."
+},
+{
+"id": "economics-0009",
+"term": "balance of payments",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to ميزان المدفوعات."
+},
+{
+"id": "economics-0010",
+"term": "balance of trade",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الميزان التجاري."
+},
+{
+"id": "economics-0011",
+"term": "barrier to entry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to حاجز الدخول."
+},
+{
+"id": "economics-0012",
+"term": "behavioral economics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد السلوكي."
+},
+{
+"id": "economics-0013",
+"term": "benchmark",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to المعيار المرجعي."
+},
+{
+"id": "economics-0014",
+"term": "bilateral trade",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التجارة الثنائية."
+},
+{
+"id": "economics-0015",
+"term": "black market",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السوق السوداء."
+},
+{
+"id": "economics-0016",
+"term": "bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السند."
+},
+{
+"id": "economics-0017",
+"term": "boom",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الازدهار الاقتصادي."
+},
+{
+"id": "economics-0018",
+"term": "budget deficit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to عجز الميزانية."
+},
+{
+"id": "economics-0019",
+"term": "budget surplus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to فائض الميزانية."
+},
+{
+"id": "economics-0020",
+"term": "business cycle",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الدورة الاقتصادية."
+},
+{
+"id": "economics-0021",
+"term": "capital",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to رأس المال."
+},
+{
+"id": "economics-0022",
+"term": "capital account",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to حساب رأس المال."
+},
+{
+"id": "economics-0023",
+"term": "capital flight",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to هروب رأس المال."
+},
+{
+"id": "economics-0024",
+"term": "capital gain",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to مكسب رأسمالي."
+},
+{
+"id": "economics-0025",
+"term": "capital intensity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to كثافة رأس المال."
+},
+{
+"id": "economics-0026",
+"term": "capital market",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to سوق رأس المال."
+},
+{
+"id": "economics-0027",
+"term": "capitalism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الرأسمالية."
+},
+{
+"id": "economics-0028",
+"term": "cartel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to اتحاد احتكاري."
+},
+{
+"id": "economics-0029",
+"term": "cash flow",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التدفق النقدي."
+},
+{
+"id": "economics-0030",
+"term": "central bank",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to البنك المركزي."
+},
+{
+"id": "economics-0031",
+"term": "circular flow",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التدفق الدائري."
+},
+{
+"id": "economics-0032",
+"term": "classical economics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد الكلاسيكي."
+},
+{
+"id": "economics-0033",
+"term": "closed economy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد المغلق."
+},
+{
+"id": "economics-0034",
+"term": "coefficient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المعامل."
+},
+{
+"id": "economics-0035",
+"term": "collateral",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الضمان."
+},
+{
+"id": "economics-0036",
+"term": "command economy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد الموجّه."
+},
+{
+"id": "economics-0037",
+"term": "comparative advantage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الميزة النسبية."
+},
+{
+"id": "economics-0038",
+"term": "competition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to المنافسة."
+},
+{
+"id": "economics-0039",
+"term": "complement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to السلعة المكملة."
+},
+{
+"id": "economics-0040",
+"term": "compound interest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الفائدة المركبة."
+},
+{
+"id": "economics-0041",
+"term": "consumer confidence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to ثقة المستهلك."
+},
+{
+"id": "economics-0042",
+"term": "consumer price index",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to مؤشر أسعار المستهلك."
+},
+{
+"id": "economics-0043",
+"term": "consumer surplus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to فائض المستهلك."
+},
+{
+"id": "economics-0044",
+"term": "consumption",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاستهلاك."
+},
+{
+"id": "economics-0045",
+"term": "contraction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الانكماش الاقتصادي."
+},
+{
+"id": "economics-0046",
+"term": "convertibility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to قابلية التحويل."
+},
+{
+"id": "economics-0047",
+"term": "corporate tax",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to ضريبة الشركات."
+},
+{
+"id": "economics-0048",
+"term": "correlation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الارتباط."
+},
+{
+"id": "economics-0049",
+"term": "cost-benefit analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to تحليل التكلفة والمنفعة."
+},
+{
+"id": "economics-0050",
+"term": "cost-push inflation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التضخم الناتج عن ارتفاع التكاليف."
+},
+{
+"id": "economics-0051",
+"term": "credit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الائتمان."
+},
+{
+"id": "economics-0052",
+"term": "credit crunch",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to أزمة الائتمان."
+},
+{
+"id": "economics-0053",
+"term": "crowding out",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المزاحمة."
+},
+{
+"id": "economics-0054",
+"term": "currency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to العملة."
+},
+{
+"id": "economics-0055",
+"term": "currency peg",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to ربط العملة."
+},
+{
+"id": "economics-0056",
+"term": "current account",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الحساب الجاري."
+},
+{
+"id": "economics-0057",
+"term": "cyclical unemployment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to البطالة الدورية."
+},
+{
+"id": "economics-0058",
+"term": "debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الدين."
+},
+{
+"id": "economics-0059",
+"term": "debt-to-GDP ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to نسبة الدين إلى الناتج المحلي الإجمالي."
+},
+{
+"id": "economics-0060",
+"term": "deflation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الانكماش السعري."
+},
+{
+"id": "economics-0061",
+"term": "demand",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الطلب."
+},
+{
+"id": "economics-0062",
+"term": "demand curve",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to منحنى الطلب."
+},
+{
+"id": "economics-0063",
+"term": "depreciation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to انخفاض قيمة العملة."
+},
+{
+"id": "economics-0064",
+"term": "derivative",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المشتق المالي."
+},
+{
+"id": "economics-0065",
+"term": "devaluation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to خفض قيمة العملة."
+},
+{
+"id": "economics-0066",
+"term": "disposable income",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الدخل المتاح."
+},
+{
+"id": "economics-0067",
+"term": "distribution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التوزيع."
+},
+{
+"id": "economics-0068",
+"term": "dividend",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to توزيع الأرباح."
+},
+{
+"id": "economics-0069",
+"term": "economic growth",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to النمو الاقتصادي."
+},
+{
+"id": "economics-0070",
+"term": "economic rent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الريع الاقتصادي."
+},
+{
+"id": "economics-0071",
+"term": "economic shock",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الصدمة الاقتصادية."
+},
+{
+"id": "economics-0072",
+"term": "econometrics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد القياسي."
+},
+{
+"id": "economics-0073",
+"term": "economies of scale",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to وفورات الحجم."
+},
+{
+"id": "economics-0074",
+"term": "economy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد."
+},
+{
+"id": "economics-0075",
+"term": "elasticity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المرونة."
+},
+{
+"id": "economics-0076",
+"term": "equilibrium",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التوازن."
+},
+{
+"id": "economics-0077",
+"term": "equity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الإنصاف."
+},
+{
+"id": "economics-0078",
+"term": "equity market",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to سوق الأسهم."
+},
+{
+"id": "economics-0079",
+"term": "exchange rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to سعر الصرف."
+},
+{
+"id": "economics-0080",
+"term": "externality",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الأثر الخارجي."
+},
+{
+"id": "economics-0081",
+"term": "factor market",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to سوق عوامل الإنتاج."
+},
+{
+"id": "economics-0082",
+"term": "factor of production",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to عامل من عوامل الإنتاج."
+},
+{
+"id": "economics-0083",
+"term": "fiat money",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to النقود الإلزامية."
+},
+{
+"id": "economics-0084",
+"term": "fiscal policy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السياسة المالية."
+},
+{
+"id": "economics-0085",
+"term": "fixed cost",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التكلفة الثابتة."
+},
+{
+"id": "economics-0086",
+"term": "fixed exchange rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to سعر الصرف الثابت."
+},
+{
+"id": "economics-0087",
+"term": "foreign direct investment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الاستثمار الأجنبي المباشر."
+},
+{
+"id": "economics-0088",
+"term": "free trade",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التجارة الحرة."
+},
+{
+"id": "economics-0089",
+"term": "frictional unemployment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to البطالة الاحتكاكية."
+},
+{
+"id": "economics-0090",
+"term": "game theory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to نظرية الألعاب."
+},
+{
+"id": "economics-0091",
+"term": "gini coefficient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to معامل جيني."
+},
+{
+"id": "economics-0092",
+"term": "gross domestic product",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الناتج المحلي الإجمالي."
+},
+{
+"id": "economics-0093",
+"term": "gross national income",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الدخل القومي الإجمالي."
+},
+{
+"id": "economics-0094",
+"term": "gross national product",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الناتج القومي الإجمالي."
+},
+{
+"id": "economics-0095",
+"term": "human capital",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to رأس المال البشري."
+},
+{
+"id": "economics-0096",
+"term": "hyperinflation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التضخم المفرط."
+},
+{
+"id": "economics-0097",
+"term": "income effect",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to أثر الدخل."
+},
+{
+"id": "economics-0098",
+"term": "income inequality",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to عدم المساواة في الدخل."
+},
+{
+"id": "economics-0099",
+"term": "income tax",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to ضريبة الدخل."
+},
+{
+"id": "economics-0100",
+"term": "index",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to المؤشر."
+},
+{
+"id": "economics-0101",
+"term": "indifference curve",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to منحنى السواء."
+},
+{
+"id": "economics-0102",
+"term": "industrial policy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to السياسة الصناعية."
+},
+{
+"id": "economics-0103",
+"term": "inflation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التضخم."
+},
+{
+"id": "economics-0104",
+"term": "inflation targeting",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to استهداف التضخم."
+},
+{
+"id": "economics-0105",
+"term": "infrastructure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to البنية التحتية."
+},
+{
+"id": "economics-0106",
+"term": "input",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to المدخل."
+},
+{
+"id": "economics-0107",
+"term": "interest rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to سعر الفائدة."
+},
+{
+"id": "economics-0108",
+"term": "intervention",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التدخل."
+},
+{
+"id": "economics-0109",
+"term": "investment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاستثمار."
+},
+{
+"id": "economics-0110",
+"term": "invisible hand",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to اليد الخفية."
+},
+{
+"id": "economics-0111",
+"term": "labour force",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to القوة العاملة."
+},
+{
+"id": "economics-0112",
+"term": "labour productivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to إنتاجية العمل."
+},
+{
+"id": "economics-0113",
+"term": "laissez-faire",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to عدم التدخل."
+}
+]
+}

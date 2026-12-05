@@ -1,0 +1,770 @@
+{
+"domain": "finance_banking",
+"batch": 3,
+"of": 3,
+"terms": [
+{
+"id": "finance_banking-0221",
+"term": "deposit insurance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Protection that covers eligible bank deposits up to a stated limit"
+},
+{
+"id": "finance_banking-0222",
+"term": "non-performing loan",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A loan whose scheduled payments are seriously overdue or unlikely to be made"
+},
+{
+"id": "finance_banking-0223",
+"term": "loan loss provision",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An amount set aside for expected losses on loans"
+},
+{
+"id": "finance_banking-0224",
+"term": "stress test",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An analysis of how an institution performs under adverse scenarios"
+},
+{
+"id": "finance_banking-0225",
+"term": "prudential regulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Rules intended to preserve the safety and stability of financial institutions"
+},
+{
+"id": "finance_banking-0226",
+"term": "compliance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The act of following applicable rules or requirements"
+},
+{
+"id": "finance_banking-0227",
+"term": "anti-money laundering",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "Relating to controls that prevent disguising proceeds of crime"
+},
+{
+"id": "finance_banking-0228",
+"term": "know-your-customer",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "Relating to procedures for identifying and assessing customers"
+},
+{
+"id": "finance_banking-0229",
+"term": "money laundering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of disguising the criminal origin of funds"
+},
+{
+"id": "finance_banking-0230",
+"term": "fraud",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Intentional deception used to obtain an unfair financial advantage"
+},
+{
+"id": "finance_banking-0231",
+"term": "insider trading",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Trading securities using material non-public information"
+},
+{
+"id": "finance_banking-0232",
+"term": "market manipulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Conduct intended to distort market prices or trading activity"
+},
+{
+"id": "finance_banking-0233",
+"term": "conflict of interest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A situation in which competing interests could affect impartial judgment"
+},
+{
+"id": "finance_banking-0234",
+"term": "fiduciary",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "Relating to a duty to act loyally for another person’s benefit"
+},
+{
+"id": "finance_banking-0235",
+"term": "fiduciary duty",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A duty to act in the best interests of another party"
+},
+{
+"id": "finance_banking-0236",
+"term": "know-your-customer process",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Customer identification and risk-assessment procedures used by a financial institution"
+},
+{
+"id": "finance_banking-0237",
+"term": "insurance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A contract providing compensation for specified loss in exchange for a premium"
+},
+{
+"id": "finance_banking-0238",
+"term": "insurer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A company that provides insurance cover"
+},
+{
+"id": "finance_banking-0239",
+"term": "policyholder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or organization that owns an insurance policy"
+},
+{
+"id": "finance_banking-0240",
+"term": "premium payment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money paid for insurance cover"
+},
+{
+"id": "finance_banking-0241",
+"term": "claim",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A formal request for payment under an insurance policy"
+},
+{
+"id": "finance_banking-0242",
+"term": "indemnity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Compensation for a specified loss or liability"
+},
+{
+"id": "finance_banking-0243",
+"term": "underwriting",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The assessment of risk before issuing insurance or securities"
+},
+{
+"id": "finance_banking-0244",
+"term": "actuary",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A specialist who analyzes financial consequences of uncertainty and risk"
+},
+{
+"id": "finance_banking-0245",
+"term": "annuity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contract or investment that provides a series of payments"
+},
+{
+"id": "finance_banking-0246",
+"term": "pension fund",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A fund established to provide retirement benefits"
+},
+{
+"id": "finance_banking-0247",
+"term": "mutual fund",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An investment vehicle that pools money to buy a portfolio of assets"
+},
+{
+"id": "finance_banking-0248",
+"term": "exchange-traded fund",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An investment fund whose units trade on a stock exchange"
+},
+{
+"id": "finance_banking-0249",
+"term": "hedge fund",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A pooled investment fund using flexible and often complex strategies"
+},
+{
+"id": "finance_banking-0250",
+"term": "private equity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Investment in companies that are not publicly traded"
+},
+{
+"id": "finance_banking-0251",
+"term": "venture capital",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Investment in young businesses with high growth potential"
+},
+{
+"id": "finance_banking-0252",
+"term": "asset management",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Professional management of investments for clients"
+},
+{
+"id": "finance_banking-0253",
+"term": "wealth management",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Advisory and investment services for managing a client’s wealth"
+},
+{
+"id": "finance_banking-0254",
+"term": "fund manager",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A professional responsible for managing an investment fund"
+},
+{
+"id": "finance_banking-0255",
+"term": "custodian",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An institution that holds and safeguards financial assets for clients"
+},
+{
+"id": "finance_banking-0256",
+"term": "custody",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The safekeeping and administration of financial assets"
+},
+{
+"id": "finance_banking-0257",
+"term": "beneficial owner",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The person who ultimately enjoys ownership or control of an asset"
+},
+{
+"id": "finance_banking-0258",
+"term": "special purpose vehicle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A separate entity created for a defined financial or legal purpose"
+},
+{
+"id": "finance_banking-0259",
+"term": "securitization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The conversion of financial assets into tradable securities"
+},
+{
+"id": "finance_banking-0260",
+"term": "asset-backed security",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A security backed by a pool of loans or receivables"
+},
+{
+"id": "finance_banking-0261",
+"term": "mortgage-backed security",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A security backed by a pool of mortgage loans"
+},
+{
+"id": "finance_banking-0262",
+"term": "tranche",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A layer of securities with a distinct priority or risk profile"
+},
+{
+"id": "finance_banking-0263",
+"term": "structured finance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Finance arranged by combining assets or obligations into tailored instruments"
+},
+{
+"id": "finance_banking-0264",
+"term": "financial inclusion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Access to useful affordable financial services for individuals and businesses"
+},
+{
+"id": "finance_banking-0265",
+"term": "fintech",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Technology used to deliver or improve financial services"
+},
+{
+"id": "finance_banking-0266",
+"term": "cryptocurrency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A digital asset that uses cryptographic methods to record and transfer value"
+},
+{
+"id": "finance_banking-0267",
+"term": "blockchain",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A distributed record system that stores linked transaction data"
+},
+{
+"id": "finance_banking-0268",
+"term": "bitcoin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A widely used decentralized cryptocurrency"
+},
+{
+"id": "finance_banking-0269",
+"term": "stablecoin",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A digital token designed to maintain a relatively stable value"
+},
+{
+"id": "finance_banking-0270",
+"term": "initial coin offering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A fundraising event that sells newly issued digital tokens"
+},
+{
+"id": "finance_banking-0271",
+"term": "payment gateway",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A service that authorizes and processes online payments"
+},
+{
+"id": "finance_banking-0272",
+"term": "merchant account",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A business account that receives card payment proceeds"
+},
+{
+"id": "finance_banking-0273",
+"term": "chargeback",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A reversal of a card payment initiated through the card issuer"
+},
+{
+"id": "finance_banking-0274",
+"term": "letter of credit",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bank undertaking to pay a seller when stated conditions are met"
+},
+{
+"id": "finance_banking-0275",
+"term": "bank guarantee",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bank promise to meet a customer’s obligation if the customer fails"
+},
+{
+"id": "finance_banking-0276",
+"term": "trade finance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Financial services that support domestic and international trade"
+},
+{
+"id": "finance_banking-0277",
+"term": "invoice",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A document requesting payment for goods or services supplied"
+},
+{
+"id": "finance_banking-0278",
+"term": "invoice financing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Borrowing secured by unpaid invoices"
+},
+{
+"id": "finance_banking-0279",
+"term": "factoring",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Selling or assigning receivables to obtain cash before collection"
+},
+{
+"id": "finance_banking-0280",
+"term": "working capital cycle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The time and process between paying suppliers and collecting customer cash"
+},
+{
+"id": "finance_banking-0281",
+"term": "break-even point",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The level of activity at which total revenue equals total cost"
+},
+{
+"id": "finance_banking-0282",
+"term": "operating cost",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A cost incurred in the normal running of a business"
+},
+{
+"id": "finance_banking-0283",
+"term": "capital expenditure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Spending on long-term assets or improvements"
+},
+{
+"id": "finance_banking-0284",
+"term": "operating expenditure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Spending required for day-to-day operations"
+},
+{
+"id": "finance_banking-0285",
+"term": "sunk cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A cost already incurred that cannot be recovered"
+},
+{
+"id": "finance_banking-0286",
+"term": "opportunity cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The value of the best alternative forgone by a choice"
+},
+{
+"id": "finance_banking-0287",
+"term": "marginal cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The additional cost of producing one more unit"
+},
+{
+"id": "finance_banking-0288",
+"term": "marginal revenue",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The additional revenue from selling one more unit"
+},
+{
+"id": "finance_banking-0289",
+"term": "return on investment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A measure of gain or loss relative to the amount invested"
+},
+{
+"id": "finance_banking-0290",
+"term": "return on equity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Profit measured relative to shareholders’ equity"
+},
+{
+"id": "finance_banking-0291",
+"term": "return on assets",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Profit measured relative to total assets"
+},
+{
+"id": "finance_banking-0292",
+"term": "net present value",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The present value of future cash flows minus the initial investment"
+},
+{
+"id": "finance_banking-0293",
+"term": "internal rate of return",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The discount rate that makes an investment’s net present value zero"
+},
+{
+"id": "finance_banking-0294",
+"term": "enterprise value",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A measure of a company’s total operating value including debt and equity"
+},
+{
+"id": "finance_banking-0295",
+"term": "price-to-earnings ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A share-price measure comparing market price with earnings per share"
+},
+{
+"id": "finance_banking-0296",
+"term": "price-to-book ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A market valuation ratio comparing price with book value per share"
+},
+{
+"id": "finance_banking-0297",
+"term": "liquidity ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A ratio measuring the ability to meet short-term obligations"
+},
+{
+"id": "finance_banking-0298",
+"term": "current ratio",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Current assets divided by current liabilities"
+},
+{
+"id": "finance_banking-0299",
+"term": "quick ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Liquid current assets divided by current liabilities"
+},
+{
+"id": "finance_banking-0300",
+"term": "gross margin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Gross profit expressed as a proportion of revenue"
+},
+{
+"id": "finance_banking-0301",
+"term": "net margin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Net profit expressed as a proportion of revenue"
+},
+{
+"id": "finance_banking-0302",
+"term": "operating margin",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Operating profit expressed as a proportion of revenue"
+},
+{
+"id": "finance_banking-0303",
+"term": "leverage ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A ratio indicating the extent to which borrowing finances assets"
+},
+{
+"id": "finance_banking-0304",
+"term": "forecast",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An estimate of a future financial result or condition"
+},
+{
+"id": "finance_banking-0305",
+"term": "budget",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A plan showing expected income and expenditure"
+},
+{
+"id": "finance_banking-0306",
+"term": "budget deficit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The amount by which planned or actual spending exceeds income"
+},
+{
+"id": "finance_banking-0307",
+"term": "budget surplus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The amount by which income exceeds planned or actual spending"
+},
+{
+"id": "finance_banking-0308",
+"term": "projection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An estimate of a future result based on stated assumptions"
+},
+{
+"id": "finance_banking-0309",
+"term": "scenario analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An assessment of outcomes under different assumed conditions"
+},
+{
+"id": "finance_banking-0310",
+"term": "sensitivity analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An analysis of how results change when assumptions vary"
+},
+{
+"id": "finance_banking-0311",
+"term": "due diligence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Investigation performed before entering a transaction or investment"
+},
+{
+"id": "finance_banking-0312",
+"term": "merger",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The combination of two organizations into one"
+},
+{
+"id": "finance_banking-0313",
+"term": "acquisition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The purchase of control over a company or asset"
+},
+{
+"id": "finance_banking-0314",
+"term": "takeover",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The acquisition of control of a company by another party"
+},
+{
+"id": "finance_banking-0315",
+"term": "leveraged buyout",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An acquisition financed substantially with borrowed money"
+},
+{
+"id": "finance_banking-0316",
+"term": "divestment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The sale or disposal of an investment or business unit"
+},
+{
+"id": "finance_banking-0317",
+"term": "joint venture",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A business arrangement in which parties share ownership and control"
+},
+{
+"id": "finance_banking-0318",
+"term": "capital raising",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of obtaining funds through debt or equity"
+},
+{
+"id": "finance_banking-0319",
+"term": "private placement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A sale of securities to selected investors rather than the public"
+},
+{
+"id": "finance_banking-0320",
+"term": "initial capital",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money committed to start or launch a business or project"
+},
+{
+"id": "finance_banking-0321",
+"term": "venture",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A business project involving risk and expected return"
+},
+{
+"id": "finance_banking-0322",
+"term": "startup",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A newly established business seeking a scalable model"
+},
+{
+"id": "finance_banking-0323",
+"term": "franchise",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A business arrangement granting rights to use a brand or model"
+},
+{
+"id": "finance_banking-0324",
+"term": "royalty",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A payment for the right to use intellectual property or a resource"
+},
+{
+"id": "finance_banking-0325",
+"term": "escrow",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Money or property held by a third party until conditions are met"
+},
+{
+"id": "finance_banking-0326",
+"term": "invoice discounting",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Borrowing against invoices while retaining collection control"
+},
+{
+"id": "finance_banking-0327",
+"term": "remittance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money sent from one person or place to another"
+},
+{
+"id": "finance_banking-0328",
+"term": "payment processor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A service that handles authorization and settlement of payments"
+},
+{
+"id": "finance_banking-0329",
+"term": "cashless payment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A payment made without physical cash"
+}
+]
+}

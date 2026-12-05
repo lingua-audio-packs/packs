@@ -1,0 +1,812 @@
+{
+"domain": "chemistry",
+"batch": 3,
+"of": 3,
+"terms": [
+{
+"id": "chemistry-0235",
+"term": "retention time",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the time a component takes to pass through a chromatographic system"
+},
+{
+"id": "chemistry-0236",
+"term": "eluent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the fluid that carries substances through a chromatographic system"
+},
+{
+"id": "chemistry-0237",
+"term": "stationary phase",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the phase that remains fixed in a separation system"
+},
+{
+"id": "chemistry-0238",
+"term": "mobile phase",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the phase that moves through a separation system"
+},
+{
+"id": "chemistry-0239",
+"term": "selective electrode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an electrode responding preferentially to a particular ion"
+},
+{
+"id": "chemistry-0240",
+"term": "conductivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of a material or solution to conduct electric current"
+},
+{
+"id": "chemistry-0241",
+"term": "molar conductivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "conductivity attributed to one mole of electrolyte"
+},
+{
+"id": "chemistry-0242",
+"term": "redox potential",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a potential associated with the tendency to undergo electron transfer"
+},
+{
+"id": "chemistry-0243",
+"term": "standard electrode potential",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electrode potential measured under standard conditions"
+},
+{
+"id": "chemistry-0244",
+"term": "Faraday constant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electric charge per mole of elementary charges"
+},
+{
+"id": "chemistry-0245",
+"term": "fuel cell",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an electrochemical cell supplied continuously with reactants"
+},
+{
+"id": "chemistry-0246",
+"term": "battery",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device containing one or more electrochemical cells"
+},
+{
+"id": "chemistry-0247",
+"term": "photochemistry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of chemical effects and reactions caused by light"
+},
+{
+"id": "chemistry-0248",
+"term": "photocatalyst",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a catalyst activated by light"
+},
+{
+"id": "chemistry-0249",
+"term": "quantum yield",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the number of specified events per absorbed photon"
+},
+{
+"id": "chemistry-0250",
+"term": "radical",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a species with an unpaired electron"
+},
+{
+"id": "chemistry-0251",
+"term": "carbene",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a neutral species containing a divalent carbon atom with two nonbonding electrons"
+},
+{
+"id": "chemistry-0252",
+"term": "carbanion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an organic ion with a negatively charged carbon"
+},
+{
+"id": "chemistry-0253",
+"term": "carbocation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an organic ion with a positively charged carbon"
+},
+{
+"id": "chemistry-0254",
+"term": "electrophile",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a species that accepts an electron pair"
+},
+{
+"id": "chemistry-0255",
+"term": "nucleophile",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a species that donates an electron pair"
+},
+{
+"id": "chemistry-0256",
+"term": "leaving group",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an atom or group that departs with the bonding electrons in a reaction"
+},
+{
+"id": "chemistry-0257",
+"term": "transition metal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an element whose atom or ion has an incomplete d subshell"
+},
+{
+"id": "chemistry-0258",
+"term": "lanthanide",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an element in the lanthanide series"
+},
+{
+"id": "chemistry-0259",
+"term": "actinide",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an element in the actinide series"
+},
+{
+"id": "chemistry-0260",
+"term": "metalloid",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an element with properties intermediate between metals and nonmetals"
+},
+{
+"id": "chemistry-0261",
+"term": "rare earth element",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a member of the lanthanide series or closely related elements"
+},
+{
+"id": "chemistry-0262",
+"term": "silicate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a compound or anion containing silicon and oxygen"
+},
+{
+"id": "chemistry-0263",
+"term": "carbonate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a salt or ester of carbonic acid, or the carbonate ion"
+},
+{
+"id": "chemistry-0264",
+"term": "sulfate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a salt or ester of sulfuric acid, or the sulfate ion"
+},
+{
+"id": "chemistry-0265",
+"term": "nitrate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a salt or ester of nitric acid, or the nitrate ion"
+},
+{
+"id": "chemistry-0266",
+"term": "phosphate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a salt or ester of phosphoric acid, or the phosphate ion"
+},
+{
+"id": "chemistry-0267",
+"term": "ammonia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a compound of nitrogen and hydrogen with formula NH3"
+},
+{
+"id": "chemistry-0268",
+"term": "ammonium",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the positively charged ion formed by protonation of ammonia"
+},
+{
+"id": "chemistry-0269",
+"term": "benzene",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an aromatic hydrocarbon with a six-membered ring"
+},
+{
+"id": "chemistry-0270",
+"term": "ethanol",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an alcohol with formula C2H5OH"
+},
+{
+"id": "chemistry-0271",
+"term": "methanol",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the simplest alcohol, with formula CH3OH"
+},
+{
+"id": "chemistry-0272",
+"term": "acetone",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a common ketone with formula CH3COCH3"
+},
+{
+"id": "chemistry-0273",
+"term": "glucose",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a simple sugar with formula C6H12O6"
+},
+{
+"id": "chemistry-0274",
+"term": "cellulose",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a structural polysaccharide made of glucose units"
+},
+{
+"id": "chemistry-0275",
+"term": "silicone",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a polymer containing alternating silicon and oxygen atoms"
+},
+{
+"id": "chemistry-0276",
+"term": "ceramic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a hard inorganic material made by firing mineral compounds"
+},
+{
+"id": "chemistry-0277",
+"term": "composite",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material formed by combining distinct components to obtain useful properties"
+},
+{
+"id": "chemistry-0278",
+"term": "nanomaterial",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material with features controlled at the nanometre scale"
+},
+{
+"id": "chemistry-0279",
+"term": "biomaterial",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material designed to interact with a biological system"
+},
+{
+"id": "chemistry-0280",
+"term": "surfactant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance that lowers surface tension between phases"
+},
+{
+"id": "chemistry-0281",
+"term": "detergent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a surfactant formulation used to remove dirt or oils"
+},
+{
+"id": "chemistry-0282",
+"term": "plasticizer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an additive that increases the flexibility of a polymer"
+},
+{
+"id": "chemistry-0283",
+"term": "stabilizer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an additive that helps maintain a material’s chemical or physical properties"
+},
+{
+"id": "chemistry-0284",
+"term": "antioxidant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance that inhibits oxidation"
+},
+{
+"id": "chemistry-0285",
+"term": "preservative",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance used to slow unwanted chemical or biological change"
+},
+{
+"id": "chemistry-0286",
+"term": "buffering agent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance used to help resist pH change"
+},
+{
+"id": "chemistry-0287",
+"term": "desiccant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance used to remove moisture"
+},
+{
+"id": "chemistry-0288",
+"term": "hygroscopic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "readily absorbing moisture from the air"
+},
+{
+"id": "chemistry-0289",
+"term": "flammable",
+"level": "C1",
+"pos": "noun",
+"definition_en": "capable of catching fire readily"
+},
+{
+"id": "chemistry-0290",
+"term": "corrosive",
+"level": "C1",
+"pos": "noun",
+"definition_en": "capable of chemically damaging materials or tissue"
+},
+{
+"id": "chemistry-0291",
+"term": "toxic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "capable of causing harm at a sufficient exposure"
+},
+{
+"id": "chemistry-0292",
+"term": "carcinogenic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "capable of causing cancer"
+},
+{
+"id": "chemistry-0293",
+"term": "mutagenic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "capable of causing genetic mutations"
+},
+{
+"id": "chemistry-0294",
+"term": "volatile organic compound",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an organic compound that readily enters the gas phase"
+},
+{
+"id": "chemistry-0295",
+"term": "safety data sheet",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a document describing hazards, handling, and emergency information for a chemical"
+},
+{
+"id": "chemistry-0296",
+"term": "laboratory notebook",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dated record of procedures, observations, and results"
+},
+{
+"id": "chemistry-0297",
+"term": "reproducibility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to obtain consistent results under changed conditions or by another analyst"
+},
+{
+"id": "chemistry-0298",
+"term": "replicate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "one of several repeated measurements or experimental samples"
+},
+{
+"id": "chemistry-0299",
+"term": "blank sample",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sample without the analyte used to assess background"
+},
+{
+"id": "chemistry-0300",
+"term": "matrix",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the material containing the analyte in an analytical sample"
+},
+{
+"id": "chemistry-0301",
+"term": "standard deviation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of the spread of values around their mean"
+},
+{
+"id": "chemistry-0302",
+"term": "calorimetry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "measurement of heat transferred during a process"
+},
+{
+"id": "chemistry-0303",
+"term": "calorimeter",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an instrument for measuring heat changes"
+},
+{
+"id": "chemistry-0304",
+"term": "thermochemistry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of heat changes in chemical reactions"
+},
+{
+"id": "chemistry-0305",
+"term": "phase diagram",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a diagram showing stable phases under combinations of conditions"
+},
+{
+"id": "chemistry-0306",
+"term": "critical point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the temperature and pressure at which liquid and gas become indistinguishable"
+},
+{
+"id": "chemistry-0307",
+"term": "critical temperature",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the highest temperature at which a gas can be liquefied by pressure alone"
+},
+{
+"id": "chemistry-0308",
+"term": "vapor pressure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure exerted by vapor in equilibrium with its condensed phase"
+},
+{
+"id": "chemistry-0309",
+"term": "boiling point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the temperature at which a liquid’s vapor pressure equals surrounding pressure"
+},
+{
+"id": "chemistry-0310",
+"term": "melting point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the temperature at which a solid and liquid coexist in equilibrium"
+},
+{
+"id": "chemistry-0311",
+"term": "free energy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a thermodynamic quantity indicating the useful driving force of a process"
+},
+{
+"id": "chemistry-0312",
+"term": "Gibbs free energy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "free energy used to assess processes at constant temperature and pressure"
+},
+{
+"id": "chemistry-0313",
+"term": "chemical potential",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the change in free energy when the amount of a component changes"
+},
+{
+"id": "chemistry-0314",
+"term": "activity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an effective concentration used in thermodynamic calculations"
+},
+{
+"id": "chemistry-0315",
+"term": "fugacity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an effective pressure used for a real gas in thermodynamics"
+},
+{
+"id": "chemistry-0316",
+"term": "ideal gas",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a model gas whose particles have negligible volume and interactions"
+},
+{
+"id": "chemistry-0317",
+"term": "real gas",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a gas whose behavior differs from the ideal-gas model"
+},
+{
+"id": "chemistry-0318",
+"term": "partial pressure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure contributed by one component of a gas mixture"
+},
+{
+"id": "chemistry-0319",
+"term": "osmotic pressure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure needed to stop solvent flow through a semipermeable membrane"
+},
+{
+"id": "chemistry-0320",
+"term": "colligative property",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a solution property depending mainly on the number of dissolved particles"
+},
+{
+"id": "chemistry-0321",
+"term": "depression of freezing point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "lowering of a solvent’s freezing point by dissolved particles"
+},
+{
+"id": "chemistry-0322",
+"term": "elevation of boiling point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "raising of a solvent’s boiling point by dissolved particles"
+},
+{
+"id": "chemistry-0323",
+"term": "buffer range",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pH interval in which a buffer works effectively"
+},
+{
+"id": "chemistry-0324",
+"term": "acid–base indicator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dye that changes colour over a characteristic pH range"
+},
+{
+"id": "chemistry-0325",
+"term": "equivalence point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the point in a titration at which stoichiometric amounts have reacted"
+},
+{
+"id": "chemistry-0326",
+"term": "endpoint",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the observed signal used to mark completion of a titration"
+},
+{
+"id": "chemistry-0327",
+"term": "conjugate acid",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the species formed when a base accepts a proton"
+},
+{
+"id": "chemistry-0328",
+"term": "conjugate base",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the species formed when an acid donates a proton"
+},
+{
+"id": "chemistry-0329",
+"term": "pKa",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the negative logarithm of an acid dissociation constant"
+},
+{
+"id": "chemistry-0330",
+"term": "dissociation constant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an equilibrium constant for separation into simpler species or ions"
+},
+{
+"id": "chemistry-0331",
+"term": "solvation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "interaction of solvent molecules with a dissolved species"
+},
+{
+"id": "chemistry-0332",
+"term": "hydration shell",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the layer of water molecules surrounding an ion or solute"
+},
+{
+"id": "chemistry-0333",
+"term": "common-ion effect",
+"level": "C1",
+"pos": "noun",
+"definition_en": "reduction in solubility caused by adding an ion already present"
+},
+{
+"id": "chemistry-0334",
+"term": "buffered solution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a solution whose pH is stabilized by a weak acid–base pair"
+},
+{
+"id": "chemistry-0335",
+"term": "chemical equilibrium constant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a value describing the composition of a system at equilibrium"
+},
+{
+"id": "chemistry-0336",
+"term": "Le Chatelier principle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that an equilibrium shifts to oppose an imposed change"
+},
+{
+"id": "chemistry-0337",
+"term": "elementary reaction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a single step in a reaction mechanism"
+},
+{
+"id": "chemistry-0338",
+"term": "rate-determining step",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the slow step that most influences an overall reaction rate"
+},
+{
+"id": "chemistry-0339",
+"term": "catalytic cycle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sequence in which a catalyst is regenerated"
+},
+{
+"id": "chemistry-0340",
+"term": "activation barrier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the energy barrier separating reactants from products"
+},
+{
+"id": "chemistry-0341",
+"term": "reaction pathway",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the sequence of events connecting reactants and products"
+},
+{
+"id": "chemistry-0342",
+"term": "chemical formula",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a notation showing the elemental composition of a substance"
+},
+{
+"id": "chemistry-0343",
+"term": "balanced equation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a chemical equation with equal atom counts on both sides"
+},
+{
+"id": "chemistry-0344",
+"term": "molecular structure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the arrangement and connections of atoms in a molecule"
+},
+{
+"id": "chemistry-0345",
+"term": "three-dimensional structure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the spatial arrangement of a molecule in three dimensions"
+},
+{
+"id": "chemistry-0346",
+"term": "systematic nomenclature",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rule-based method for naming chemical substances"
+},
+{
+"id": "chemistry-0347",
+"term": "IUPAC name",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a chemical name assigned according to IUPAC nomenclature rules"
+},
+{
+"id": "chemistry-0348",
+"term": "CAS Registry Number",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a unique numerical identifier assigned to a chemical substance"
+},
+{
+"id": "chemistry-0349",
+"term": "chemical hazard",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a property that can cause harm under particular exposure conditions"
+}
+]
+}

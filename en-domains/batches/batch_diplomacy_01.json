@@ -1,0 +1,735 @@
+{
+"domain": "diplomacy",
+"batch": 1,
+"of": 3,
+"terms": [
+{
+"id": "diplomacy-0001",
+"term": "ambassador",
+"level": "B2",
+"pos": "n",
+"definition_en": "the highest-ranking diplomatic representative of a state in another state"
+},
+{
+"id": "diplomacy-0002",
+"term": "ambassador-at-large",
+"level": "C1",
+"pos": "n",
+"definition_en": "an ambassador assigned to a special mission rather than a resident embassy"
+},
+{
+"id": "diplomacy-0003",
+"term": "ambassadorial",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to an ambassador or an embassy"
+},
+{
+"id": "diplomacy-0004",
+"term": "ambassadress",
+"level": "C1",
+"pos": "n",
+"definition_en": "a woman who serves as an ambassador"
+},
+{
+"id": "diplomacy-0005",
+"term": "attaché",
+"level": "C1",
+"pos": "n",
+"definition_en": "a diplomatic official with a specialized area of responsibility"
+},
+{
+"id": "diplomacy-0006",
+"term": "chargé d'affaires",
+"level": "C1",
+"pos": "n",
+"definition_en": "a diplomat who temporarily heads an embassy when no ambassador is present"
+},
+{
+"id": "diplomacy-0007",
+"term": "consul",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official who protects a state's citizens and interests in a foreign city"
+},
+{
+"id": "diplomacy-0008",
+"term": "consulate",
+"level": "B2",
+"pos": "n",
+"definition_en": "an office where a consul performs official services"
+},
+{
+"id": "diplomacy-0009",
+"term": "consular",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to a consul or consulate"
+},
+{
+"id": "diplomacy-0010",
+"term": "corps diplomatique",
+"level": "C1",
+"pos": "n",
+"definition_en": "the diplomatic representatives accredited to a government"
+},
+{
+"id": "diplomacy-0011",
+"term": "diplomat",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official who represents a state and conducts international relations"
+},
+{
+"id": "diplomacy-0012",
+"term": "diplomatic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to diplomacy or tactful international relations"
+},
+{
+"id": "diplomacy-0013",
+"term": "diplomatically",
+"level": "C1",
+"pos": "adv",
+"definition_en": "in a tactful or diplomatic manner"
+},
+{
+"id": "diplomacy-0014",
+"term": "diplomacy",
+"level": "B2",
+"pos": "n",
+"definition_en": "the practice of managing relations between states through negotiation"
+},
+{
+"id": "diplomacy-0015",
+"term": "envoy",
+"level": "B2",
+"pos": "n",
+"definition_en": "a diplomatic representative sent on a particular mission"
+},
+{
+"id": "diplomacy-0016",
+"term": "envoy extraordinary",
+"level": "C1",
+"pos": "n",
+"definition_en": "a senior diplomatic representative with a special mission"
+},
+{
+"id": "diplomacy-0017",
+"term": "high commissioner",
+"level": "C1",
+"pos": "n",
+"definition_en": "a senior representative exchanged between Commonwealth states"
+},
+{
+"id": "diplomacy-0018",
+"term": "mission",
+"level": "B2",
+"pos": "n",
+"definition_en": "a diplomatic delegation or its official purpose"
+},
+{
+"id": "diplomacy-0019",
+"term": "missionary diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic engagement intended to promote a cause or policy"
+},
+{
+"id": "diplomacy-0020",
+"term": "nunciature",
+"level": "C1",
+"pos": "n",
+"definition_en": "the office or residence of a papal diplomatic representative"
+},
+{
+"id": "diplomacy-0021",
+"term": "plenipotentiary",
+"level": "C1",
+"pos": "n",
+"definition_en": "a representative authorized to act with full powers"
+},
+{
+"id": "diplomacy-0022",
+"term": "resident mission",
+"level": "C1",
+"pos": "n",
+"definition_en": "a permanent diplomatic representation in a foreign country"
+},
+{
+"id": "diplomacy-0023",
+"term": "special representative",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official appointed to handle a defined international issue"
+},
+{
+"id": "diplomacy-0024",
+"term": "spokesperson",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person authorized to speak officially for an organization or government"
+},
+{
+"id": "diplomacy-0025",
+"term": "state visit",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official visit by a head of state to another country"
+},
+{
+"id": "diplomacy-0026",
+"term": "summit",
+"level": "B2",
+"pos": "n",
+"definition_en": "a high-level meeting between national leaders"
+},
+{
+"id": "diplomacy-0027",
+"term": "back channel",
+"level": "C1",
+"pos": "n",
+"definition_en": "an unofficial and confidential route for diplomatic communication"
+},
+{
+"id": "diplomacy-0028",
+"term": "bilateral",
+"level": "B2",
+"pos": "adj",
+"definition_en": "involving two states or parties"
+},
+{
+"id": "diplomacy-0029",
+"term": "bilateralism",
+"level": "C1",
+"pos": "n",
+"definition_en": "the conduct of relations between two states"
+},
+{
+"id": "diplomacy-0030",
+"term": "multilateral",
+"level": "B2",
+"pos": "adj",
+"definition_en": "involving several states or parties"
+},
+{
+"id": "diplomacy-0031",
+"term": "multilateralism",
+"level": "C1",
+"pos": "n",
+"definition_en": "cooperation and negotiation among several states"
+},
+{
+"id": "diplomacy-0032",
+"term": "regionalism",
+"level": "C1",
+"pos": "n",
+"definition_en": "cooperation organized around a geographic region"
+},
+{
+"id": "diplomacy-0033",
+"term": "internationalism",
+"level": "C1",
+"pos": "n",
+"definition_en": "support for cooperation and common interests among nations"
+},
+{
+"id": "diplomacy-0034",
+"term": "intergovernmental",
+"level": "C1",
+"pos": "adj",
+"definition_en": "involving the governments of multiple states"
+},
+{
+"id": "diplomacy-0035",
+"term": "transnational",
+"level": "C1",
+"pos": "adj",
+"definition_en": "extending across or involving more than one nation"
+},
+{
+"id": "diplomacy-0036",
+"term": "foreign policy",
+"level": "B2",
+"pos": "n",
+"definition_en": "a government's strategy for dealing with other states"
+},
+{
+"id": "diplomacy-0037",
+"term": "foreign minister",
+"level": "B2",
+"pos": "n",
+"definition_en": "the government minister responsible for external relations"
+},
+{
+"id": "diplomacy-0038",
+"term": "foreign ministry",
+"level": "B2",
+"pos": "n",
+"definition_en": "the government department responsible for external relations"
+},
+{
+"id": "diplomacy-0039",
+"term": "external affairs",
+"level": "C1",
+"pos": "n",
+"definition_en": "a state's relations and dealings with other countries"
+},
+{
+"id": "diplomacy-0040",
+"term": "international relations",
+"level": "B2",
+"pos": "n",
+"definition_en": "the study and practice of relations among states and other global actors"
+},
+{
+"id": "diplomacy-0041",
+"term": "geopolitics",
+"level": "C1",
+"pos": "n",
+"definition_en": "the study of how geography and power shape international relations"
+},
+{
+"id": "diplomacy-0042",
+"term": "soft power",
+"level": "C1",
+"pos": "n",
+"definition_en": "influence gained through attraction and persuasion rather than force"
+},
+{
+"id": "diplomacy-0043",
+"term": "hard power",
+"level": "C1",
+"pos": "n",
+"definition_en": "influence exercised through military or economic pressure"
+},
+{
+"id": "diplomacy-0044",
+"term": "smart power",
+"level": "C1",
+"pos": "n",
+"definition_en": "the strategic combination of soft and hard power"
+},
+{
+"id": "diplomacy-0045",
+"term": "national interest",
+"level": "B2",
+"pos": "n",
+"definition_en": "a state's goals and priorities in external affairs"
+},
+{
+"id": "diplomacy-0046",
+"term": "strategic autonomy",
+"level": "C1",
+"pos": "n",
+"definition_en": "the capacity to pursue policy without undue external dependence"
+},
+{
+"id": "diplomacy-0047",
+"term": "sphere of influence",
+"level": "C1",
+"pos": "n",
+"definition_en": "an area where a state claims predominant political influence"
+},
+{
+"id": "diplomacy-0048",
+"term": "balance of power",
+"level": "B2",
+"pos": "n",
+"definition_en": "a distribution of power intended to prevent dominance by one state"
+},
+{
+"id": "diplomacy-0049",
+"term": "power vacuum",
+"level": "B2",
+"pos": "n",
+"definition_en": "a situation in which no state or authority effectively controls an area"
+},
+{
+"id": "diplomacy-0050",
+"term": "confidence-building measure",
+"level": "C1",
+"pos": "n",
+"definition_en": "an action designed to reduce suspicion between parties"
+},
+{
+"id": "diplomacy-0051",
+"term": "confidence-building",
+"level": "C1",
+"pos": "adj",
+"definition_en": "intended to reduce mistrust between parties"
+},
+{
+"id": "diplomacy-0052",
+"term": "strategic partnership",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal or sustained relationship for shared strategic goals"
+},
+{
+"id": "diplomacy-0053",
+"term": "friendship treaty",
+"level": "C1",
+"pos": "n",
+"definition_en": "a treaty expressing peaceful and cooperative relations"
+},
+{
+"id": "diplomacy-0054",
+"term": "non-aggression pact",
+"level": "C1",
+"pos": "n",
+"definition_en": "an agreement in which parties promise not to attack one another"
+},
+{
+"id": "diplomacy-0055",
+"term": "peace treaty",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal agreement ending a state of war"
+},
+{
+"id": "diplomacy-0056",
+"term": "armistice",
+"level": "B2",
+"pos": "n",
+"definition_en": "an agreement to stop fighting for a period or permanently"
+},
+{
+"id": "diplomacy-0057",
+"term": "ceasefire",
+"level": "B2",
+"pos": "n",
+"definition_en": "an agreed halt in hostilities"
+},
+{
+"id": "diplomacy-0058",
+"term": "truce",
+"level": "B2",
+"pos": "n",
+"definition_en": "a temporary suspension of fighting"
+},
+{
+"id": "diplomacy-0059",
+"term": "cessation of hostilities",
+"level": "C1",
+"pos": "n",
+"definition_en": "the ending or suspension of armed conflict"
+},
+{
+"id": "diplomacy-0060",
+"term": "peace process",
+"level": "B2",
+"pos": "n",
+"definition_en": "negotiations and measures intended to resolve a conflict"
+},
+{
+"id": "diplomacy-0061",
+"term": "peacekeeping",
+"level": "B2",
+"pos": "n",
+"definition_en": "the maintenance of peace by an international force or mission"
+},
+{
+"id": "diplomacy-0062",
+"term": "peacekeeper",
+"level": "B2",
+"pos": "n",
+"definition_en": "a member of an international force maintaining peace"
+},
+{
+"id": "diplomacy-0063",
+"term": "peacebuilding",
+"level": "C1",
+"pos": "n",
+"definition_en": "long-term work to prevent renewed conflict and strengthen peace"
+},
+{
+"id": "diplomacy-0064",
+"term": "peacemaking",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic efforts to negotiate an end to conflict"
+},
+{
+"id": "diplomacy-0065",
+"term": "preventive diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic action intended to prevent disputes from becoming violent"
+},
+{
+"id": "diplomacy-0066",
+"term": "conflict prevention",
+"level": "C1",
+"pos": "n",
+"definition_en": "measures intended to stop conflict from arising or escalating"
+},
+{
+"id": "diplomacy-0067",
+"term": "conflict resolution",
+"level": "B2",
+"pos": "n",
+"definition_en": "the process of addressing the causes of a dispute and reaching settlement"
+},
+{
+"id": "diplomacy-0068",
+"term": "conflict management",
+"level": "C1",
+"pos": "n",
+"definition_en": "efforts to limit the harm and escalation of a conflict"
+},
+{
+"id": "diplomacy-0069",
+"term": "conflict transformation",
+"level": "C1",
+"pos": "n",
+"definition_en": "a process that changes relationships and structures underlying conflict"
+},
+{
+"id": "diplomacy-0070",
+"term": "crisis diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic activity during an urgent international crisis"
+},
+{
+"id": "diplomacy-0071",
+"term": "shuttle diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "mediation in which an envoy travels between parties that do not meet directly"
+},
+{
+"id": "diplomacy-0072",
+"term": "track-one diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "official diplomacy conducted by governments"
+},
+{
+"id": "diplomacy-0073",
+"term": "track-two diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "unofficial dialogue involving non-governmental participants"
+},
+{
+"id": "diplomacy-0074",
+"term": "public diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "communication with foreign publics to explain and advance policy"
+},
+{
+"id": "diplomacy-0075",
+"term": "cultural diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "use of cultural exchange to improve international relations"
+},
+{
+"id": "diplomacy-0076",
+"term": "economic diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "use of economic relations and tools to pursue foreign-policy goals"
+},
+{
+"id": "diplomacy-0077",
+"term": "digital diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "use of digital communication and platforms in foreign affairs"
+},
+{
+"id": "diplomacy-0078",
+"term": "environmental diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "negotiation of international environmental interests and commitments"
+},
+{
+"id": "diplomacy-0079",
+"term": "vaccine diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "international engagement involving the supply or exchange of vaccines"
+},
+{
+"id": "diplomacy-0080",
+"term": "summit diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "direct diplomatic engagement by national leaders at a summit"
+},
+{
+"id": "diplomacy-0081",
+"term": "conference diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "negotiation conducted through an international conference"
+},
+{
+"id": "diplomacy-0082",
+"term": "mediation",
+"level": "B2",
+"pos": "n",
+"definition_en": "assistance by a neutral party to help disputants reach agreement"
+},
+{
+"id": "diplomacy-0083",
+"term": "mediator",
+"level": "B2",
+"pos": "n",
+"definition_en": "a neutral person or state that helps disputants negotiate"
+},
+{
+"id": "diplomacy-0084",
+"term": "good offices",
+"level": "C1",
+"pos": "n",
+"definition_en": "assistance offered by a third party to bring disputants together"
+},
+{
+"id": "diplomacy-0085",
+"term": "good-faith negotiation",
+"level": "C1",
+"pos": "n",
+"definition_en": "negotiation conducted honestly and with genuine intent to agree"
+},
+{
+"id": "diplomacy-0086",
+"term": "conciliation",
+"level": "C1",
+"pos": "n",
+"definition_en": "a process in which a third party helps parties settle a dispute"
+},
+{
+"id": "diplomacy-0087",
+"term": "conciliation commission",
+"level": "C1",
+"pos": "n",
+"definition_en": "a body established to help parties reach a conciliatory settlement"
+},
+{
+"id": "diplomacy-0088",
+"term": "arbitration",
+"level": "B2",
+"pos": "n",
+"definition_en": "a process in which a chosen tribunal decides a dispute"
+},
+{
+"id": "diplomacy-0089",
+"term": "arbitrator",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person chosen to decide a dispute by arbitration"
+},
+{
+"id": "diplomacy-0090",
+"term": "adjudication",
+"level": "C1",
+"pos": "n",
+"definition_en": "formal determination of a dispute by an authorized body"
+},
+{
+"id": "diplomacy-0091",
+"term": "negotiation",
+"level": "B2",
+"pos": "n",
+"definition_en": "discussion aimed at reaching an agreement"
+},
+{
+"id": "diplomacy-0092",
+"term": "negotiator",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person who conducts negotiations"
+},
+{
+"id": "diplomacy-0093",
+"term": "dialogue",
+"level": "B2",
+"pos": "n",
+"definition_en": "an exchange of views intended to build understanding"
+},
+{
+"id": "diplomacy-0094",
+"term": "consultation",
+"level": "B2",
+"pos": "n",
+"definition_en": "a discussion held to seek views before making a decision"
+},
+{
+"id": "diplomacy-0095",
+"term": "engagement",
+"level": "B2",
+"pos": "n",
+"definition_en": "purposeful diplomatic contact with another party"
+},
+{
+"id": "diplomacy-0096",
+"term": "rapprochement",
+"level": "C1",
+"pos": "n",
+"definition_en": "the restoration or improvement of friendly relations"
+},
+{
+"id": "diplomacy-0097",
+"term": "reconciliation",
+"level": "B2",
+"pos": "n",
+"definition_en": "the restoration of friendly relations after disagreement"
+},
+{
+"id": "diplomacy-0098",
+"term": "normalization",
+"level": "C1",
+"pos": "n",
+"definition_en": "the restoration of ordinary relations between parties"
+},
+{
+"id": "diplomacy-0099",
+"term": "confidence",
+"level": "B2",
+"pos": "n",
+"definition_en": "trust between parties in a diplomatic relationship"
+},
+{
+"id": "diplomacy-0100",
+"term": "trust-building",
+"level": "C1",
+"pos": "n",
+"definition_en": "actions intended to develop mutual trust"
+},
+{
+"id": "diplomacy-0101",
+"term": "accommodation",
+"level": "C1",
+"pos": "n",
+"definition_en": "an adjustment that allows differing parties to coexist or agree"
+},
+{
+"id": "diplomacy-0102",
+"term": "compromise",
+"level": "B2",
+"pos": "n",
+"definition_en": "an agreement in which each side accepts less than it wanted"
+},
+{
+"id": "diplomacy-0103",
+"term": "concession",
+"level": "B2",
+"pos": "n",
+"definition_en": "something granted to the other side during negotiation"
+},
+{
+"id": "diplomacy-0104",
+"term": "reciprocity",
+"level": "C1",
+"pos": "n",
+"definition_en": "the practice of exchanging equivalent actions or benefits"
+}
+]
+}

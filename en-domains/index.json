@@ -1,0 +1,204 @@
+{
+ "count": 33,
+ "total_terms": 3583,
+ "files": [
+  {
+   "file": "batch_chemistry_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_chemistry_01.json",
+   "sha256": "040b86883de05ba9a1d54c654dda4e7c8f1d3fc337552e66753e4ad63479bb8b",
+   "terms": 117
+  },
+  {
+   "file": "batch_chemistry_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_chemistry_02.json",
+   "sha256": "b539b29a030f908529afb7aad4604d2e15627c9e0f5a9d193999e5b985c0c9bf",
+   "terms": 117
+  },
+  {
+   "file": "batch_chemistry_03.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_chemistry_03.json",
+   "sha256": "dc9183154c3642ef177442e22c47b0bd7431b52340a62f82efa23c4196ff7196",
+   "terms": 115
+  },
+  {
+   "file": "batch_civil_engineering_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_civil_engineering_01.json",
+   "sha256": "ad61af332ac882c8388c70571b98fceecb95d23ed02dded9a87a7971fddbc824",
+   "terms": 105
+  },
+  {
+   "file": "batch_civil_engineering_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_civil_engineering_02.json",
+   "sha256": "9f2f33b8168aea20845bb141e3f5f59c1ef17f849a8d34aabde8a22b1ca9b75f",
+   "terms": 105
+  },
+  {
+   "file": "batch_diplomacy_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_diplomacy_01.json",
+   "sha256": "ab161fabe3fcc2b4a533daea7abd0f295206e097a37f25fecf3595b14af7a11a",
+   "terms": 104
+  },
+  {
+   "file": "batch_diplomacy_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_diplomacy_02.json",
+   "sha256": "defec44aa582dd001ba8efcc26d5c700f6dd0f1bdb6ec40c6bc52abde1f2a7d5",
+   "terms": 104
+  },
+  {
+   "file": "batch_diplomacy_03.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_diplomacy_03.json",
+   "sha256": "f5f6dab89ef8f05e48ae96a86b779d4846028f561be067d8df864ca1aac01de9",
+   "terms": 102
+  },
+  {
+   "file": "batch_economics_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_economics_01.json",
+   "sha256": "90558293ab54ccbd46c045de51d1b2aa202de92e2e8104637e0662b52b3fc437",
+   "terms": 113
+  },
+  {
+   "file": "batch_economics_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_economics_02.json",
+   "sha256": "7aa7366a2af81b03076e807d57413c6d55612cdf84756145efcf3f36010467d7",
+   "terms": 113
+  },
+  {
+   "file": "batch_electrical_engineering_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_electrical_engineering_01.json",
+   "sha256": "c4b710ea821d2abc804585ad0e67ef9c3dc8a1b2e3c198cae059bae4c86c22cf",
+   "terms": 120
+  },
+  {
+   "file": "batch_electrical_engineering_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_electrical_engineering_02.json",
+   "sha256": "5ea6cecbda60038cbef079ad21b59b118dfc1f165febc403e121bb03c95e26b4",
+   "terms": 119
+  },
+  {
+   "file": "batch_finance_banking_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_finance_banking_01.json",
+   "sha256": "859374e5fe8e48e33ad1d848b1b738170c2f73deb9f8ab0c31d28def746c542b",
+   "terms": 110
+  },
+  {
+   "file": "batch_finance_banking_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_finance_banking_02.json",
+   "sha256": "49e3e5328e78b64d2820f72152fc6ff7dad25217764fff342054bd745c039a19",
+   "terms": 110
+  },
+  {
+   "file": "batch_finance_banking_03.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_finance_banking_03.json",
+   "sha256": "b35eaa0d92a58bbf38b25f6f47a72ff08327c7affea2f52b90739eb21efc1022",
+   "terms": 109
+  },
+  {
+   "file": "batch_law_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_law_01.json",
+   "sha256": "fcc5faf6d524a676622ee50e309f84b3a5ada06c6aeaff37aba5748c3b539b39",
+   "terms": 120
+  },
+  {
+   "file": "batch_law_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_law_02.json",
+   "sha256": "fc06e67e06e9861c8b521e2b065ed1f86c8b34fde160fa652a7716ec9e4df8ea",
+   "terms": 120
+  },
+  {
+   "file": "batch_mechanical_engineering_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_mechanical_engineering_01.json",
+   "sha256": "b6abf635d4ba1dd2c3598cd7876c8d1025c448adf6967b09dae66151a501cddc",
+   "terms": 100
+  },
+  {
+   "file": "batch_mechanical_engineering_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_mechanical_engineering_02.json",
+   "sha256": "5536cd15534a88004916df8333df0ea0168ec01b6ecb002a2f4055d878f3d53d",
+   "terms": 100
+  },
+  {
+   "file": "batch_medicine_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_medicine_01.json",
+   "sha256": "952aa2aa160f8ba4bd562f303a8c357849a28a645d1d406b75483002578e94ec",
+   "terms": 105
+  },
+  {
+   "file": "batch_medicine_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_medicine_02.json",
+   "sha256": "3282cf8c9a44a43d26749e80faf72ff64e6434658b5d62fbee7fc1868c64ff28",
+   "terms": 105
+  },
+  {
+   "file": "batch_pharmacy_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_pharmacy_01.json",
+   "sha256": "087cb4cf25511bfaf4e9f8eee87daa0eac31ba9cdcd315e3fdba3d3b2e03f175",
+   "terms": 102
+  },
+  {
+   "file": "batch_pharmacy_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_pharmacy_02.json",
+   "sha256": "80b5a74d488c25d46b0c55c96eb42dc432a7e59491a647dadd480e4038b3f292",
+   "terms": 101
+  },
+  {
+   "file": "batch_physics_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_physics_01.json",
+   "sha256": "d09dcb396a528a137d7a38c4b46e54d2ec404da8242c6e26da493b92de843d64",
+   "terms": 121
+  },
+  {
+   "file": "batch_physics_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_physics_02.json",
+   "sha256": "5fdc1d3326f8301439ae6d2458eb2e9f751d8bfd058bbcfbbbaea29379c774fe",
+   "terms": 120
+  },
+  {
+   "file": "batch_politics_government_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_politics_government_01.json",
+   "sha256": "c4f6b89b422d8323049ff702986b6311634379c923f7614a7e3efe0ab139e4d4",
+   "terms": 103
+  },
+  {
+   "file": "batch_politics_government_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_politics_government_02.json",
+   "sha256": "011d14d6bc53ec70f7e37179de5aafb234e60ed25bee1bb7115aa02d6ab7baea",
+   "terms": 103
+  },
+  {
+   "file": "batch_politics_government_03.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_politics_government_03.json",
+   "sha256": "5332c60adbdf73c5796a0f51264306fd93478115068544ce109809cbcfa344c3",
+   "terms": 103
+  },
+  {
+   "file": "batch_psychology_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_psychology_01.json",
+   "sha256": "2a295e56dd272891b96c330bdc0e51772b86503db8c6b178ed570e5f90d7df0b",
+   "terms": 104
+  },
+  {
+   "file": "batch_psychology_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_psychology_02.json",
+   "sha256": "a7d34f3cb6a23a80bd3bd701a3308917c90bca4c321c98f5ba784f793b193ec8",
+   "terms": 103
+  },
+  {
+   "file": "batch_structural_engineering_01.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_structural_engineering_01.json",
+   "sha256": "17e1f0db88ad7944cd4ab33332af0013648b5368964340ea5d1d15ff36932ec4",
+   "terms": 104
+  },
+  {
+   "file": "batch_structural_engineering_02.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_structural_engineering_02.json",
+   "sha256": "dd9c4044a44181376e38cd72263db29de406e04972e1aedd08b21e54923a5b9b",
+   "terms": 104
+  },
+  {
+   "file": "batch_structural_engineering_03.json",
+   "url": "https://raw.githubusercontent.com/lingua-audio-packs/packs/main/en-domains/batches/batch_structural_engineering_03.json",
+   "sha256": "a3bdeb8e42c5a449c6dba2f1ba4bf2dfb0781b8e2894134fc2e66bc5618271f7",
+   "terms": 102
+  }
+ ]
+}

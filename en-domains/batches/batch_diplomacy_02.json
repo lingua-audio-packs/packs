@@ -1,0 +1,735 @@
+{
+"domain": "diplomacy",
+"batch": 2,
+"of": 3,
+"terms": [
+{
+"id": "diplomacy-0105",
+"term": "mutuality",
+"level": "C1",
+"pos": "n",
+"definition_en": "a condition in which benefits or obligations are shared by both sides"
+},
+{
+"id": "diplomacy-0106",
+"term": "incentive",
+"level": "B2",
+"pos": "n",
+"definition_en": "a benefit offered to encourage a desired action"
+},
+{
+"id": "diplomacy-0107",
+"term": "leverage",
+"level": "C1",
+"pos": "n",
+"definition_en": "influence used to gain a desired outcome"
+},
+{
+"id": "diplomacy-0108",
+"term": "red line",
+"level": "C1",
+"pos": "n",
+"definition_en": "a limit that a party says it will not accept crossing"
+},
+{
+"id": "diplomacy-0109",
+"term": "sticking point",
+"level": "C1",
+"pos": "n",
+"definition_en": "an issue that prevents agreement in a negotiation"
+},
+{
+"id": "diplomacy-0110",
+"term": "bargaining",
+"level": "B2",
+"pos": "n",
+"definition_en": "discussion in which parties seek mutually acceptable terms"
+},
+{
+"id": "diplomacy-0111",
+"term": "bargaining chip",
+"level": "C1",
+"pos": "n",
+"definition_en": "an advantage or issue used to gain concessions"
+},
+{
+"id": "diplomacy-0112",
+"term": "agenda",
+"level": "B2",
+"pos": "n",
+"definition_en": "a list of issues to be discussed at a meeting"
+},
+{
+"id": "diplomacy-0113",
+"term": "agenda-setting",
+"level": "C1",
+"pos": "n",
+"definition_en": "the process of deciding which issues receive attention"
+},
+{
+"id": "diplomacy-0114",
+"term": "communiqué",
+"level": "C1",
+"pos": "n",
+"definition_en": "an official statement issued after a meeting"
+},
+{
+"id": "diplomacy-0115",
+"term": "joint statement",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official statement issued by two or more parties together"
+},
+{
+"id": "diplomacy-0116",
+"term": "press release",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official announcement for the media"
+},
+{
+"id": "diplomacy-0117",
+"term": "position paper",
+"level": "C1",
+"pos": "n",
+"definition_en": "a document explaining a party's views on an issue"
+},
+{
+"id": "diplomacy-0118",
+"term": "talks",
+"level": "B2",
+"pos": "n",
+"definition_en": "formal discussions intended to reach an agreement"
+},
+{
+"id": "diplomacy-0119",
+"term": "peace talks",
+"level": "B2",
+"pos": "n",
+"definition_en": "negotiations aimed at ending a conflict"
+},
+{
+"id": "diplomacy-0120",
+"term": "round of talks",
+"level": "C1",
+"pos": "n",
+"definition_en": "one phase or series of meetings in a negotiation"
+},
+{
+"id": "diplomacy-0121",
+"term": "plenary",
+"level": "C1",
+"pos": "n",
+"definition_en": "a meeting attended by all members of a conference or body"
+},
+{
+"id": "diplomacy-0122",
+"term": "working group",
+"level": "B2",
+"pos": "n",
+"definition_en": "a group formed to study an issue and develop proposals"
+},
+{
+"id": "diplomacy-0123",
+"term": "contact group",
+"level": "C1",
+"pos": "n",
+"definition_en": "a group of states coordinating diplomatic action on an issue"
+},
+{
+"id": "diplomacy-0124",
+"term": "steering committee",
+"level": "C1",
+"pos": "n",
+"definition_en": "a committee that guides the work of a negotiation or program"
+},
+{
+"id": "diplomacy-0125",
+"term": "secretariat",
+"level": "B2",
+"pos": "n",
+"definition_en": "the administrative office supporting an international organization"
+},
+{
+"id": "diplomacy-0126",
+"term": "rapporteur",
+"level": "C1",
+"pos": "n",
+"definition_en": "an appointed person who investigates an issue and reports findings"
+},
+{
+"id": "diplomacy-0127",
+"term": "facilitator",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person who makes discussion or agreement easier"
+},
+{
+"id": "diplomacy-0128",
+"term": "observer",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person or state attending without full decision-making rights"
+},
+{
+"id": "diplomacy-0129",
+"term": "observer status",
+"level": "C1",
+"pos": "n",
+"definition_en": "a status allowing participation without full membership rights"
+},
+{
+"id": "diplomacy-0130",
+"term": "accreditation",
+"level": "C1",
+"pos": "n",
+"definition_en": "official recognition of a diplomat or representative"
+},
+{
+"id": "diplomacy-0131",
+"term": "credentials",
+"level": "B2",
+"pos": "n",
+"definition_en": "documents proving a representative's authority or status"
+},
+{
+"id": "diplomacy-0132",
+"term": "agrément",
+"level": "C1",
+"pos": "n",
+"definition_en": "the receiving state's approval of a proposed ambassador"
+},
+{
+"id": "diplomacy-0133",
+"term": "persona non grata",
+"level": "C1",
+"pos": "n",
+"definition_en": "a foreign representative declared unacceptable by the host state"
+},
+{
+"id": "diplomacy-0134",
+"term": "immunity",
+"level": "B2",
+"pos": "n",
+"definition_en": "legal protection from certain actions or jurisdiction"
+},
+{
+"id": "diplomacy-0135",
+"term": "diplomatic immunity",
+"level": "B2",
+"pos": "n",
+"definition_en": "immunity granted to accredited diplomatic agents"
+},
+{
+"id": "diplomacy-0136",
+"term": "consular immunity",
+"level": "C1",
+"pos": "n",
+"definition_en": "immunity granted to consular officers for official acts"
+},
+{
+"id": "diplomacy-0137",
+"term": "diplomatic privilege",
+"level": "C1",
+"pos": "n",
+"definition_en": "a special protection or facility granted to diplomats"
+},
+{
+"id": "diplomacy-0138",
+"term": "inviolability",
+"level": "C1",
+"pos": "n",
+"definition_en": "protection from interference or entry under diplomatic law"
+},
+{
+"id": "diplomacy-0139",
+"term": "asylum",
+"level": "B2",
+"pos": "n",
+"definition_en": "protection granted by a state to a person fleeing persecution"
+},
+{
+"id": "diplomacy-0140",
+"term": "asylum seeker",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person seeking protection in another state"
+},
+{
+"id": "diplomacy-0141",
+"term": "refugee",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person unable or unwilling to return because of serious danger or persecution"
+},
+{
+"id": "diplomacy-0142",
+"term": "statelessness",
+"level": "C1",
+"pos": "n",
+"definition_en": "the condition of having no nationality recognized by any state"
+},
+{
+"id": "diplomacy-0143",
+"term": "extradition",
+"level": "C1",
+"pos": "n",
+"definition_en": "the formal transfer of a person to another state for prosecution or sentence"
+},
+{
+"id": "diplomacy-0144",
+"term": "deportation",
+"level": "B2",
+"pos": "n",
+"definition_en": "the official removal of a person from a state"
+},
+{
+"id": "diplomacy-0145",
+"term": "repatriation",
+"level": "C1",
+"pos": "n",
+"definition_en": "the return of a person to their state of origin"
+},
+{
+"id": "diplomacy-0146",
+"term": "humanitarian corridor",
+"level": "C1",
+"pos": "n",
+"definition_en": "a negotiated route for safe movement or delivery of aid"
+},
+{
+"id": "diplomacy-0147",
+"term": "humanitarian access",
+"level": "C1",
+"pos": "n",
+"definition_en": "the ability of aid workers to reach people in need"
+},
+{
+"id": "diplomacy-0148",
+"term": "humanitarian diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic action to protect people and secure humanitarian assistance"
+},
+{
+"id": "diplomacy-0149",
+"term": "sanction",
+"level": "B2",
+"pos": "n",
+"definition_en": "a restrictive measure imposed to influence a state or actor"
+},
+{
+"id": "diplomacy-0150",
+"term": "sanctions regime",
+"level": "C1",
+"pos": "n",
+"definition_en": "the organized set of sanctions applying to a target"
+},
+{
+"id": "diplomacy-0151",
+"term": "embargo",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official ban on trade or other dealings with a target"
+},
+{
+"id": "diplomacy-0152",
+"term": "trade restriction",
+"level": "B2",
+"pos": "n",
+"definition_en": "a rule limiting imports, exports, or other trade"
+},
+{
+"id": "diplomacy-0153",
+"term": "boycott",
+"level": "B2",
+"pos": "n",
+"definition_en": "a refusal to buy or deal with a country or organization as pressure"
+},
+{
+"id": "diplomacy-0154",
+"term": "countermeasure",
+"level": "C1",
+"pos": "n",
+"definition_en": "an action taken in response to another party's conduct"
+},
+{
+"id": "diplomacy-0155",
+"term": "retorsion",
+"level": "C1",
+"pos": "n",
+"definition_en": "an unfriendly but lawful response to another state's unfriendly act"
+},
+{
+"id": "diplomacy-0156",
+"term": "reprisal",
+"level": "C1",
+"pos": "n",
+"definition_en": "a response intended to punish or pressure after a hostile act"
+},
+{
+"id": "diplomacy-0157",
+"term": "ultimatum",
+"level": "B2",
+"pos": "n",
+"definition_en": "a final demand backed by a stated consequence"
+},
+{
+"id": "diplomacy-0158",
+"term": "warning",
+"level": "B2",
+"pos": "n",
+"definition_en": "a statement alerting a party to possible consequences"
+},
+{
+"id": "diplomacy-0159",
+"term": "condemnation",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official expression of strong disapproval"
+},
+{
+"id": "diplomacy-0160",
+"term": "protest note",
+"level": "C1",
+"pos": "n",
+"definition_en": "a formal diplomatic communication expressing objection"
+},
+{
+"id": "diplomacy-0161",
+"term": "demarche",
+"level": "C1",
+"pos": "n",
+"definition_en": "a formal diplomatic representation or request"
+},
+{
+"id": "diplomacy-0162",
+"term": "recall",
+"level": "B2",
+"pos": "n",
+"definition_en": "the official withdrawal of a diplomat or mission"
+},
+{
+"id": "diplomacy-0163",
+"term": "expulsion",
+"level": "B2",
+"pos": "n",
+"definition_en": "the official removal of a diplomat or mission from a country"
+},
+{
+"id": "diplomacy-0164",
+"term": "severance of relations",
+"level": "C1",
+"pos": "n",
+"definition_en": "the formal ending of diplomatic relations"
+},
+{
+"id": "diplomacy-0165",
+"term": "suspension of relations",
+"level": "C1",
+"pos": "n",
+"definition_en": "a temporary halt in diplomatic relations"
+},
+{
+"id": "diplomacy-0166",
+"term": "recognition",
+"level": "B2",
+"pos": "n",
+"definition_en": "formal acknowledgment of a state, government, or status"
+},
+{
+"id": "diplomacy-0167",
+"term": "recognition of a government",
+"level": "C1",
+"pos": "n",
+"definition_en": "formal acceptance that an authority represents a state"
+},
+{
+"id": "diplomacy-0168",
+"term": "state recognition",
+"level": "C1",
+"pos": "n",
+"definition_en": "formal acknowledgment that an entity qualifies as a state"
+},
+{
+"id": "diplomacy-0169",
+"term": "non-recognition",
+"level": "C1",
+"pos": "n",
+"definition_en": "a policy of withholding formal acknowledgment"
+},
+{
+"id": "diplomacy-0170",
+"term": "self-determination",
+"level": "C1",
+"pos": "n",
+"definition_en": "the right of a people to decide its political status"
+},
+{
+"id": "diplomacy-0171",
+"term": "sovereignty",
+"level": "B2",
+"pos": "n",
+"definition_en": "supreme authority of a state over its territory and affairs"
+},
+{
+"id": "diplomacy-0172",
+"term": "territorial integrity",
+"level": "C1",
+"pos": "n",
+"definition_en": "the principle that a state's territory should remain intact"
+},
+{
+"id": "diplomacy-0173",
+"term": "territorial dispute",
+"level": "B2",
+"pos": "n",
+"definition_en": "a disagreement over control or boundaries of territory"
+},
+{
+"id": "diplomacy-0174",
+"term": "border demarcation",
+"level": "C1",
+"pos": "n",
+"definition_en": "the marking of an agreed boundary on the ground"
+},
+{
+"id": "diplomacy-0175",
+"term": "boundary commission",
+"level": "C1",
+"pos": "n",
+"definition_en": "a body established to determine or mark a boundary"
+},
+{
+"id": "diplomacy-0176",
+"term": "maritime boundary",
+"level": "C1",
+"pos": "n",
+"definition_en": "a boundary dividing areas of jurisdiction at sea"
+},
+{
+"id": "diplomacy-0177",
+"term": "exclusive economic zone",
+"level": "C1",
+"pos": "n",
+"definition_en": "a sea zone in which a coastal state has specified economic rights"
+},
+{
+"id": "diplomacy-0178",
+"term": "non-intervention",
+"level": "C1",
+"pos": "n",
+"definition_en": "the principle of not interfering in another state's internal affairs"
+},
+{
+"id": "diplomacy-0179",
+"term": "intervention",
+"level": "B2",
+"pos": "n",
+"definition_en": "action by an outside state or body in a dispute or affairs"
+},
+{
+"id": "diplomacy-0180",
+"term": "occupation",
+"level": "B2",
+"pos": "n",
+"definition_en": "control of territory by a foreign military force"
+},
+{
+"id": "diplomacy-0181",
+"term": "annexation",
+"level": "C1",
+"pos": "n",
+"definition_en": "the incorporation of territory into another state's territory"
+},
+{
+"id": "diplomacy-0182",
+"term": "host state",
+"level": "B2",
+"pos": "n",
+"definition_en": "the state receiving a foreign mission or international event"
+},
+{
+"id": "diplomacy-0183",
+"term": "sending state",
+"level": "C1",
+"pos": "n",
+"definition_en": "the state that dispatches a diplomatic mission or representative"
+},
+{
+"id": "diplomacy-0184",
+"term": "third state",
+"level": "C1",
+"pos": "n",
+"definition_en": "a state that is not one of the principal parties to an issue"
+},
+{
+"id": "diplomacy-0185",
+"term": "neutrality",
+"level": "B2",
+"pos": "n",
+"definition_en": "the policy of not taking sides in a conflict"
+},
+{
+"id": "diplomacy-0186",
+"term": "non-alignment",
+"level": "C1",
+"pos": "n",
+"definition_en": "a policy of avoiding formal alignment with major power blocs"
+},
+{
+"id": "diplomacy-0187",
+"term": "alliance",
+"level": "B2",
+"pos": "n",
+"definition_en": "a relationship in which states agree to cooperate for shared aims"
+},
+{
+"id": "diplomacy-0188",
+"term": "coalition",
+"level": "B2",
+"pos": "n",
+"definition_en": "a temporary alliance formed for a particular purpose"
+},
+{
+"id": "diplomacy-0189",
+"term": "security guarantee",
+"level": "C1",
+"pos": "n",
+"definition_en": "a commitment to support another state's security"
+},
+{
+"id": "diplomacy-0190",
+"term": "collective security",
+"level": "C1",
+"pos": "n",
+"definition_en": "a system in which states jointly respond to threats to peace"
+},
+{
+"id": "diplomacy-0191",
+"term": "collective defence",
+"level": "C1",
+"pos": "n",
+"definition_en": "a commitment by members to defend one another"
+},
+{
+"id": "diplomacy-0192",
+"term": "mutual defence treaty",
+"level": "C1",
+"pos": "n",
+"definition_en": "a treaty committing parties to defend one another"
+},
+{
+"id": "diplomacy-0193",
+"term": "non-proliferation",
+"level": "C1",
+"pos": "n",
+"definition_en": "efforts to prevent the spread of especially nuclear weapons"
+},
+{
+"id": "diplomacy-0194",
+"term": "arms control",
+"level": "B2",
+"pos": "n",
+"definition_en": "international limits or arrangements concerning weapons"
+},
+{
+"id": "diplomacy-0195",
+"term": "disarmament",
+"level": "B2",
+"pos": "n",
+"definition_en": "the reduction or elimination of weapons and armed forces"
+},
+{
+"id": "diplomacy-0196",
+"term": "confidence and security-building measure",
+"level": "C1",
+"pos": "n",
+"definition_en": "an agreed step that reduces military uncertainty and risk"
+},
+{
+"id": "diplomacy-0197",
+"term": "security dilemma",
+"level": "C1",
+"pos": "n",
+"definition_en": "a situation where defensive actions make others feel less secure"
+},
+{
+"id": "diplomacy-0198",
+"term": "hybrid warfare",
+"level": "C1",
+"pos": "n",
+"definition_en": "a strategy combining military, political, economic, and information tools"
+},
+{
+"id": "diplomacy-0199",
+"term": "proxy war",
+"level": "C1",
+"pos": "n",
+"definition_en": "a conflict in which outside powers support opposing local actors"
+},
+{
+"id": "diplomacy-0200",
+"term": "insurgency",
+"level": "C1",
+"pos": "n",
+"definition_en": "an organized campaign by non-state forces against authority"
+},
+{
+"id": "diplomacy-0201",
+"term": "counterinsurgency",
+"level": "C1",
+"pos": "n",
+"definition_en": "action intended to defeat or contain an insurgency"
+},
+{
+"id": "diplomacy-0202",
+"term": "terrorism",
+"level": "B2",
+"pos": "n",
+"definition_en": "the use or threat of violence to create fear for political ends"
+},
+{
+"id": "diplomacy-0203",
+"term": "counterterrorism",
+"level": "C1",
+"pos": "n",
+"definition_en": "policies and actions intended to prevent or defeat terrorism"
+},
+{
+"id": "diplomacy-0204",
+"term": "peace enforcement",
+"level": "C1",
+"pos": "n",
+"definition_en": "coercive international action to restore or maintain peace"
+},
+{
+"id": "diplomacy-0205",
+"term": "mandate",
+"level": "B2",
+"pos": "n",
+"definition_en": "the authority or instructions given to a mission or body"
+},
+{
+"id": "diplomacy-0206",
+"term": "robust mandate",
+"level": "C1",
+"pos": "n",
+"definition_en": "a mandate authorizing substantial powers to carry out a mission"
+},
+{
+"id": "diplomacy-0207",
+"term": "rules-based order",
+"level": "C1",
+"pos": "n",
+"definition_en": "an international system organized around agreed rules and institutions"
+},
+{
+"id": "diplomacy-0208",
+"term": "international law",
+"level": "B2",
+"pos": "n",
+"definition_en": "the rules and principles governing relations among states and other actors"
+}
+]
+}

@@ -1,0 +1,847 @@
+{
+"domain": "electrical_engineering",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "electrical_engineering-0001",
+"term": "AC",
+"level": "B2",
+"pos": "noun",
+"definition_en": "alternating current that periodically reverses direction"
+},
+{
+"id": "electrical_engineering-0002",
+"term": "DC",
+"level": "B2",
+"pos": "noun",
+"definition_en": "direct current that flows in one direction"
+},
+{
+"id": "electrical_engineering-0003",
+"term": "ampere",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI unit of electric current"
+},
+{
+"id": "electrical_engineering-0004",
+"term": "amplifier",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit or device that increases signal amplitude"
+},
+{
+"id": "electrical_engineering-0005",
+"term": "amplification",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of increasing signal amplitude"
+},
+{
+"id": "electrical_engineering-0006",
+"term": "analog",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "representing quantities by continuously variable signals"
+},
+{
+"id": "electrical_engineering-0007",
+"term": "anode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electrode through which conventional current enters a device in a specified operating mode"
+},
+{
+"id": "electrical_engineering-0008",
+"term": "arc",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a luminous electrical discharge across a gap"
+},
+{
+"id": "electrical_engineering-0009",
+"term": "armature",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the winding or magnetic part in which voltage is induced in a machine"
+},
+{
+"id": "electrical_engineering-0010",
+"term": "attenuation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a reduction in signal strength"
+},
+{
+"id": "electrical_engineering-0011",
+"term": "band-pass filter",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a filter that passes a selected range of frequencies"
+},
+{
+"id": "electrical_engineering-0012",
+"term": "bandwidth",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the range of frequencies a system can transmit or process"
+},
+{
+"id": "electrical_engineering-0013",
+"term": "battery",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that converts stored chemical energy into electrical energy"
+},
+{
+"id": "electrical_engineering-0014",
+"term": "bias",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a deliberate operating voltage or current applied to a device"
+},
+{
+"id": "electrical_engineering-0015",
+"term": "bipolar junction transistor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a transistor using two types of semiconductor carrier"
+},
+{
+"id": "electrical_engineering-0016",
+"term": "bonding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "joining conductive parts to maintain electrical continuity"
+},
+{
+"id": "electrical_engineering-0017",
+"term": "busbar",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rigid conductor used to distribute electrical power"
+},
+{
+"id": "electrical_engineering-0018",
+"term": "capacitor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component that stores charge in an electric field"
+},
+{
+"id": "electrical_engineering-0019",
+"term": "capacitance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of a system to store charge per unit voltage"
+},
+{
+"id": "electrical_engineering-0020",
+"term": "cathode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electrode through which conventional current leaves a device in a specified mode"
+},
+{
+"id": "electrical_engineering-0021",
+"term": "cell",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a single electrochemical unit that produces electrical energy"
+},
+{
+"id": "electrical_engineering-0022",
+"term": "circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a complete conductive path for electric current"
+},
+{
+"id": "electrical_engineering-0023",
+"term": "circuit breaker",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an automatic switch that interrupts excessive current"
+},
+{
+"id": "electrical_engineering-0024",
+"term": "clamp",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a circuit that limits a voltage to a specified range"
+},
+{
+"id": "electrical_engineering-0025",
+"term": "coaxial cable",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a cable with concentric conductors separated by insulation"
+},
+{
+"id": "electrical_engineering-0026",
+"term": "commutator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a segmented rotary switch that reverses current in a motor armature"
+},
+{
+"id": "electrical_engineering-0027",
+"term": "conductance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the reciprocal of electrical resistance"
+},
+{
+"id": "electrical_engineering-0028",
+"term": "conductor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a material that permits electric charge to move readily"
+},
+{
+"id": "electrical_engineering-0029",
+"term": "connector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component that joins electrical conductors"
+},
+{
+"id": "electrical_engineering-0030",
+"term": "continuous rating",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the load a device can carry continuously under stated conditions"
+},
+{
+"id": "electrical_engineering-0031",
+"term": "control circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit that regulates the operation of equipment"
+},
+{
+"id": "electrical_engineering-0032",
+"term": "converter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that changes electrical energy from one form to another"
+},
+{
+"id": "electrical_engineering-0033",
+"term": "core",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the magnetic material inside a transformer or inductor"
+},
+{
+"id": "electrical_engineering-0034",
+"term": "corona",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a partial discharge around a high-voltage conductor"
+},
+{
+"id": "electrical_engineering-0035",
+"term": "current",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate of flow of electric charge"
+},
+{
+"id": "electrical_engineering-0036",
+"term": "current transformer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a transformer used to measure or protect against current"
+},
+{
+"id": "electrical_engineering-0037",
+"term": "cycle",
+"level": "B2",
+"pos": "noun",
+"definition_en": "one complete repetition of a periodic waveform"
+},
+{
+"id": "electrical_engineering-0038",
+"term": "diac",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bidirectional semiconductor device used for triggering"
+},
+{
+"id": "electrical_engineering-0039",
+"term": "dielectric",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an insulating material that can be polarized by an electric field"
+},
+{
+"id": "electrical_engineering-0040",
+"term": "dielectric strength",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the maximum electric field an insulator withstands before breakdown"
+},
+{
+"id": "electrical_engineering-0041",
+"term": "diode",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a semiconductor device that mainly conducts in one direction"
+},
+{
+"id": "electrical_engineering-0042",
+"term": "direct current",
+"level": "B2",
+"pos": "noun",
+"definition_en": "electric current with substantially constant direction"
+},
+{
+"id": "electrical_engineering-0043",
+"term": "discharge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the release of stored electric charge"
+},
+{
+"id": "electrical_engineering-0044",
+"term": "disconnector",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a switch used to isolate a circuit from its supply"
+},
+{
+"id": "electrical_engineering-0045",
+"term": "displacement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the charge induced on a dielectric boundary by an electric field"
+},
+{
+"id": "electrical_engineering-0046",
+"term": "distribution board",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a panel that distributes circuits from a supply"
+},
+{
+"id": "electrical_engineering-0047",
+"term": "duty cycle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the fraction of a period during which a signal is active"
+},
+{
+"id": "electrical_engineering-0048",
+"term": "eddy current",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a circulating current induced in a conductive material"
+},
+{
+"id": "electrical_engineering-0049",
+"term": "electrical energy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "energy associated with electric charge and electric fields"
+},
+{
+"id": "electrical_engineering-0050",
+"term": "electrical field",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the force field produced by electric charge"
+},
+{
+"id": "electrical_engineering-0051",
+"term": "electrical load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device or system that consumes electrical power"
+},
+{
+"id": "electrical_engineering-0052",
+"term": "electrical potential",
+"level": "C1",
+"pos": "noun",
+"definition_en": "potential energy per unit charge at a point"
+},
+{
+"id": "electrical_engineering-0053",
+"term": "electrode",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a conductor that makes electrical contact with a medium"
+},
+{
+"id": "electrical_engineering-0054",
+"term": "electrolyte",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance that conducts through mobile ions"
+},
+{
+"id": "electrical_engineering-0055",
+"term": "electromagnet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a magnet produced by electric current"
+},
+{
+"id": "electrical_engineering-0056",
+"term": "electromagnetic compatibility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to operate without unacceptable electromagnetic interference"
+},
+{
+"id": "electrical_engineering-0057",
+"term": "electromagnetic induction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the production of voltage by changing magnetic flux"
+},
+{
+"id": "electrical_engineering-0058",
+"term": "electromagnetic interference",
+"level": "C1",
+"pos": "noun",
+"definition_en": "unwanted disturbance caused by electromagnetic energy"
+},
+{
+"id": "electrical_engineering-0059",
+"term": "electromagnetism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the interaction of electric and magnetic phenomena"
+},
+{
+"id": "electrical_engineering-0060",
+"term": "electron",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a negatively charged subatomic particle"
+},
+{
+"id": "electrical_engineering-0061",
+"term": "electronics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study and application of circuits controlling electron flow"
+},
+{
+"id": "electrical_engineering-0062",
+"term": "electrostatic",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "relating to electric charges at rest"
+},
+{
+"id": "electrical_engineering-0063",
+"term": "electrostatics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of stationary electric charges"
+},
+{
+"id": "electrical_engineering-0064",
+"term": "emf",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the energy supplied per unit charge by a source"
+},
+{
+"id": "electrical_engineering-0065",
+"term": "encoder",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device that converts position or data into a coded signal"
+},
+{
+"id": "electrical_engineering-0066",
+"term": "energy meter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument that measures electrical energy consumption"
+},
+{
+"id": "electrical_engineering-0067",
+"term": "equivalent circuit",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a simplified circuit with the same external behavior"
+},
+{
+"id": "electrical_engineering-0068",
+"term": "excitation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the supply of energy that establishes a magnetic field in a machine"
+},
+{
+"id": "electrical_engineering-0069",
+"term": "fault",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an abnormal condition that can cause improper circuit operation"
+},
+{
+"id": "electrical_engineering-0070",
+"term": "fault current",
+"level": "C1",
+"pos": "noun",
+"definition_en": "current flowing because of an unintended electrical connection"
+},
+{
+"id": "electrical_engineering-0071",
+"term": "field winding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a winding that produces the magnetic field of a machine"
+},
+{
+"id": "electrical_engineering-0072",
+"term": "filter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit that selectively passes or rejects frequencies"
+},
+{
+"id": "electrical_engineering-0073",
+"term": "firmware",
+"level": "B2",
+"pos": "noun",
+"definition_en": "software stored in nonvolatile memory that controls hardware"
+},
+{
+"id": "electrical_engineering-0074",
+"term": "flux",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the amount of a field passing through a surface"
+},
+{
+"id": "electrical_engineering-0075",
+"term": "flux linkage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the total magnetic flux linked with a winding"
+},
+{
+"id": "electrical_engineering-0076",
+"term": "fuse",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a protective device that melts when current is excessive"
+},
+{
+"id": "electrical_engineering-0077",
+"term": "galvanic isolation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separation that prevents direct conductive current between circuits"
+},
+{
+"id": "electrical_engineering-0078",
+"term": "generator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that converts mechanical energy into electrical energy"
+},
+{
+"id": "electrical_engineering-0079",
+"term": "ground fault",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an unintended connection between a conductor and ground"
+},
+{
+"id": "electrical_engineering-0080",
+"term": "ground",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reference node or connection to earth"
+},
+{
+"id": "electrical_engineering-0081",
+"term": "half-wave rectifier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rectifier that uses one half of an AC waveform"
+},
+{
+"id": "electrical_engineering-0082",
+"term": "harmonic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sinusoidal component whose frequency is an integer multiple of the fundamental"
+},
+{
+"id": "electrical_engineering-0083",
+"term": "heat sink",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component that removes heat from an electronic device"
+},
+{
+"id": "electrical_engineering-0084",
+"term": "high-voltage",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "operating at a comparatively high electrical potential"
+},
+{
+"id": "electrical_engineering-0085",
+"term": "impedance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the opposition a circuit presents to alternating current"
+},
+{
+"id": "electrical_engineering-0086",
+"term": "inductance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a circuit property that opposes changes in current"
+},
+{
+"id": "electrical_engineering-0087",
+"term": "inductor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component that stores energy in a magnetic field"
+},
+{
+"id": "electrical_engineering-0088",
+"term": "insulation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "material or separation that prevents unwanted current flow"
+},
+{
+"id": "electrical_engineering-0089",
+"term": "insulator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a material with very low electrical conductivity"
+},
+{
+"id": "electrical_engineering-0090",
+"term": "integrated circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit containing interconnected components on one substrate"
+},
+{
+"id": "electrical_engineering-0091",
+"term": "inverter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that converts direct current to alternating current"
+},
+{
+"id": "electrical_engineering-0092",
+"term": "ion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an atom or molecule with a net electric charge"
+},
+{
+"id": "electrical_engineering-0093",
+"term": "isolation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "electrical separation between circuits or conductive parts"
+},
+{
+"id": "electrical_engineering-0094",
+"term": "junction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a point where conductors or semiconductor regions meet"
+},
+{
+"id": "electrical_engineering-0095",
+"term": "junction box",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an enclosure containing electrical connections"
+},
+{
+"id": "electrical_engineering-0096",
+"term": "Kirchhoff's current law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rule that current entering a node equals current leaving it"
+},
+{
+"id": "electrical_engineering-0097",
+"term": "Kirchhoff's voltage law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rule that algebraic voltage sum around a loop is zero"
+},
+{
+"id": "electrical_engineering-0098",
+"term": "load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component or system that consumes power"
+},
+{
+"id": "electrical_engineering-0099",
+"term": "load line",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a graph showing allowed combinations of voltage and current"
+},
+{
+"id": "electrical_engineering-0100",
+"term": "logic gate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit that performs a Boolean operation"
+},
+{
+"id": "electrical_engineering-0101",
+"term": "loop",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a closed conducting path in a circuit"
+},
+{
+"id": "electrical_engineering-0102",
+"term": "low-pass filter",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a filter that passes low frequencies and attenuates higher ones"
+},
+{
+"id": "electrical_engineering-0103",
+"term": "magnetic circuit",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a path followed by magnetic flux"
+},
+{
+"id": "electrical_engineering-0104",
+"term": "magnetic field",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a field produced by magnets or moving charge"
+},
+{
+"id": "electrical_engineering-0105",
+"term": "magnetic flux",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the measure of magnetic field through a surface"
+},
+{
+"id": "electrical_engineering-0106",
+"term": "magnetic reluctance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "opposition a magnetic circuit offers to flux"
+},
+{
+"id": "electrical_engineering-0107",
+"term": "magnetization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process of making a material magnetically ordered"
+},
+{
+"id": "electrical_engineering-0108",
+"term": "megohm",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a unit equal to one million ohms"
+},
+{
+"id": "electrical_engineering-0109",
+"term": "microcontroller",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an integrated circuit containing a processor and control peripherals"
+},
+{
+"id": "electrical_engineering-0110",
+"term": "MOSFET",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a field-effect transistor controlled by an insulated gate"
+},
+{
+"id": "electrical_engineering-0111",
+"term": "motor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that converts electrical energy into mechanical motion"
+},
+{
+"id": "electrical_engineering-0112",
+"term": "multimeter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument that measures several electrical quantities"
+},
+{
+"id": "electrical_engineering-0113",
+"term": "mutual inductance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "inductance caused in one circuit by changing current in another"
+},
+{
+"id": "electrical_engineering-0114",
+"term": "node",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a junction at which circuit elements share an electrical connection"
+},
+{
+"id": "electrical_engineering-0115",
+"term": "noise",
+"level": "B2",
+"pos": "noun",
+"definition_en": "unwanted random electrical or electromagnetic disturbance"
+},
+{
+"id": "electrical_engineering-0116",
+"term": "nominal voltage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the stated voltage used to designate a system or device"
+},
+{
+"id": "electrical_engineering-0117",
+"term": "nonlinear",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "not proportional to the applied input or state variable"
+},
+{
+"id": "electrical_engineering-0118",
+"term": "ohm",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI unit of electrical resistance"
+},
+{
+"id": "electrical_engineering-0119",
+"term": "Ohm's law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the relation stating that voltage equals current times resistance"
+},
+{
+"id": "electrical_engineering-0120",
+"term": "open circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit path interrupted so that current cannot flow"
+}
+]
+}

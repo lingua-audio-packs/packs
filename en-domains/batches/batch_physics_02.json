@@ -1,0 +1,847 @@
+{
+"domain": "physics",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "physics-0122",
+"term": "Boltzmann constant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the constant relating particle energy scales to temperature"
+},
+{
+"id": "physics-0123",
+"term": "conduction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "heat transfer through a material by microscopic interactions"
+},
+{
+"id": "physics-0124",
+"term": "convection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "heat transfer by bulk motion of a fluid"
+},
+{
+"id": "physics-0125",
+"term": "entropy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of energy dispersal or the number of accessible microstates"
+},
+{
+"id": "physics-0126",
+"term": "equation of state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a relation among thermodynamic variables of a system"
+},
+{
+"id": "physics-0127",
+"term": "heat capacity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "heat required to raise an object's temperature by one degree"
+},
+{
+"id": "physics-0128",
+"term": "latent heat",
+"level": "C1",
+"pos": "noun",
+"definition_en": "heat absorbed or released during a phase change at constant temperature"
+},
+{
+"id": "physics-0129",
+"term": "melting point",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the temperature at which a solid becomes liquid at a given pressure"
+},
+{
+"id": "physics-0130",
+"term": "phase transition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a change between states of matter"
+},
+{
+"id": "physics-0131",
+"term": "radiation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "energy transfer by electromagnetic waves or particles"
+},
+{
+"id": "physics-0132",
+"term": "specific heat capacity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "heat capacity per unit mass"
+},
+{
+"id": "physics-0133",
+"term": "thermal conductivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material's ability to conduct heat"
+},
+{
+"id": "physics-0134",
+"term": "thermal equilibrium",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state with no net heat flow between bodies"
+},
+{
+"id": "physics-0135",
+"term": "thermodynamics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of heat, work, temperature, and energy"
+},
+{
+"id": "physics-0136",
+"term": "triple point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure and temperature at which three phases coexist"
+},
+{
+"id": "physics-0137",
+"term": "vaporization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the change from liquid to gas"
+},
+{
+"id": "physics-0138",
+"term": "blackbody",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an ideal body that absorbs and emits radiation perfectly"
+},
+{
+"id": "physics-0139",
+"term": "Bohr model",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an early atomic model with quantized electron orbits"
+},
+{
+"id": "physics-0140",
+"term": "boson",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a particle with integer spin"
+},
+{
+"id": "physics-0141",
+"term": "classical mechanics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "mechanics based on macroscopic laws before quantum theory"
+},
+{
+"id": "physics-0142",
+"term": "Compton effect",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the increase in photon wavelength after scattering from an electron"
+},
+{
+"id": "physics-0143",
+"term": "de Broglie wavelength",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the wavelength associated with a moving particle"
+},
+{
+"id": "physics-0144",
+"term": "determinism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the view that a state and laws fix subsequent evolution"
+},
+{
+"id": "physics-0145",
+"term": "eigenvalue",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a value produced when an operator acts on its eigenstate"
+},
+{
+"id": "physics-0146",
+"term": "eigenvector",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a vector whose direction is unchanged by a linear operator"
+},
+{
+"id": "physics-0147",
+"term": "energy level",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an allowed value of energy in a quantized system"
+},
+{
+"id": "physics-0148",
+"term": "Fermi-Dirac statistics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "statistics describing identical fermions"
+},
+{
+"id": "physics-0149",
+"term": "fermion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a particle with half-integer spin"
+},
+{
+"id": "physics-0150",
+"term": "ground state",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the lowest energy state of a system"
+},
+{
+"id": "physics-0151",
+"term": "Heisenberg uncertainty principle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle limiting simultaneous precision of conjugate quantities"
+},
+{
+"id": "physics-0152",
+"term": "Higgs boson",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the particle associated with the Higgs field"
+},
+{
+"id": "physics-0153",
+"term": "hydrogen atom",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the simplest atom with one proton and one electron"
+},
+{
+"id": "physics-0154",
+"term": "neutrino",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a very weakly interacting electrically neutral particle"
+},
+{
+"id": "physics-0155",
+"term": "photon",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a quantum of electromagnetic radiation"
+},
+{
+"id": "physics-0156",
+"term": "Planck constant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the constant relating a photon's energy to its frequency"
+},
+{
+"id": "physics-0157",
+"term": "probability amplitude",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a complex quantity whose squared magnitude gives probability"
+},
+{
+"id": "physics-0158",
+"term": "quantization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "restriction of a physical quantity to discrete allowed values"
+},
+{
+"id": "physics-0159",
+"term": "quantum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a discrete unit of a physical quantity"
+},
+{
+"id": "physics-0160",
+"term": "quantum entanglement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "correlation between quantum systems that persists across distance"
+},
+{
+"id": "physics-0161",
+"term": "quantum field theory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the framework treating particles as excitations of fields"
+},
+{
+"id": "physics-0162",
+"term": "quantum mechanics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the theory of matter and energy at microscopic scales"
+},
+{
+"id": "physics-0163",
+"term": "quantum number",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a number specifying an allowed quantum state"
+},
+{
+"id": "physics-0164",
+"term": "Schrodinger equation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the equation governing the evolution of a quantum state"
+},
+{
+"id": "physics-0165",
+"term": "spin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "intrinsic angular momentum of a quantum particle"
+},
+{
+"id": "physics-0166",
+"term": "superposition state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a quantum state combining possible basis states"
+},
+{
+"id": "physics-0167",
+"term": "tunneling",
+"level": "B2",
+"pos": "noun",
+"definition_en": "passage through a classically forbidden barrier"
+},
+{
+"id": "physics-0168",
+"term": "uncertainty principle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a limit on simultaneous knowledge of conjugate variables"
+},
+{
+"id": "physics-0169",
+"term": "antimatter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "matter composed of antiparticles"
+},
+{
+"id": "physics-0170",
+"term": "antiparticle",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a particle with opposite conserved charges to a particle"
+},
+{
+"id": "physics-0171",
+"term": "baryon",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a composite particle made of three quarks"
+},
+{
+"id": "physics-0172",
+"term": "beta decay",
+"level": "C1",
+"pos": "noun",
+"definition_en": "radioactive decay involving emission of a beta particle"
+},
+{
+"id": "physics-0173",
+"term": "bottom quark",
+"level": "C1",
+"pos": "noun",
+"definition_en": "one of the six elementary quark flavors"
+},
+{
+"id": "physics-0174",
+"term": "branching ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the fraction of decays taking a particular channel"
+},
+{
+"id": "physics-0175",
+"term": "bunch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compact group of particles in an accelerator beam"
+},
+{
+"id": "physics-0176",
+"term": "collider",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an accelerator in which beams are made to collide"
+},
+{
+"id": "physics-0177",
+"term": "cross section",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of the likelihood of a specified particle interaction"
+},
+{
+"id": "physics-0178",
+"term": "decay channel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a possible transformation route for a decaying particle"
+},
+{
+"id": "physics-0179",
+"term": "decay constant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the probability per unit time that an unstable nucleus decays"
+},
+{
+"id": "physics-0180",
+"term": "detector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument that records particles or radiation"
+},
+{
+"id": "physics-0181",
+"term": "elementary particle",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a particle with no known substructure"
+},
+{
+"id": "physics-0182",
+"term": "exotic matter",
+"level": "C1",
+"pos": "noun",
+"definition_en": "matter with properties outside ordinary observed matter"
+},
+{
+"id": "physics-0183",
+"term": "gluon",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the gauge boson carrying the strong interaction"
+},
+{
+"id": "physics-0184",
+"term": "hadron",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a composite particle made of quarks"
+},
+{
+"id": "physics-0185",
+"term": "hadrons",
+"level": "C1",
+"pos": "noun",
+"definition_en": "particles governed by the strong interaction"
+},
+{
+"id": "physics-0186",
+"term": "lepton",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an elementary particle that does not experience the strong interaction"
+},
+{
+"id": "physics-0187",
+"term": "luminosity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the collision rate per area in a particle experiment"
+},
+{
+"id": "physics-0188",
+"term": "muon",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an unstable elementary particle similar to an electron"
+},
+{
+"id": "physics-0189",
+"term": "neutron",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an electrically neutral particle in an atomic nucleus"
+},
+{
+"id": "physics-0190",
+"term": "nuclear fission",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the splitting of a heavy nucleus into lighter nuclei"
+},
+{
+"id": "physics-0191",
+"term": "nuclear fusion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the joining of light nuclei into a heavier nucleus"
+},
+{
+"id": "physics-0192",
+"term": "nuclear radiation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "radiation emitted by unstable atomic nuclei"
+},
+{
+"id": "physics-0193",
+"term": "nucleus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the dense central region of an atom"
+},
+{
+"id": "physics-0194",
+"term": "particle accelerator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that increases the energy of charged particles"
+},
+{
+"id": "physics-0195",
+"term": "particle beam",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a directed stream of particles"
+},
+{
+"id": "physics-0196",
+"term": "particle physics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of fundamental particles and their interactions"
+},
+{
+"id": "physics-0197",
+"term": "pion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a meson involved in the strong interaction"
+},
+{
+"id": "physics-0198",
+"term": "proton",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a positively charged particle in an atomic nucleus"
+},
+{
+"id": "physics-0199",
+"term": "quark",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an elementary constituent of hadrons"
+},
+{
+"id": "physics-0200",
+"term": "radioactive decay",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the spontaneous transformation of an unstable nucleus"
+},
+{
+"id": "physics-0201",
+"term": "standard model",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the theory describing known elementary particles and interactions"
+},
+{
+"id": "physics-0202",
+"term": "strange quark",
+"level": "C1",
+"pos": "noun",
+"definition_en": "one of the six elementary quark flavors"
+},
+{
+"id": "physics-0203",
+"term": "strong interaction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the interaction binding quarks and affecting hadrons"
+},
+{
+"id": "physics-0204",
+"term": "tau lepton",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the heaviest charged lepton"
+},
+{
+"id": "physics-0205",
+"term": "top quark",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the heaviest known quark"
+},
+{
+"id": "physics-0206",
+"term": "weak interaction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the interaction responsible for beta decay and related processes"
+},
+{
+"id": "physics-0207",
+"term": "W boson",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a carrier of the charged weak interaction"
+},
+{
+"id": "physics-0208",
+"term": "Z boson",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a carrier of the neutral weak interaction"
+},
+{
+"id": "physics-0209",
+"term": "accretion disk",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rotating disk of matter falling toward a massive object"
+},
+{
+"id": "physics-0210",
+"term": "active galactic nucleus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bright galactic center powered by energetic processes"
+},
+{
+"id": "physics-0211",
+"term": "apparent magnitude",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a logarithmic measure of an object's brightness as seen from Earth"
+},
+{
+"id": "physics-0212",
+"term": "asteroid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a small rocky body orbiting the Sun"
+},
+{
+"id": "physics-0213",
+"term": "black hole",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a region from which no light can escape"
+},
+{
+"id": "physics-0214",
+"term": "cosmic microwave background",
+"level": "C1",
+"pos": "noun",
+"definition_en": "relic microwave radiation filling the universe"
+},
+{
+"id": "physics-0215",
+"term": "dark energy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the name for the unknown cause of cosmic accelerated expansion"
+},
+{
+"id": "physics-0216",
+"term": "dark matter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "matter inferred from gravity but not seen through emitted light"
+},
+{
+"id": "physics-0217",
+"term": "exoplanet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a planet orbiting a star beyond the Sun"
+},
+{
+"id": "physics-0218",
+"term": "galaxy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a gravitationally bound system of stars gas dust and dark matter"
+},
+{
+"id": "physics-0219",
+"term": "galaxy cluster",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a large group of galaxies bound by gravity"
+},
+{
+"id": "physics-0220",
+"term": "general relativity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the theory linking gravity with spacetime curvature"
+},
+{
+"id": "physics-0221",
+"term": "gravitational lensing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the bending and magnification of light by gravity"
+},
+{
+"id": "physics-0222",
+"term": "gravitational wave",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a ripple in spacetime produced by accelerating masses"
+},
+{
+"id": "physics-0223",
+"term": "light-year",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the distance light travels in one year"
+},
+{
+"id": "physics-0224",
+"term": "nebula",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a cloud of gas and dust in space"
+},
+{
+"id": "physics-0225",
+"term": "neutron star",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an extremely dense stellar remnant made mainly of neutrons"
+},
+{
+"id": "physics-0226",
+"term": "orbit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the curved path of a body under gravity"
+},
+{
+"id": "physics-0227",
+"term": "parsec",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an astronomical distance unit equal to about 3.26 light-years"
+},
+{
+"id": "physics-0228",
+"term": "pulsar",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rotating neutron star emitting regular beams of radiation"
+},
+{
+"id": "physics-0229",
+"term": "quasar",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an extremely luminous active galactic nucleus"
+},
+{
+"id": "physics-0230",
+"term": "redshift",
+"level": "C1",
+"pos": "noun",
+"definition_en": "shift of spectral lines toward longer wavelengths"
+},
+{
+"id": "physics-0231",
+"term": "relativity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "theories describing space time motion and gravity"
+},
+{
+"id": "physics-0232",
+"term": "satellite",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a body that orbits a larger body"
+},
+{
+"id": "physics-0233",
+"term": "Schwarzschild radius",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the event-horizon radius of a nonrotating uncharged black hole"
+},
+{
+"id": "physics-0234",
+"term": "solar wind",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the stream of charged particles from the Sun"
+},
+{
+"id": "physics-0235",
+"term": "special relativity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the theory of motion at constant relative velocity"
+},
+{
+"id": "physics-0236",
+"term": "spectroscopy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of how matter interacts with electromagnetic radiation"
+},
+{
+"id": "physics-0237",
+"term": "star",
+"level": "A1",
+"pos": "noun",
+"definition_en": "a luminous sphere of plasma held together by gravity"
+},
+{
+"id": "physics-0238",
+"term": "stellar evolution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the changes a star undergoes during its lifetime"
+},
+{
+"id": "physics-0239",
+"term": "supernova",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an explosive stellar event producing intense radiation"
+},
+{
+"id": "physics-0240",
+"term": "universe",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the totality of space time matter and energy"
+},
+{
+"id": "physics-0241",
+"term": "white dwarf",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the dense remnant of a low or intermediate mass star"
+}
+]
+}

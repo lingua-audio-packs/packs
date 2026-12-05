@@ -1,0 +1,742 @@
+{
+"domain": "medicine",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "medicine-0001",
+"term": "acute",
+"level": "B2",
+"pos": "adj",
+"definition_en": "beginning suddenly and lasting for a relatively short time"
+},
+{
+"id": "medicine-0002",
+"term": "adherence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extent to which a person follows an agreed treatment plan"
+},
+{
+"id": "medicine-0003",
+"term": "adjuvant therapy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "treatment given in addition to the main treatment"
+},
+{
+"id": "medicine-0004",
+"term": "adverse effect",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an unwanted effect caused by a medicine or treatment"
+},
+{
+"id": "medicine-0005",
+"term": "analgesic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a medicine used to relieve pain"
+},
+{
+"id": "medicine-0006",
+"term": "anatomy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the structure of the body and its parts"
+},
+{
+"id": "medicine-0007",
+"term": "anemia",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a condition in which the blood has too few red cells or too little hemoglobin"
+},
+{
+"id": "medicine-0008",
+"term": "anesthesia",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loss of sensation produced for a medical procedure"
+},
+{
+"id": "medicine-0009",
+"term": "aneurysm",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a weakened area in a blood vessel that bulges outward"
+},
+{
+"id": "medicine-0010",
+"term": "angiography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "imaging of blood vessels, usually after a contrast agent is given"
+},
+{
+"id": "medicine-0011",
+"term": "antibiotic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a medicine that acts against certain bacteria"
+},
+{
+"id": "medicine-0012",
+"term": "antibody",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a protein made by the immune system that recognizes a specific target"
+},
+{
+"id": "medicine-0013",
+"term": "anticoagulant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance or medicine that reduces blood clotting"
+},
+{
+"id": "medicine-0014",
+"term": "antidepressant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a medicine used to treat depressive disorders"
+},
+{
+"id": "medicine-0015",
+"term": "antigen",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance that can trigger a specific immune response"
+},
+{
+"id": "medicine-0016",
+"term": "antimicrobial",
+"level": "C1",
+"pos": "adj",
+"definition_en": "acting against microorganisms"
+},
+{
+"id": "medicine-0017",
+"term": "antiseptic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance used on living tissue to reduce microorganisms"
+},
+{
+"id": "medicine-0018",
+"term": "apnea",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a temporary pause in breathing"
+},
+{
+"id": "medicine-0019",
+"term": "artery",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a blood vessel that carries blood away from the heart"
+},
+{
+"id": "medicine-0020",
+"term": "arthralgia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "pain in a joint"
+},
+{
+"id": "medicine-0021",
+"term": "arthritis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "inflammation or disease affecting a joint"
+},
+{
+"id": "medicine-0022",
+"term": "aspiration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the drawing of material into the airway or the removal of fluid by suction"
+},
+{
+"id": "medicine-0023",
+"term": "assessment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a systematic evaluation of a person's condition"
+},
+{
+"id": "medicine-0024",
+"term": "asymptomatic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "showing no noticeable symptoms"
+},
+{
+"id": "medicine-0025",
+"term": "atrophy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a reduction in the size or strength of tissue or an organ"
+},
+{
+"id": "medicine-0026",
+"term": "biomarker",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measurable sign of a biological process or condition"
+},
+{
+"id": "medicine-0027",
+"term": "carcinoma",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a cancer arising from epithelial tissue"
+},
+{
+"id": "medicine-0028",
+"term": "cardiac",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the heart"
+},
+{
+"id": "medicine-0029",
+"term": "cardiology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the medical study and treatment of the heart"
+},
+{
+"id": "medicine-0030",
+"term": "catheter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a flexible tube inserted into the body for a medical purpose"
+},
+{
+"id": "medicine-0031",
+"term": "clinical",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to patient care or observation"
+},
+{
+"id": "medicine-0032",
+"term": "complication",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an additional problem that develops during a disease or treatment"
+},
+{
+"id": "medicine-0033",
+"term": "coronary",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the arteries that supply the heart"
+},
+{
+"id": "medicine-0034",
+"term": "delirium",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sudden disturbance of attention and awareness"
+},
+{
+"id": "medicine-0035",
+"term": "dermatitis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "inflammation of the skin"
+},
+{
+"id": "medicine-0036",
+"term": "disorder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a disturbance of normal body or mental function"
+},
+{
+"id": "medicine-0037",
+"term": "embolism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a blockage of a blood vessel by material carried in the bloodstream"
+},
+{
+"id": "medicine-0038",
+"term": "endoscopy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "examination of an internal body area with an endoscope"
+},
+{
+"id": "medicine-0039",
+"term": "excision",
+"level": "C1",
+"pos": "noun",
+"definition_en": "surgical removal of tissue or a lesion"
+},
+{
+"id": "medicine-0040",
+"term": "fibrosis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the formation of excess fibrous tissue"
+},
+{
+"id": "medicine-0041",
+"term": "genetic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to genes or heredity"
+},
+{
+"id": "medicine-0042",
+"term": "graft",
+"level": "C1",
+"pos": "noun",
+"definition_en": "tissue transplanted to repair or replace damaged tissue"
+},
+{
+"id": "medicine-0043",
+"term": "hematology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of blood and blood-forming tissues"
+},
+{
+"id": "medicine-0044",
+"term": "hormone",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a chemical messenger made by the body"
+},
+{
+"id": "medicine-0045",
+"term": "hypoxia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a condition in which tissues receive too little oxygen"
+},
+{
+"id": "medicine-0046",
+"term": "idiopathic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "having no identified cause"
+},
+{
+"id": "medicine-0047",
+"term": "incidence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the number of new cases in a population over a period"
+},
+{
+"id": "medicine-0048",
+"term": "infusion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "slow delivery of fluid or medicine into the body"
+},
+{
+"id": "medicine-0049",
+"term": "intravenous",
+"level": "B2",
+"pos": "adj",
+"definition_en": "administered into a vein"
+},
+{
+"id": "medicine-0050",
+"term": "ischemia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "inadequate blood supply to a tissue"
+},
+{
+"id": "medicine-0051",
+"term": "jaundice",
+"level": "B2",
+"pos": "noun",
+"definition_en": "yellowing of the skin or eyes"
+},
+{
+"id": "medicine-0052",
+"term": "lesion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an area of abnormal or damaged tissue"
+},
+{
+"id": "medicine-0053",
+"term": "mammography",
+"level": "B2",
+"pos": "noun",
+"definition_en": "x-ray imaging of the breast"
+},
+{
+"id": "medicine-0054",
+"term": "metabolism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the chemical processes that sustain life in cells"
+},
+{
+"id": "medicine-0055",
+"term": "morbidity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the state or rate of illness in a population"
+},
+{
+"id": "medicine-0056",
+"term": "mutation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a change in genetic material"
+},
+{
+"id": "medicine-0057",
+"term": "neurology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the medical study of the nervous system"
+},
+{
+"id": "medicine-0058",
+"term": "neurotransmitter",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a chemical messenger between nerve cells"
+},
+{
+"id": "medicine-0059",
+"term": "obesity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a condition involving excessive body fat"
+},
+{
+"id": "medicine-0060",
+"term": "ophthalmology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the medical study and treatment of the eye"
+},
+{
+"id": "medicine-0061",
+"term": "perfusion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the passage of blood through tissue"
+},
+{
+"id": "medicine-0062",
+"term": "placebo",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an inactive treatment used as a comparison in research"
+},
+{
+"id": "medicine-0063",
+"term": "plasma",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the liquid part of blood"
+},
+{
+"id": "medicine-0064",
+"term": "prosthesis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an artificial device that replaces a missing body part"
+},
+{
+"id": "medicine-0065",
+"term": "pulmonary",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the lungs"
+},
+{
+"id": "medicine-0066",
+"term": "receptor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a cell or molecule that receives a specific signal"
+},
+{
+"id": "medicine-0067",
+"term": "renal",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the kidneys"
+},
+{
+"id": "medicine-0068",
+"term": "screening",
+"level": "B2",
+"pos": "noun",
+"definition_en": "testing people without symptoms to detect a condition early"
+},
+{
+"id": "medicine-0069",
+"term": "sedative",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a medicine that reduces activity or induces calm or sleep"
+},
+{
+"id": "medicine-0070",
+"term": "sepsis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a serious condition involving a harmful whole-body response to infection"
+},
+{
+"id": "medicine-0071",
+"term": "stigma",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a negative social attitude toward a condition or group"
+},
+{
+"id": "medicine-0072",
+"term": "stimulant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that increases activity in the body or nervous system"
+},
+{
+"id": "medicine-0073",
+"term": "syndrome",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a group of signs and symptoms occurring together"
+},
+{
+"id": "medicine-0074",
+"term": "systemic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "affecting or relating to the whole body"
+},
+{
+"id": "medicine-0075",
+"term": "telemedicine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "healthcare delivered using telecommunications technology"
+},
+{
+"id": "medicine-0076",
+"term": "thrombosis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "formation of a blood clot within a blood vessel"
+},
+{
+"id": "medicine-0077",
+"term": "tumor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an abnormal mass of tissue"
+},
+{
+"id": "medicine-0078",
+"term": "vascular",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to blood vessels"
+},
+{
+"id": "medicine-0079",
+"term": "ventilation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "movement of air into and out of the lungs"
+},
+{
+"id": "medicine-0080",
+"term": "adipose tissue",
+"level": "C1",
+"pos": "noun",
+"definition_en": "body tissue that stores energy mainly as fat"
+},
+{
+"id": "medicine-0081",
+"term": "admission",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of entering a hospital or other healthcare facility"
+},
+{
+"id": "medicine-0082",
+"term": "aerosol",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a fine spray of liquid or solid particles suspended in air"
+},
+{
+"id": "medicine-0083",
+"term": "anaphylaxis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a severe and rapid allergic reaction"
+},
+{
+"id": "medicine-0084",
+"term": "anesthetist",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a clinician who administers anesthesia and monitors a patient during a procedure"
+},
+{
+"id": "medicine-0085",
+"term": "arrhythmia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an irregular heartbeat or heart rhythm"
+},
+{
+"id": "medicine-0086",
+"term": "aseptic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "free from disease-causing microorganisms"
+},
+{
+"id": "medicine-0087",
+"term": "auscultation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "listening to body sounds, usually with a stethoscope"
+},
+{
+"id": "medicine-0088",
+"term": "autopsy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an examination of a body after death to determine findings such as cause of death"
+},
+{
+"id": "medicine-0089",
+"term": "benign",
+"level": "B2",
+"pos": "adj",
+"definition_en": "not cancerous and not usually invasive"
+},
+{
+"id": "medicine-0090",
+"term": "biopsy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "removal of a small tissue sample for examination"
+},
+{
+"id": "medicine-0091",
+"term": "bioavailability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the proportion of a substance that reaches the circulation and can have an effect"
+},
+{
+"id": "medicine-0092",
+"term": "biopsy needle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a needle used to remove a tissue sample"
+},
+{
+"id": "medicine-0093",
+"term": "blood pressure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the force of blood against the walls of blood vessels"
+},
+{
+"id": "medicine-0094",
+"term": "bloodstream",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the flow of blood through the circulatory system"
+},
+{
+"id": "medicine-0095",
+"term": "bolus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a single measured dose given at one time"
+},
+{
+"id": "medicine-0096",
+"term": "bronchodilator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a medicine that widens the airways"
+},
+{
+"id": "medicine-0097",
+"term": "bronchoscopy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "examination of the airways with a bronchoscope"
+},
+{
+"id": "medicine-0098",
+"term": "carcinogen",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance or exposure that can cause cancer"
+},
+{
+"id": "medicine-0099",
+"term": "cellular",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to cells"
+},
+{
+"id": "medicine-0100",
+"term": "chemotherapy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "treatment using drugs that affect rapidly dividing cells"
+},
+{
+"id": "medicine-0101",
+"term": "chronic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "continuing for a long time or recurring"
+},
+{
+"id": "medicine-0102",
+"term": "circulation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the movement of blood through the heart and blood vessels"
+},
+{
+"id": "medicine-0103",
+"term": "clinical trial",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a research study involving people to evaluate a health intervention"
+},
+{
+"id": "medicine-0104",
+"term": "comorbidity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the presence of one or more additional conditions with a main condition"
+},
+{
+"id": "medicine-0105",
+"term": "computed tomography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "imaging that uses x-rays and computer processing to create cross-sectional views"
+}
+]
+}

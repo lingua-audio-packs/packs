@@ -1,0 +1,735 @@
+{
+"domain": "structural_engineering",
+"batch": 2,
+"of": 3,
+"terms": [
+{
+"id": "structural_engineering-0105",
+"term": "impact load",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a load applied suddenly over a short time"
+},
+{
+"id": "structural_engineering-0106",
+"term": "point load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a load idealized as acting at one location"
+},
+{
+"id": "structural_engineering-0107",
+"term": "distributed load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a load spread over a length, area, or volume"
+},
+{
+"id": "structural_engineering-0108",
+"term": "uniformly distributed load",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a distributed load with constant intensity"
+},
+{
+"id": "structural_engineering-0109",
+"term": "wind load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "force imposed on a structure by wind"
+},
+{
+"id": "structural_engineering-0110",
+"term": "snow load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "load imposed by accumulated snow"
+},
+{
+"id": "structural_engineering-0111",
+"term": "seismic load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "load induced by earthquake ground motion"
+},
+{
+"id": "structural_engineering-0112",
+"term": "thermal load",
+"level": "C1",
+"pos": "noun",
+"definition_en": "force or deformation caused by temperature change"
+},
+{
+"id": "structural_engineering-0113",
+"term": "load path",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the route by which forces travel through a structure to its supports"
+},
+{
+"id": "structural_engineering-0114",
+"term": "load combination",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a specified simultaneous arrangement of design loads"
+},
+{
+"id": "structural_engineering-0115",
+"term": "load factor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a multiplier applied to a load for design purposes"
+},
+{
+"id": "structural_engineering-0116",
+"term": "capacity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the maximum force or demand a member can safely resist"
+},
+{
+"id": "structural_engineering-0117",
+"term": "demand",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the force, deformation, or response imposed on a structural component"
+},
+{
+"id": "structural_engineering-0118",
+"term": "stress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "internal force divided by the area over which it acts"
+},
+{
+"id": "structural_engineering-0119",
+"term": "strain",
+"level": "B2",
+"pos": "noun",
+"definition_en": "deformation expressed relative to original dimension"
+},
+{
+"id": "structural_engineering-0120",
+"term": "axial force",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force acting along a member's longitudinal axis"
+},
+{
+"id": "structural_engineering-0121",
+"term": "axial load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a load directed along the axis of a member"
+},
+{
+"id": "structural_engineering-0122",
+"term": "shear force",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force acting parallel to a cross-section"
+},
+{
+"id": "structural_engineering-0123",
+"term": "bending moment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the turning effect of forces about a section"
+},
+{
+"id": "structural_engineering-0124",
+"term": "moment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the tendency of a force to rotate a member about a point or section"
+},
+{
+"id": "structural_engineering-0125",
+"term": "torsion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "twisting produced by an applied torque"
+},
+{
+"id": "structural_engineering-0126",
+"term": "torque",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force's rotational effect about an axis"
+},
+{
+"id": "structural_engineering-0127",
+"term": "compression",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state of being shortened by opposing forces"
+},
+{
+"id": "structural_engineering-0128",
+"term": "tension",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state of being stretched by opposing forces"
+},
+{
+"id": "structural_engineering-0129",
+"term": "biaxial bending",
+"level": "C1",
+"pos": "noun",
+"definition_en": "bending about two perpendicular section axes"
+},
+{
+"id": "structural_engineering-0130",
+"term": "combined loading",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the simultaneous action of two or more types of load"
+},
+{
+"id": "structural_engineering-0131",
+"term": "stress concentration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "localized increase in stress caused by geometry or discontinuity"
+},
+{
+"id": "structural_engineering-0132",
+"term": "principal stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an extreme normal stress acting on a plane with zero shear stress"
+},
+{
+"id": "structural_engineering-0133",
+"term": "shear stress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "stress acting parallel to a material plane"
+},
+{
+"id": "structural_engineering-0134",
+"term": "normal stress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "stress acting perpendicular to a material plane"
+},
+{
+"id": "structural_engineering-0135",
+"term": "allowable stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a permitted design stress below a material or failure limit"
+},
+{
+"id": "structural_engineering-0136",
+"term": "yield strength",
+"level": "B2",
+"pos": "noun",
+"definition_en": "stress at which a material begins significant permanent deformation"
+},
+{
+"id": "structural_engineering-0137",
+"term": "ultimate strength",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the greatest stress a material withstands before failure"
+},
+{
+"id": "structural_engineering-0138",
+"term": "elastic modulus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of stress to strain in the elastic range"
+},
+{
+"id": "structural_engineering-0139",
+"term": "Young's modulus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the elastic modulus describing axial stress and strain"
+},
+{
+"id": "structural_engineering-0140",
+"term": "shear modulus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of shear stress to shear strain in the elastic range"
+},
+{
+"id": "structural_engineering-0141",
+"term": "Poisson's ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of transverse strain to axial strain in elastic deformation"
+},
+{
+"id": "structural_engineering-0142",
+"term": "elasticity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to return toward original shape after unloading"
+},
+{
+"id": "structural_engineering-0143",
+"term": "plasticity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the capacity for permanent deformation without immediate fracture"
+},
+{
+"id": "structural_engineering-0144",
+"term": "ductility",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the capacity to deform substantially before rupture"
+},
+{
+"id": "structural_engineering-0145",
+"term": "brittleness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the tendency to fracture with little permanent deformation"
+},
+{
+"id": "structural_engineering-0146",
+"term": "toughness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to absorb energy before fracture"
+},
+{
+"id": "structural_engineering-0147",
+"term": "hardness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "resistance to indentation or localized deformation"
+},
+{
+"id": "structural_engineering-0148",
+"term": "fatigue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "progressive damage caused by repeated or fluctuating stress"
+},
+{
+"id": "structural_engineering-0149",
+"term": "fracture",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a break or crack through a material"
+},
+{
+"id": "structural_engineering-0150",
+"term": "fracture toughness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "resistance to crack growth under specified loading"
+},
+{
+"id": "structural_engineering-0151",
+"term": "buckling",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loss of stability under compressive loading"
+},
+{
+"id": "structural_engineering-0152",
+"term": "local buckling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "buckling of part of a member cross-section"
+},
+{
+"id": "structural_engineering-0153",
+"term": "global buckling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "buckling involving the overall shape of a member"
+},
+{
+"id": "structural_engineering-0154",
+"term": "lateral torsional buckling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "combined sideways bending and twisting of a beam"
+},
+{
+"id": "structural_engineering-0155",
+"term": "slenderness ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dimensionless measure relating member length to radius of gyration"
+},
+{
+"id": "structural_engineering-0156",
+"term": "imperfection",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a geometric or material deviation from the ideal design"
+},
+{
+"id": "structural_engineering-0157",
+"term": "stability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to maintain equilibrium after small disturbances"
+},
+{
+"id": "structural_engineering-0158",
+"term": "instability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loss of equilibrium or controlled structural response"
+},
+{
+"id": "structural_engineering-0159",
+"term": "collapse",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loss of sufficient structural capacity to remain standing"
+},
+{
+"id": "structural_engineering-0160",
+"term": "failure mode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the characteristic way a component or system fails"
+},
+{
+"id": "structural_engineering-0161",
+"term": "yielding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "permanent deformation after yield strength is reached"
+},
+{
+"id": "structural_engineering-0162",
+"term": "cracking",
+"level": "B2",
+"pos": "noun",
+"definition_en": "formation or propagation of cracks in a material"
+},
+{
+"id": "structural_engineering-0163",
+"term": "deflection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "movement of a member away from its original position"
+},
+{
+"id": "structural_engineering-0164",
+"term": "displacement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a change in position measured from a reference state"
+},
+{
+"id": "structural_engineering-0165",
+"term": "drift",
+"level": "B2",
+"pos": "noun",
+"definition_en": "relative lateral displacement between building levels"
+},
+{
+"id": "structural_engineering-0166",
+"term": "rotation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "angular change in orientation of a member or section"
+},
+{
+"id": "structural_engineering-0167",
+"term": "vibration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "oscillatory motion about an equilibrium position"
+},
+{
+"id": "structural_engineering-0168",
+"term": "natural frequency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a frequency at which a system tends to oscillate freely"
+},
+{
+"id": "structural_engineering-0169",
+"term": "resonance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "large response when excitation approaches a natural frequency"
+},
+{
+"id": "structural_engineering-0170",
+"term": "damping",
+"level": "B2",
+"pos": "noun",
+"definition_en": "dissipation of energy from an oscillating system"
+},
+{
+"id": "structural_engineering-0171",
+"term": "mode shape",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the deformation pattern associated with a vibration mode"
+},
+{
+"id": "structural_engineering-0172",
+"term": "stiffness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "resistance to deformation under load"
+},
+{
+"id": "structural_engineering-0173",
+"term": "flexibility",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the tendency to deform under applied load"
+},
+{
+"id": "structural_engineering-0174",
+"term": "rigidity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "resistance to change in shape or rotation"
+},
+{
+"id": "structural_engineering-0175",
+"term": "redundancy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the presence of alternative load paths after a local failure"
+},
+{
+"id": "structural_engineering-0176",
+"term": "ductile detailing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "detailing intended to provide stable inelastic deformation"
+},
+{
+"id": "structural_engineering-0177",
+"term": "seismic isolation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a method that reduces earthquake transmission to a structure"
+},
+{
+"id": "structural_engineering-0178",
+"term": "energy dissipation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "conversion of structural or earthquake energy into less damaging forms"
+},
+{
+"id": "structural_engineering-0179",
+"term": "base isolation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "seismic isolation provided near the base of a structure"
+},
+{
+"id": "structural_engineering-0180",
+"term": "response spectrum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a plot of peak response versus natural period or frequency"
+},
+{
+"id": "structural_engineering-0181",
+"term": "pushover analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a nonlinear analysis using incrementally increased lateral force"
+},
+{
+"id": "structural_engineering-0182",
+"term": "finite element analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "numerical analysis that divides a structure into small interacting elements"
+},
+{
+"id": "structural_engineering-0183",
+"term": "structural analysis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "calculation of forces, deformations, and responses in a structure"
+},
+{
+"id": "structural_engineering-0184",
+"term": "linear analysis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "analysis assuming proportional response and linear material behavior"
+},
+{
+"id": "structural_engineering-0185",
+"term": "nonlinear analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis allowing nonlinear material or geometric response"
+},
+{
+"id": "structural_engineering-0186",
+"term": "elastic analysis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "analysis based on recoverable material deformation"
+},
+{
+"id": "structural_engineering-0187",
+"term": "plastic analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis that accounts for plastic hinges or other yielding behavior"
+},
+{
+"id": "structural_engineering-0188",
+"term": "first-order analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis that neglects changes in geometry caused by deformation"
+},
+{
+"id": "structural_engineering-0189",
+"term": "second-order analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis that includes effects of deformation on equilibrium"
+},
+{
+"id": "structural_engineering-0190",
+"term": "model",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a mathematical or physical representation of a structure"
+},
+{
+"id": "structural_engineering-0191",
+"term": "boundary condition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a prescribed support, displacement, force, or interaction condition"
+},
+{
+"id": "structural_engineering-0192",
+"term": "support",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device or region that restrains and transfers structural forces"
+},
+{
+"id": "structural_engineering-0193",
+"term": "fixed support",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a support idealized as restraining translation and rotation"
+},
+{
+"id": "structural_engineering-0194",
+"term": "pinned support",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a support idealized as restraining translation while allowing rotation"
+},
+{
+"id": "structural_engineering-0195",
+"term": "roller support",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a support that permits movement in one direction while restraining another"
+},
+{
+"id": "structural_engineering-0196",
+"term": "reaction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force or moment developed by a support in response to loading"
+},
+{
+"id": "structural_engineering-0197",
+"term": "equilibrium",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a condition in which resultant forces and moments are balanced"
+},
+{
+"id": "structural_engineering-0198",
+"term": "statics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of forces on bodies in equilibrium"
+},
+{
+"id": "structural_engineering-0199",
+"term": "tributary area",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the area whose load is assigned to a particular supporting element"
+},
+{
+"id": "structural_engineering-0200",
+"term": "influence line",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a graph showing response at a point as a load moves"
+},
+{
+"id": "structural_engineering-0201",
+"term": "section",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a cut or defined part of a structural member"
+},
+{
+"id": "structural_engineering-0202",
+"term": "cross-section",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the shape exposed by cutting perpendicular to a member's axis"
+},
+{
+"id": "structural_engineering-0203",
+"term": "area moment of inertia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a geometric property governing resistance to bending"
+},
+{
+"id": "structural_engineering-0204",
+"term": "section modulus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a geometric property relating bending capacity to extreme-fibre stress"
+},
+{
+"id": "structural_engineering-0205",
+"term": "radius of gyration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a geometric measure used in stability calculations"
+},
+{
+"id": "structural_engineering-0206",
+"term": "centroid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the geometric centre of an area or shape"
+},
+{
+"id": "structural_engineering-0207",
+"term": "neutral axis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the line in a bending section with zero longitudinal strain"
+},
+{
+"id": "structural_engineering-0208",
+"term": "plastic hinge",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a yielded region that permits substantial rotation at near-constant moment"
+}
+]
+}

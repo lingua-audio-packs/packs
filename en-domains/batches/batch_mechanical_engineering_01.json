@@ -1,0 +1,707 @@
+{
+"domain": "mechanical_engineering",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "mechanical_engineering-0001",
+"term": "abrasion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "wear caused by rubbing, scraping, or contact with an abrasive surface"
+},
+{
+"id": "mechanical_engineering-0002",
+"term": "acceleration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate at which velocity changes with time"
+},
+{
+"id": "mechanical_engineering-0003",
+"term": "accelerometer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a sensor that measures acceleration"
+},
+{
+"id": "mechanical_engineering-0004",
+"term": "adiabatic process",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a thermodynamic process with no heat transfer to or from the system"
+},
+{
+"id": "mechanical_engineering-0005",
+"term": "alignment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the adjustment of parts so that their axes or surfaces are correctly positioned"
+},
+{
+"id": "mechanical_engineering-0006",
+"term": "alloy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a metallic material made by combining an element with one or more other elements"
+},
+{
+"id": "mechanical_engineering-0007",
+"term": "alternator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a generator that produces alternating electrical current"
+},
+{
+"id": "mechanical_engineering-0008",
+"term": "amplitude",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the maximum displacement of an oscillating quantity from its mean position"
+},
+{
+"id": "mechanical_engineering-0009",
+"term": "angular velocity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rate at which angular position changes with time"
+},
+{
+"id": "mechanical_engineering-0010",
+"term": "annealing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "heat treatment that softens a material and relieves internal stresses"
+},
+{
+"id": "mechanical_engineering-0011",
+"term": "aperture",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an opening through which a fluid, beam, or tool can pass"
+},
+{
+"id": "mechanical_engineering-0012",
+"term": "applied load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force or moment imposed on a component or structure"
+},
+{
+"id": "mechanical_engineering-0013",
+"term": "arc welding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "welding that uses an electric arc as the heat source"
+},
+{
+"id": "mechanical_engineering-0014",
+"term": "assembly",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a group of parts fitted together to form a functional unit"
+},
+{
+"id": "mechanical_engineering-0015",
+"term": "axial load",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a load acting along the main axis of a component"
+},
+{
+"id": "mechanical_engineering-0016",
+"term": "axial stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "normal stress acting along a component axis"
+},
+{
+"id": "mechanical_engineering-0017",
+"term": "backlash",
+"level": "C1",
+"pos": "noun",
+"definition_en": "clearance between mating teeth or links that permits relative motion"
+},
+{
+"id": "mechanical_engineering-0018",
+"term": "ball bearing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a bearing that uses balls between rings to reduce friction"
+},
+{
+"id": "mechanical_engineering-0019",
+"term": "barometer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument for measuring pressure, especially atmospheric pressure"
+},
+{
+"id": "mechanical_engineering-0020",
+"term": "bearing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine element that supports motion and reduces friction"
+},
+{
+"id": "mechanical_engineering-0021",
+"term": "belt drive",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a power transmission system using a flexible belt and pulleys"
+},
+{
+"id": "mechanical_engineering-0022",
+"term": "bending moment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the internal moment that tends to bend a beam"
+},
+{
+"id": "mechanical_engineering-0023",
+"term": "bevel gear",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a toothed gear used to transmit motion between intersecting shafts"
+},
+{
+"id": "mechanical_engineering-0024",
+"term": "boiler",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vessel or system that heats water to produce steam or hot fluid"
+},
+{
+"id": "mechanical_engineering-0025",
+"term": "bolt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a threaded fastener used with a nut or tapped hole"
+},
+{
+"id": "mechanical_engineering-0026",
+"term": "brake",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that slows or stops motion by applying resistance"
+},
+{
+"id": "mechanical_engineering-0027",
+"term": "brazing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "joining metals with a filler metal that melts below the base metals"
+},
+{
+"id": "mechanical_engineering-0028",
+"term": "buckling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "sudden lateral deformation of a slender member under compression"
+},
+{
+"id": "mechanical_engineering-0029",
+"term": "calibration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "comparison and adjustment of an instrument against a known standard"
+},
+{
+"id": "mechanical_engineering-0030",
+"term": "cam",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a shaped rotating part that converts rotation into follower motion"
+},
+{
+"id": "mechanical_engineering-0031",
+"term": "camshaft",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a shaft carrying cams that control a mechanism or engine valves"
+},
+{
+"id": "mechanical_engineering-0032",
+"term": "cantilever",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a beam fixed at one end and free at the other"
+},
+{
+"id": "mechanical_engineering-0033",
+"term": "carburizing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "case hardening by adding carbon to a metal surface"
+},
+{
+"id": "mechanical_engineering-0034",
+"term": "cavitation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "formation and collapse of vapor bubbles in a flowing liquid"
+},
+{
+"id": "mechanical_engineering-0035",
+"term": "centrifugal pump",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a pump that adds energy to liquid with a rotating impeller"
+},
+{
+"id": "mechanical_engineering-0036",
+"term": "centripetal force",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the inward force required for circular motion"
+},
+{
+"id": "mechanical_engineering-0037",
+"term": "clearance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the designed space between mating parts"
+},
+{
+"id": "mechanical_engineering-0038",
+"term": "clamp",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that holds parts together by applying pressure"
+},
+{
+"id": "mechanical_engineering-0039",
+"term": "coefficient of friction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dimensionless ratio describing friction between contacting surfaces"
+},
+{
+"id": "mechanical_engineering-0040",
+"term": "combustion chamber",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the space where fuel burns in an engine or furnace"
+},
+{
+"id": "mechanical_engineering-0041",
+"term": "compression",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loading that tends to shorten or squeeze a body"
+},
+{
+"id": "mechanical_engineering-0042",
+"term": "compression ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of maximum to minimum cylinder volume"
+},
+{
+"id": "mechanical_engineering-0043",
+"term": "compressor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that raises the pressure of a gas"
+},
+{
+"id": "mechanical_engineering-0044",
+"term": "conduction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "heat transfer through a material without bulk movement of the material"
+},
+{
+"id": "mechanical_engineering-0045",
+"term": "conduction coefficient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material parameter describing its ability to conduct heat"
+},
+{
+"id": "mechanical_engineering-0046",
+"term": "conical gear",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a gear with teeth arranged on a cone-shaped surface"
+},
+{
+"id": "mechanical_engineering-0047",
+"term": "conservation of energy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that energy is not created or destroyed in an isolated system"
+},
+{
+"id": "mechanical_engineering-0048",
+"term": "contact stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "stress concentrated where two bodies touch"
+},
+{
+"id": "mechanical_engineering-0049",
+"term": "control volume",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a defined region used to analyze mass and energy flow"
+},
+{
+"id": "mechanical_engineering-0050",
+"term": "convection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "heat transfer caused by moving fluid"
+},
+{
+"id": "mechanical_engineering-0051",
+"term": "coolant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a fluid used to remove heat from a machine or process"
+},
+{
+"id": "mechanical_engineering-0052",
+"term": "cooling tower",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that rejects heat from circulating water to the atmosphere"
+},
+{
+"id": "mechanical_engineering-0053",
+"term": "corrosion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "chemical or electrochemical deterioration of a material"
+},
+{
+"id": "mechanical_engineering-0054",
+"term": "crank",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component that converts rotary motion to reciprocating motion or the reverse"
+},
+{
+"id": "mechanical_engineering-0055",
+"term": "crankcase",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the housing surrounding the crankshaft of an engine"
+},
+{
+"id": "mechanical_engineering-0056",
+"term": "crankshaft",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a shaft that converts reciprocating motion into rotation"
+},
+{
+"id": "mechanical_engineering-0057",
+"term": "creep",
+"level": "C1",
+"pos": "noun",
+"definition_en": "time-dependent deformation under sustained stress"
+},
+{
+"id": "mechanical_engineering-0058",
+"term": "cutting speed",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the speed of the cutting edge relative to the workpiece"
+},
+{
+"id": "mechanical_engineering-0059",
+"term": "cylinder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a chamber or body with a circular cross-section in which a piston may move"
+},
+{
+"id": "mechanical_engineering-0060",
+"term": "damping",
+"level": "C1",
+"pos": "noun",
+"definition_en": "dissipation of vibration energy, usually through resistance"
+},
+{
+"id": "mechanical_engineering-0061",
+"term": "datum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a reference point, line, or surface used for measurement"
+},
+{
+"id": "mechanical_engineering-0062",
+"term": "deformation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a change in shape or size caused by force, heat, or other effects"
+},
+{
+"id": "mechanical_engineering-0063",
+"term": "density",
+"level": "B2",
+"pos": "noun",
+"definition_en": "mass per unit volume"
+},
+{
+"id": "mechanical_engineering-0064",
+"term": "design tolerance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the permitted variation from a specified dimension or property"
+},
+{
+"id": "mechanical_engineering-0065",
+"term": "diffuser",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a passage that reduces fluid velocity while increasing static pressure"
+},
+{
+"id": "mechanical_engineering-0066",
+"term": "direct drive",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a drive that connects the source directly to the load without gearing"
+},
+{
+"id": "mechanical_engineering-0067",
+"term": "fatigue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "failure or damage caused by repeated cyclic loading"
+},
+{
+"id": "mechanical_engineering-0068",
+"term": "fatigue limit",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the stress amplitude a material can withstand for a specified life"
+},
+{
+"id": "mechanical_engineering-0069",
+"term": "feed rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rate at which a tool or material advances during machining"
+},
+{
+"id": "mechanical_engineering-0070",
+"term": "finite element analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a numerical method that divides a body into small elements for analysis"
+},
+{
+"id": "mechanical_engineering-0071",
+"term": "fluid dynamics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of fluids in motion and the forces on them"
+},
+{
+"id": "mechanical_engineering-0072",
+"term": "fluid mechanics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of fluids at rest and in motion"
+},
+{
+"id": "mechanical_engineering-0073",
+"term": "flywheel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a rotating mass that stores and smooths mechanical energy"
+},
+{
+"id": "mechanical_engineering-0074",
+"term": "force",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an interaction that can change motion or cause deformation"
+},
+{
+"id": "mechanical_engineering-0075",
+"term": "friction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "resistance to relative motion between contacting surfaces"
+},
+{
+"id": "mechanical_engineering-0076",
+"term": "fuel injector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that meters and sprays fuel into an engine"
+},
+{
+"id": "mechanical_engineering-0077",
+"term": "gear",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a toothed machine element that transmits motion or torque"
+},
+{
+"id": "mechanical_engineering-0078",
+"term": "gear ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of the rotational speeds or tooth counts of meshing gears"
+},
+{
+"id": "mechanical_engineering-0079",
+"term": "gearbox",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an enclosure containing gears for changing speed and torque"
+},
+{
+"id": "mechanical_engineering-0080",
+"term": "gasket",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compressible seal placed between mating surfaces"
+},
+{
+"id": "mechanical_engineering-0081",
+"term": "gauge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument or device for measuring a physical quantity"
+},
+{
+"id": "mechanical_engineering-0082",
+"term": "governor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device that regulates the speed of an engine or machine"
+},
+{
+"id": "mechanical_engineering-0083",
+"term": "grease",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a semisolid lubricant"
+},
+{
+"id": "mechanical_engineering-0084",
+"term": "groove",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a long narrow recess or channel in a surface"
+},
+{
+"id": "mechanical_engineering-0085",
+"term": "heat exchanger",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that transfers heat between fluids without normally mixing them"
+},
+{
+"id": "mechanical_engineering-0086",
+"term": "heat treatment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "controlled heating and cooling used to change material properties"
+},
+{
+"id": "mechanical_engineering-0087",
+"term": "heat transfer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the movement of thermal energy from one region or body to another"
+},
+{
+"id": "mechanical_engineering-0088",
+"term": "hydraulic accumulator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device that stores hydraulic energy under pressure"
+},
+{
+"id": "mechanical_engineering-0089",
+"term": "hydraulic cylinder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an actuator that converts pressurized fluid into linear motion"
+},
+{
+"id": "mechanical_engineering-0090",
+"term": "hydraulic turbine",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a turbine driven by the energy of moving or pressurized water"
+},
+{
+"id": "mechanical_engineering-0091",
+"term": "hydraulics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the engineering use of pressurized liquids to transmit power"
+},
+{
+"id": "mechanical_engineering-0092",
+"term": "hydrodynamics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of fluids in motion and their forces"
+},
+{
+"id": "mechanical_engineering-0093",
+"term": "hydrostatic pressure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "pressure exerted by a fluid at rest due to its weight"
+},
+{
+"id": "mechanical_engineering-0094",
+"term": "impeller",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a rotating component that transfers energy to a fluid"
+},
+{
+"id": "mechanical_engineering-0095",
+"term": "inertia",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the tendency of a body to resist changes in motion"
+},
+{
+"id": "mechanical_engineering-0096",
+"term": "injection molding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a process that forces molten material into a mold cavity"
+},
+{
+"id": "mechanical_engineering-0097",
+"term": "internal combustion engine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an engine in which fuel burns inside the working chamber"
+},
+{
+"id": "mechanical_engineering-0098",
+"term": "isothermal process",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a process carried out at constant temperature"
+},
+{
+"id": "mechanical_engineering-0099",
+"term": "jig",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a fixture that guides a cutting tool or locates a workpiece"
+},
+{
+"id": "mechanical_engineering-0100",
+"term": "journal bearing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sliding bearing that supports a rotating shaft surface"
+}
+]
+}

@@ -1,0 +1,728 @@
+{
+"domain": "politics_government",
+"batch": 2,
+"of": 3,
+"terms": [
+{
+"id": "politics_government-0104",
+"term": "suffrage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the right to vote in political elections"
+},
+{
+"id": "politics_government-0105",
+"term": "franchise",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the legal right to vote"
+},
+{
+"id": "politics_government-0106",
+"term": "constituency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an electoral district and the voters it represents"
+},
+{
+"id": "politics_government-0107",
+"term": "district",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a defined area represented by an elected official"
+},
+{
+"id": "politics_government-0108",
+"term": "electoral register",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the official list of people eligible to vote"
+},
+{
+"id": "politics_government-0109",
+"term": "ballot",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal vote or the paper or system used to cast it"
+},
+{
+"id": "politics_government-0110",
+"term": "referendum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a direct vote by the public on a specific proposal"
+},
+{
+"id": "politics_government-0111",
+"term": "plebiscite",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a direct popular vote on an important political question"
+},
+{
+"id": "politics_government-0112",
+"term": "election",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a process in which people choose representatives"
+},
+{
+"id": "politics_government-0113",
+"term": "by-election",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an election held to fill a vacant legislative seat"
+},
+{
+"id": "politics_government-0114",
+"term": "primary election",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an election used to select a party's candidate"
+},
+{
+"id": "politics_government-0115",
+"term": "campaign",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organized effort to win an election or promote a cause"
+},
+{
+"id": "politics_government-0116",
+"term": "candidate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person seeking election or appointment to office"
+},
+{
+"id": "politics_government-0117",
+"term": "incumbent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the person currently holding a political office"
+},
+{
+"id": "politics_government-0118",
+"term": "manifesto",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a published statement of a party's aims and policies"
+},
+{
+"id": "politics_government-0119",
+"term": "platform",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a political party's declared policies and principles"
+},
+{
+"id": "politics_government-0120",
+"term": "constituent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person represented by an elected official"
+},
+{
+"id": "politics_government-0121",
+"term": "representative",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person elected or appointed to act for others"
+},
+{
+"id": "politics_government-0122",
+"term": "delegate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person chosen to represent a group at a meeting"
+},
+{
+"id": "politics_government-0123",
+"term": "elector",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person entitled to vote in an election"
+},
+{
+"id": "politics_government-0124",
+"term": "proportional representation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an electoral system allocating seats according to vote share"
+},
+{
+"id": "politics_government-0125",
+"term": "first-past-the-post",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an electoral system in which the highest-polling candidate wins"
+},
+{
+"id": "politics_government-0126",
+"term": "majority rule",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a principle that decisions follow the preference of more than half"
+},
+{
+"id": "politics_government-0127",
+"term": "plurality",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the largest number of votes when no option has more than half"
+},
+{
+"id": "politics_government-0128",
+"term": "gerrymandering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the manipulation of electoral boundaries for political advantage"
+},
+{
+"id": "politics_government-0129",
+"term": "voter suppression",
+"level": "C1",
+"pos": "noun",
+"definition_en": "actions that make it harder for certain people to vote"
+},
+{
+"id": "politics_government-0130",
+"term": "political party",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organized group seeking political power through elections"
+},
+{
+"id": "politics_government-0131",
+"term": "party discipline",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure on party members to vote together"
+},
+{
+"id": "politics_government-0132",
+"term": "whip",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a party official who organizes members' votes in a legislature"
+},
+{
+"id": "politics_government-0133",
+"term": "caucus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a meeting or organized group of legislators or party members"
+},
+{
+"id": "politics_government-0134",
+"term": "backbencher",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legislator who is not a government minister or party leader"
+},
+{
+"id": "politics_government-0135",
+"term": "cross-party",
+"level": "C1",
+"pos": "adj",
+"definition_en": "involving or supported by more than one political party"
+},
+{
+"id": "politics_government-0136",
+"term": "bipartisan",
+"level": "C1",
+"pos": "adj",
+"definition_en": "supported by or involving two major political parties"
+},
+{
+"id": "politics_government-0137",
+"term": "partisan",
+"level": "C1",
+"pos": "adj",
+"definition_en": "strongly supporting one party or side"
+},
+{
+"id": "politics_government-0138",
+"term": "nonpartisan",
+"level": "C1",
+"pos": "adj",
+"definition_en": "not supporting a particular political party"
+},
+{
+"id": "politics_government-0139",
+"term": "ideology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a connected set of political or social ideas"
+},
+{
+"id": "politics_government-0140",
+"term": "liberalism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a political tradition emphasizing individual freedom and limited government"
+},
+{
+"id": "politics_government-0141",
+"term": "conservatism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a political tradition emphasizing continuity, order, and gradual change"
+},
+{
+"id": "politics_government-0142",
+"term": "socialism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a political tradition favoring social ownership or control of major resources"
+},
+{
+"id": "politics_government-0143",
+"term": "communism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a doctrine seeking common ownership and a classless society"
+},
+{
+"id": "politics_government-0144",
+"term": "nationalism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a belief that a nation's interests and identity should guide politics"
+},
+{
+"id": "politics_government-0145",
+"term": "populism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a political approach claiming to represent ordinary people against an elite"
+},
+{
+"id": "politics_government-0146",
+"term": "feminism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the advocacy of equality between women and men"
+},
+{
+"id": "politics_government-0147",
+"term": "pluralism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the coexistence of diverse groups and views in political life"
+},
+{
+"id": "politics_government-0148",
+"term": "extremism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "support for ideas far outside the accepted political range"
+},
+{
+"id": "politics_government-0149",
+"term": "radicalism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "support for far-reaching political or social change"
+},
+{
+"id": "politics_government-0150",
+"term": "reactionary",
+"level": "C1",
+"pos": "adj",
+"definition_en": "opposing major change and favoring a return to an earlier order"
+},
+{
+"id": "politics_government-0151",
+"term": "secularism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle of keeping religious authority separate from government"
+},
+{
+"id": "politics_government-0152",
+"term": "geopolitics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of how geography influences international power and policy"
+},
+{
+"id": "politics_government-0153",
+"term": "political legitimacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "public recognition that a government has a rightful authority"
+},
+{
+"id": "politics_government-0154",
+"term": "political participation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "involvement in activities that influence public decisions"
+},
+{
+"id": "politics_government-0155",
+"term": "political polarization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sharp division of political opinions into opposing camps"
+},
+{
+"id": "politics_government-0156",
+"term": "political consensus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "broad agreement among political groups"
+},
+{
+"id": "politics_government-0157",
+"term": "political patronage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the distribution of public benefits to reward political support"
+},
+{
+"id": "politics_government-0158",
+"term": "political asylum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "protection granted by a state to someone facing political persecution"
+},
+{
+"id": "politics_government-0159",
+"term": "human rights",
+"level": "B2",
+"pos": "noun",
+"definition_en": "basic rights and freedoms belonging to every person"
+},
+{
+"id": "politics_government-0160",
+"term": "civil liberties",
+"level": "C1",
+"pos": "noun",
+"definition_en": "individual freedoms protected from unjust government interference"
+},
+{
+"id": "politics_government-0161",
+"term": "rule of law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the principle that everyone, including government, is subject to law"
+},
+{
+"id": "politics_government-0162",
+"term": "due process",
+"level": "C1",
+"pos": "noun",
+"definition_en": "fair legal procedures that protect a person's rights"
+},
+{
+"id": "politics_government-0163",
+"term": "minority rights",
+"level": "C1",
+"pos": "noun",
+"definition_en": "protections for groups that are smaller or less powerful"
+},
+{
+"id": "politics_government-0164",
+"term": "freedom of expression",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the right to communicate opinions without unjustified restriction"
+},
+{
+"id": "politics_government-0165",
+"term": "freedom of assembly",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the right to gather peacefully"
+},
+{
+"id": "politics_government-0166",
+"term": "freedom of the press",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the right of news organizations to operate without undue interference"
+},
+{
+"id": "politics_government-0167",
+"term": "censorship",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the control or suppression of information or expression"
+},
+{
+"id": "politics_government-0168",
+"term": "surveillance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the close observation of people or activities, usually by authorities"
+},
+{
+"id": "politics_government-0169",
+"term": "emergency powers",
+"level": "C1",
+"pos": "noun",
+"definition_en": "special powers granted to government during a serious crisis"
+},
+{
+"id": "politics_government-0170",
+"term": "state of emergency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a situation in which exceptional government powers are officially activated"
+},
+{
+"id": "politics_government-0171",
+"term": "national security",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the protection of a state's people, territory, and institutions"
+},
+{
+"id": "politics_government-0172",
+"term": "public safety",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the protection of people from threats and harm in public life"
+},
+{
+"id": "politics_government-0173",
+"term": "foreign policy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government's strategy for dealing with other states"
+},
+{
+"id": "politics_government-0174",
+"term": "diplomacy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the practice of managing relations between states through negotiation"
+},
+{
+"id": "politics_government-0175",
+"term": "diplomat",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official who represents a state abroad"
+},
+{
+"id": "politics_government-0176",
+"term": "ambassador",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a senior diplomatic representative of a state"
+},
+{
+"id": "politics_government-0177",
+"term": "embassy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the official diplomatic mission of one state in another"
+},
+{
+"id": "politics_government-0178",
+"term": "consulate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government office that assists citizens and manages local diplomatic matters"
+},
+{
+"id": "politics_government-0179",
+"term": "treaty",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal agreement between states or international organizations"
+},
+{
+"id": "politics_government-0180",
+"term": "bilateral",
+"level": "B2",
+"pos": "adj",
+"definition_en": "involving two states or parties"
+},
+{
+"id": "politics_government-0181",
+"term": "multilateral",
+"level": "B2",
+"pos": "adj",
+"definition_en": "involving several states or parties"
+},
+{
+"id": "politics_government-0182",
+"term": "unilateral",
+"level": "C1",
+"pos": "adj",
+"definition_en": "done or decided by one state or party alone"
+},
+{
+"id": "politics_government-0183",
+"term": "alliance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal or informal partnership between states or groups"
+},
+{
+"id": "politics_government-0184",
+"term": "entente",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an informal understanding or friendly relationship between states"
+},
+{
+"id": "politics_government-0185",
+"term": "sanctions",
+"level": "B2",
+"pos": "noun",
+"definition_en": "measures used to pressure a state or organization, often by restricting trade or access"
+},
+{
+"id": "politics_government-0186",
+"term": "embargo",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an official ban on trade with a country or on particular goods"
+},
+{
+"id": "politics_government-0187",
+"term": "ceasefire",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an agreement to stop fighting for a period of time"
+},
+{
+"id": "politics_government-0188",
+"term": "armistice",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formal agreement to end fighting"
+},
+{
+"id": "politics_government-0189",
+"term": "mediation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "help from a neutral party to resolve a dispute"
+},
+{
+"id": "politics_government-0190",
+"term": "negotiation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a discussion intended to reach an agreement"
+},
+{
+"id": "politics_government-0191",
+"term": "compromise",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an agreement in which each side accepts less than it wanted"
+},
+{
+"id": "politics_government-0192",
+"term": "conciliation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process of helping disputing sides reach agreement"
+},
+{
+"id": "politics_government-0193",
+"term": "reconciliation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the restoration of a cooperative relationship after conflict"
+},
+{
+"id": "politics_government-0194",
+"term": "multilateralism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the practice of coordinating policy among several states"
+},
+{
+"id": "politics_government-0195",
+"term": "international organization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an institution created by several states to pursue shared aims"
+},
+{
+"id": "politics_government-0196",
+"term": "United Nations",
+"level": "B2",
+"pos": "proper noun",
+"definition_en": "an international organization founded to promote peace and cooperation"
+},
+{
+"id": "politics_government-0197",
+"term": "security council",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a body responsible for addressing threats to international peace"
+},
+{
+"id": "politics_government-0198",
+"term": "general assembly",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a representative meeting of members of an international organization"
+},
+{
+"id": "politics_government-0199",
+"term": "observer status",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a position allowing participation without full membership rights"
+},
+{
+"id": "politics_government-0200",
+"term": "international law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "rules and principles governing relations among states and other international actors"
+},
+{
+"id": "politics_government-0201",
+"term": "non-intervention",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle of not interfering in another state's internal affairs"
+},
+{
+"id": "politics_government-0202",
+"term": "peacekeeping",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the use of international personnel to help maintain peace"
+},
+{
+"id": "politics_government-0203",
+"term": "humanitarian intervention",
+"level": "C1",
+"pos": "noun",
+"definition_en": "action intended to protect people from severe harm across a border"
+},
+{
+"id": "politics_government-0204",
+"term": "refugee",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person forced to leave their country because of danger or persecution"
+},
+{
+"id": "politics_government-0205",
+"term": "asylum seeker",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person asking another state for protection"
+},
+{
+"id": "politics_government-0206",
+"term": "statelessness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the condition of having no recognized nationality"
+}
+]
+}

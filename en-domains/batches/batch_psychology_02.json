@@ -1,0 +1,728 @@
+{
+"domain": "psychology",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "psychology-0105",
+"term": "internalization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process of adopting beliefs or standards as one's own"
+},
+{
+"id": "psychology-0106",
+"term": "interoception",
+"level": "C1",
+"pos": "noun",
+"definition_en": "perception of signals arising from inside the body"
+},
+{
+"id": "psychology-0107",
+"term": "intrinsic motivation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "motivation arising from interest or satisfaction in the activity itself"
+},
+{
+"id": "psychology-0108",
+"term": "introversion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a preference for lower-stimulation settings and inward attention"
+},
+{
+"id": "psychology-0109",
+"term": "irrational",
+"level": "B2",
+"pos": "adj",
+"definition_en": "not guided by coherent reasoning or evidence"
+},
+{
+"id": "psychology-0110",
+"term": "latent learning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "learning that is not shown until a suitable opportunity appears"
+},
+{
+"id": "psychology-0111",
+"term": "lateralization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the specialization of functions in the two brain hemispheres"
+},
+{
+"id": "psychology-0112",
+"term": "learned helplessness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a belief that action cannot change outcomes after repeated uncontrollable events"
+},
+{
+"id": "psychology-0113",
+"term": "limbic system",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a set of brain structures involved in emotion and memory"
+},
+{
+"id": "psychology-0114",
+"term": "long-term memory",
+"level": "B2",
+"pos": "noun",
+"definition_en": "memory storage that lasts from hours to a lifetime"
+},
+{
+"id": "psychology-0115",
+"term": "locus of control",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person's belief about whether outcomes depend on self or outside forces"
+},
+{
+"id": "psychology-0116",
+"term": "maladaptive",
+"level": "C1",
+"pos": "adj",
+"definition_en": "not effective for adjustment and potentially harmful"
+},
+{
+"id": "psychology-0117",
+"term": "metacognition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "awareness and regulation of one's own thinking"
+},
+{
+"id": "psychology-0118",
+"term": "mindfulness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "nonjudgmental awareness of present experience"
+},
+{
+"id": "psychology-0119",
+"term": "mnemonic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device or strategy that aids memory"
+},
+{
+"id": "psychology-0120",
+"term": "mood",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a relatively sustained pattern of emotional feeling"
+},
+{
+"id": "psychology-0121",
+"term": "moral development",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the development of reasoning about right and wrong"
+},
+{
+"id": "psychology-0122",
+"term": "motivation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the processes that energize and direct behavior"
+},
+{
+"id": "psychology-0123",
+"term": "multitasking",
+"level": "B2",
+"pos": "noun",
+"definition_en": "attempting to perform or switch among several tasks"
+},
+{
+"id": "psychology-0124",
+"term": "narcissism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "excessive self-focus and need for admiration"
+},
+{
+"id": "psychology-0125",
+"term": "negative reinforcement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "increasing behavior by removing an unpleasant stimulus"
+},
+{
+"id": "psychology-0126",
+"term": "neural network",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an interconnected group of neurons or computational units"
+},
+{
+"id": "psychology-0127",
+"term": "neuroplasticity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the capacity of the nervous system to change with experience"
+},
+{
+"id": "psychology-0128",
+"term": "neurotransmitter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a chemical messenger released between neurons"
+},
+{
+"id": "psychology-0129",
+"term": "normative",
+"level": "C1",
+"pos": "adj",
+"definition_en": "describing typical patterns or standards in a population"
+},
+{
+"id": "psychology-0130",
+"term": "obedience",
+"level": "B2",
+"pos": "noun",
+"definition_en": "compliance with an instruction or authority"
+},
+{
+"id": "psychology-0131",
+"term": "object permanence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "understanding that an object exists when out of sight"
+},
+{
+"id": "psychology-0132",
+"term": "observational learning",
+"level": "B2",
+"pos": "noun",
+"definition_en": "learning by watching and imitating others"
+},
+{
+"id": "psychology-0133",
+"term": "obsession",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a recurring intrusive thought or urge"
+},
+{
+"id": "psychology-0134",
+"term": "operant conditioning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "learning in which consequences shape voluntary behavior"
+},
+{
+"id": "psychology-0135",
+"term": "operational definition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a precise description of how a variable is measured or manipulated"
+},
+{
+"id": "psychology-0136",
+"term": "optimism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a tendency to expect favorable outcomes"
+},
+{
+"id": "psychology-0137",
+"term": "outcome",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a result or consequence of an intervention or process"
+},
+{
+"id": "psychology-0138",
+"term": "panic attack",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a sudden episode of intense fear with physical symptoms"
+},
+{
+"id": "psychology-0139",
+"term": "paradigm",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a model or framework guiding research or thought"
+},
+{
+"id": "psychology-0140",
+"term": "parasympathetic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the system that supports rest and restoration"
+},
+{
+"id": "psychology-0141",
+"term": "personality",
+"level": "B2",
+"pos": "noun",
+"definition_en": "relatively stable patterns of thought, feeling, and behavior"
+},
+{
+"id": "psychology-0142",
+"term": "personality trait",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a relatively enduring characteristic of a person's behavior"
+},
+{
+"id": "psychology-0143",
+"term": "placebo",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an inactive treatment used as a comparison in a study"
+},
+{
+"id": "psychology-0144",
+"term": "plasticity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "capacity to change in response to experience or injury"
+},
+{
+"id": "psychology-0145",
+"term": "positive reinforcement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "increasing behavior by adding a rewarding stimulus"
+},
+{
+"id": "psychology-0146",
+"term": "post-traumatic stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "persistent stress reactions following a traumatic event"
+},
+{
+"id": "psychology-0147",
+"term": "prejudice",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a preconceived judgment about a person or group"
+},
+{
+"id": "psychology-0148",
+"term": "priming",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an earlier stimulus influencing response to a later stimulus"
+},
+{
+"id": "psychology-0149",
+"term": "projection",
+"level": "C1",
+"pos": "noun",
+"definition_en": "attributing one's own unacceptable feelings to others"
+},
+{
+"id": "psychology-0150",
+"term": "prosocial",
+"level": "C1",
+"pos": "adj",
+"definition_en": "intended to benefit or help other people"
+},
+{
+"id": "psychology-0151",
+"term": "psychoanalysis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a theory and therapeutic approach emphasizing unconscious processes"
+},
+{
+"id": "psychology-0152",
+"term": "psychodynamic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to interacting conscious and unconscious mental forces"
+},
+{
+"id": "psychology-0153",
+"term": "psychometric",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to psychological measurement and testing"
+},
+{
+"id": "psychology-0154",
+"term": "psychopathology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study or description of psychological disorders"
+},
+{
+"id": "psychology-0155",
+"term": "psychosis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state involving marked disruption of reality testing"
+},
+{
+"id": "psychology-0156",
+"term": "random assignment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "placing participants into groups by chance"
+},
+{
+"id": "psychology-0157",
+"term": "recall",
+"level": "B2",
+"pos": "noun",
+"definition_en": "retrieval of information from memory"
+},
+{
+"id": "psychology-0158",
+"term": "recognition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "identifying previously encountered information"
+},
+{
+"id": "psychology-0159",
+"term": "recovery",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a process of regaining functioning or well-being"
+},
+{
+"id": "psychology-0160",
+"term": "reinforcement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a consequence that increases the likelihood of behavior"
+},
+{
+"id": "psychology-0161",
+"term": "relapse",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a return of a problem after a period of improvement"
+},
+{
+"id": "psychology-0162",
+"term": "reliability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the consistency of a measure or observation"
+},
+{
+"id": "psychology-0163",
+"term": "resilience",
+"level": "B2",
+"pos": "noun",
+"definition_en": "capacity to adapt or recover after adversity"
+},
+{
+"id": "psychology-0164",
+"term": "schema",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an organized mental framework for interpreting information"
+},
+{
+"id": "psychology-0165",
+"term": "self-efficacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "belief in one's capacity to perform a specific action"
+},
+{
+"id": "psychology-0166",
+"term": "self-esteem",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person's evaluation of their own worth"
+},
+{
+"id": "psychology-0167",
+"term": "self-regulation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "control of thoughts, emotions, and behavior toward goals"
+},
+{
+"id": "psychology-0168",
+"term": "semantic memory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "memory for facts, meanings, and general knowledge"
+},
+{
+"id": "psychology-0169",
+"term": "sensation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the initial detection of sensory information"
+},
+{
+"id": "psychology-0170",
+"term": "sensitization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an increased response after repeated or intense stimulation"
+},
+{
+"id": "psychology-0171",
+"term": "sensorimotor",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to interaction between sensory input and movement"
+},
+{
+"id": "psychology-0172",
+"term": "shaping",
+"level": "C1",
+"pos": "noun",
+"definition_en": "teaching behavior through reinforcement of successive approximations"
+},
+{
+"id": "psychology-0173",
+"term": "short-term memory",
+"level": "B2",
+"pos": "noun",
+"definition_en": "temporary storage of a limited amount of information"
+},
+{
+"id": "psychology-0174",
+"term": "situational",
+"level": "B2",
+"pos": "adj",
+"definition_en": "dependent on the particular context or circumstances"
+},
+{
+"id": "psychology-0175",
+"term": "social cognition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "mental processes involved in understanding other people"
+},
+{
+"id": "psychology-0176",
+"term": "social facilitation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "improved or changed performance in the presence of others"
+},
+{
+"id": "psychology-0177",
+"term": "social identity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the part of self-concept based on group memberships"
+},
+{
+"id": "psychology-0178",
+"term": "socialization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of learning norms and roles in a society"
+},
+{
+"id": "psychology-0179",
+"term": "somatic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the body rather than the mind"
+},
+{
+"id": "psychology-0180",
+"term": "stereotype",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a generalized belief about a group"
+},
+{
+"id": "psychology-0181",
+"term": "stimulus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an event or object that elicits a response"
+},
+{
+"id": "psychology-0182",
+"term": "stress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state arising when demands challenge perceived resources"
+},
+{
+"id": "psychology-0183",
+"term": "structuralism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an approach analyzing conscious experience into basic elements"
+},
+{
+"id": "psychology-0184",
+"term": "subjective",
+"level": "B2",
+"pos": "adj",
+"definition_en": "based on personal experience or interpretation"
+},
+{
+"id": "psychology-0185",
+"term": "symptom",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reported or observed sign of a condition"
+},
+{
+"id": "psychology-0186",
+"term": "synapse",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a junction through which neurons communicate"
+},
+{
+"id": "psychology-0187",
+"term": "temperament",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an individual's characteristic emotional reactivity"
+},
+{
+"id": "psychology-0188",
+"term": "theory",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a coherent set of ideas that explains observations"
+},
+{
+"id": "psychology-0189",
+"term": "trait",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a relatively stable characteristic of a person"
+},
+{
+"id": "psychology-0190",
+"term": "transference",
+"level": "C1",
+"pos": "noun",
+"definition_en": "redirecting feelings about one person onto another, especially a therapist"
+},
+{
+"id": "psychology-0191",
+"term": "trauma",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an event or experience that overwhelms coping resources"
+},
+{
+"id": "psychology-0192",
+"term": "validity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the extent to which a measure supports the intended interpretation"
+},
+{
+"id": "psychology-0193",
+"term": "variable",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a characteristic that can take different values"
+},
+{
+"id": "psychology-0194",
+"term": "vicarious learning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "learning by observing the consequences of another's behavior"
+},
+{
+"id": "psychology-0195",
+"term": "working memory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary mental workspace for holding and manipulating information"
+},
+{
+"id": "psychology-0196",
+"term": "approach-avoidance conflict",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a motivational conflict involving both attraction to and fear of the same goal"
+},
+{
+"id": "psychology-0197",
+"term": "availability heuristic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a judgment shortcut based on how easily examples come to mind"
+},
+{
+"id": "psychology-0198",
+"term": "behavioral activation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a structured approach that increases engagement in rewarding activities"
+},
+{
+"id": "psychology-0199",
+"term": "cognitive schema",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an organized mental structure used to interpret information"
+},
+{
+"id": "psychology-0200",
+"term": "debriefing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a structured discussion after a study or stressful event"
+},
+{
+"id": "psychology-0201",
+"term": "ecological validity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extent to which findings generalize to real-world settings"
+},
+{
+"id": "psychology-0202",
+"term": "emotional regulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "processes used to influence the intensity or duration of emotions"
+},
+{
+"id": "psychology-0203",
+"term": "fixed mindset",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the belief that important abilities cannot substantially change"
+},
+{
+"id": "psychology-0204",
+"term": "learned behavior",
+"level": "B2",
+"pos": "noun",
+"definition_en": "behavior acquired through experience or observation"
+},
+{
+"id": "psychology-0205",
+"term": "negative correlation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an association in which one variable tends to decrease as another increases"
+},
+{
+"id": "psychology-0206",
+"term": "positive correlation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an association in which two variables tend to increase together"
+},
+{
+"id": "psychology-0207",
+"term": "reproducibility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to obtain consistent results using the same method"
+}
+]
+}

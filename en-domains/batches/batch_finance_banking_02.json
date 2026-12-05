@@ -1,0 +1,777 @@
+{
+"domain": "finance_banking",
+"batch": 2,
+"of": 3,
+"terms": [
+{
+"id": "finance_banking-0111",
+"term": "credit facility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An arrangement allowing a borrower to access funds up to a limit"
+},
+{
+"id": "finance_banking-0112",
+"term": "credit line",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A maximum amount that a lender makes available to a borrower"
+},
+{
+"id": "finance_banking-0113",
+"term": "overdraft",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A facility allowing an account holder to withdraw more than the balance"
+},
+{
+"id": "finance_banking-0114",
+"term": "installment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "One of a series of scheduled payments for a debt or purchase"
+},
+{
+"id": "finance_banking-0115",
+"term": "repayment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The act of returning borrowed money"
+},
+{
+"id": "finance_banking-0116",
+"term": "refinancing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Replacing existing borrowing with new borrowing"
+},
+{
+"id": "finance_banking-0117",
+"term": "maturity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The date on which a debt or investment becomes due"
+},
+{
+"id": "finance_banking-0118",
+"term": "maturity date",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The date when a loan or security must be repaid"
+},
+{
+"id": "finance_banking-0119",
+"term": "term",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The period or conditions agreed for a financial arrangement"
+},
+{
+"id": "finance_banking-0120",
+"term": "covenant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contractual promise or restriction in a loan agreement"
+},
+{
+"id": "finance_banking-0121",
+"term": "loan-to-value ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The loan amount expressed as a percentage of collateral value"
+},
+{
+"id": "finance_banking-0122",
+"term": "debt service",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The payments required to meet interest and principal obligations"
+},
+{
+"id": "finance_banking-0123",
+"term": "debt-to-equity ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A measure comparing an entity’s debt with its equity"
+},
+{
+"id": "finance_banking-0124",
+"term": "credit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The ability to borrow or the accounting entry that increases a liability or equity"
+},
+{
+"id": "finance_banking-0125",
+"term": "creditworthiness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The assessed ability and willingness to repay borrowed money"
+},
+{
+"id": "finance_banking-0126",
+"term": "credit rating",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An assessment of the likelihood that a borrower will repay debt"
+},
+{
+"id": "finance_banking-0127",
+"term": "credit score",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A numerical measure of a borrower’s credit history and risk"
+},
+{
+"id": "finance_banking-0128",
+"term": "credit risk",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The risk that a borrower will fail to meet obligations"
+},
+{
+"id": "finance_banking-0129",
+"term": "counterparty risk",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The risk that the other party to a contract will fail to perform"
+},
+{
+"id": "finance_banking-0130",
+"term": "interest coverage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A measure of how readily earnings can cover interest expense"
+},
+{
+"id": "finance_banking-0131",
+"term": "bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A debt security in which the issuer promises specified payments"
+},
+{
+"id": "finance_banking-0132",
+"term": "bondholder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or institution that owns a bond"
+},
+{
+"id": "finance_banking-0133",
+"term": "bond yield",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The return earned from holding a bond"
+},
+{
+"id": "finance_banking-0134",
+"term": "coupon",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The stated interest payment on a bond"
+},
+{
+"id": "finance_banking-0135",
+"term": "zero-coupon bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bond issued without periodic interest payments"
+},
+{
+"id": "finance_banking-0136",
+"term": "sovereign bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A debt security issued by a national government"
+},
+{
+"id": "finance_banking-0137",
+"term": "corporate bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A debt security issued by a company"
+},
+{
+"id": "finance_banking-0138",
+"term": "municipal bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bond issued by a local or regional government"
+},
+{
+"id": "finance_banking-0139",
+"term": "green bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bond whose proceeds are intended for environmental projects"
+},
+{
+"id": "finance_banking-0140",
+"term": "junk bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bond with a low credit rating and relatively high expected return"
+},
+{
+"id": "finance_banking-0141",
+"term": "convertible bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A bond that may be converted into shares under stated terms"
+},
+{
+"id": "finance_banking-0142",
+"term": "floating-rate note",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A debt instrument whose interest rate changes with a reference rate"
+},
+{
+"id": "finance_banking-0143",
+"term": "yield curve",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A graph showing yields across debt maturities"
+},
+{
+"id": "finance_banking-0144",
+"term": "term structure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The relationship between interest rates and time to maturity"
+},
+{
+"id": "finance_banking-0145",
+"term": "spread",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The difference between two prices rates or yields"
+},
+{
+"id": "finance_banking-0146",
+"term": "credit spread",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The yield difference between debt instruments with different credit risk"
+},
+{
+"id": "finance_banking-0147",
+"term": "basis point",
+"level": "C1",
+"pos": "noun",
+"definition_en": "One hundredth of one percentage point"
+},
+{
+"id": "finance_banking-0148",
+"term": "benchmark rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A reference interest rate used to price financial products"
+},
+{
+"id": "finance_banking-0149",
+"term": "prime rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A reference lending rate offered to highly creditworthy borrowers"
+},
+{
+"id": "finance_banking-0150",
+"term": "policy rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An interest rate set or targeted by a central bank"
+},
+{
+"id": "finance_banking-0151",
+"term": "negative interest rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An interest rate below zero"
+},
+{
+"id": "finance_banking-0152",
+"term": "stock",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A security representing an ownership interest in a company"
+},
+{
+"id": "finance_banking-0153",
+"term": "share",
+"level": "B2",
+"pos": "noun",
+"definition_en": "One unit of ownership in a company or fund"
+},
+{
+"id": "finance_banking-0154",
+"term": "shareholder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A person or entity that owns shares in a company"
+},
+{
+"id": "finance_banking-0155",
+"term": "common stock",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Shares that usually carry voting rights and variable dividends"
+},
+{
+"id": "finance_banking-0156",
+"term": "preferred stock",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Shares with preferential dividend or repayment rights"
+},
+{
+"id": "finance_banking-0157",
+"term": "dividend",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A payment made by a company to its shareholders"
+},
+{
+"id": "finance_banking-0158",
+"term": "retained earnings",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Cumulative profit kept in a business rather than distributed"
+},
+{
+"id": "finance_banking-0159",
+"term": "earnings per share",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Profit attributable to each ordinary share"
+},
+{
+"id": "finance_banking-0160",
+"term": "market capitalization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The total market value of a company’s outstanding shares"
+},
+{
+"id": "finance_banking-0161",
+"term": "initial public offering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The first public sale of a company’s shares"
+},
+{
+"id": "finance_banking-0162",
+"term": "secondary offering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A later public sale of shares by a company or existing holders"
+},
+{
+"id": "finance_banking-0163",
+"term": "rights issue",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An offer allowing existing shareholders to buy new shares"
+},
+{
+"id": "finance_banking-0164",
+"term": "share buyback",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A company’s repurchase of its own shares"
+},
+{
+"id": "finance_banking-0165",
+"term": "dilution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A reduction in each owner’s percentage interest after new shares are issued"
+},
+{
+"id": "finance_banking-0166",
+"term": "stock exchange",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An organized market where securities are traded"
+},
+{
+"id": "finance_banking-0167",
+"term": "securities market",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A market for buying and selling financial securities"
+},
+{
+"id": "finance_banking-0168",
+"term": "primary market",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A market where newly issued securities are sold"
+},
+{
+"id": "finance_banking-0169",
+"term": "secondary market",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A market where existing securities are traded"
+},
+{
+"id": "finance_banking-0170",
+"term": "broker",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An intermediary who arranges trades for clients"
+},
+{
+"id": "finance_banking-0171",
+"term": "dealer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A market participant that trades securities for its own account"
+},
+{
+"id": "finance_banking-0172",
+"term": "market maker",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A participant that quotes buy and sell prices to provide liquidity"
+},
+{
+"id": "finance_banking-0173",
+"term": "underwriter",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An institution that assesses and assumes specified financial risk"
+},
+{
+"id": "finance_banking-0174",
+"term": "prospectus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A formal document describing an investment offering"
+},
+{
+"id": "finance_banking-0175",
+"term": "securities",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Tradable financial instruments representing value or a claim"
+},
+{
+"id": "finance_banking-0176",
+"term": "derivative",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contract whose value is linked to an underlying asset or rate"
+},
+{
+"id": "finance_banking-0177",
+"term": "underlying asset",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The asset or reference variable on which a derivative is based"
+},
+{
+"id": "finance_banking-0178",
+"term": "futures contract",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A standardized agreement to buy or sell later at a set price"
+},
+{
+"id": "finance_banking-0179",
+"term": "forward contract",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A private agreement to transact an asset later at an agreed price"
+},
+{
+"id": "finance_banking-0180",
+"term": "option",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contract giving its holder a right but not an obligation to transact"
+},
+{
+"id": "finance_banking-0181",
+"term": "call option",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An option giving the right to buy an underlying asset"
+},
+{
+"id": "finance_banking-0182",
+"term": "put option",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An option giving the right to sell an underlying asset"
+},
+{
+"id": "finance_banking-0183",
+"term": "strike price",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The price at which an option may be exercised"
+},
+{
+"id": "finance_banking-0184",
+"term": "premium",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The price paid for an option or insurance cover"
+},
+{
+"id": "finance_banking-0185",
+"term": "hedge",
+"level": "C1",
+"pos": "verb",
+"definition_en": "To reduce exposure to an adverse price or rate movement"
+},
+{
+"id": "finance_banking-0186",
+"term": "hedging",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The use of an offsetting position to reduce financial exposure"
+},
+{
+"id": "finance_banking-0187",
+"term": "swap",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contract to exchange cash flows or financial terms"
+},
+{
+"id": "finance_banking-0188",
+"term": "interest-rate swap",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contract to exchange interest payments on a notional amount"
+},
+{
+"id": "finance_banking-0189",
+"term": "credit default swap",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A contract transferring specified credit-default risk for a payment"
+},
+{
+"id": "finance_banking-0190",
+"term": "arbitrage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The practice of exploiting price differences for the same or equivalent asset"
+},
+{
+"id": "finance_banking-0191",
+"term": "short selling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Selling a borrowed security in anticipation of buying it back more cheaply"
+},
+{
+"id": "finance_banking-0192",
+"term": "long position",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An investment position that benefits from an increase in price"
+},
+{
+"id": "finance_banking-0193",
+"term": "short position",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An investment position that benefits from a decrease in price"
+},
+{
+"id": "finance_banking-0194",
+"term": "notional amount",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A reference amount used to calculate payments on a contract"
+},
+{
+"id": "finance_banking-0195",
+"term": "margin call",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A demand for additional collateral after a leveraged position loses value"
+},
+{
+"id": "finance_banking-0196",
+"term": "mark-to-market",
+"level": "C1",
+"pos": "verb",
+"definition_en": "To value an asset or position using current market prices"
+},
+{
+"id": "finance_banking-0197",
+"term": "market order",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An instruction to trade immediately at the best available price"
+},
+{
+"id": "finance_banking-0198",
+"term": "limit order",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An instruction to trade only at a specified price or better"
+},
+{
+"id": "finance_banking-0199",
+"term": "stop-loss order",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An instruction designed to limit a loss by triggering a sale"
+},
+{
+"id": "finance_banking-0200",
+"term": "bid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The highest price a buyer is prepared to pay"
+},
+{
+"id": "finance_banking-0201",
+"term": "ask",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The lowest price at which a seller is prepared to sell"
+},
+{
+"id": "finance_banking-0202",
+"term": "bid-ask spread",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The difference between the best buying and selling prices"
+},
+{
+"id": "finance_banking-0203",
+"term": "turnover",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The total value or volume of transactions in a period"
+},
+{
+"id": "finance_banking-0204",
+"term": "trading volume",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The number or value of assets traded during a period"
+},
+{
+"id": "finance_banking-0205",
+"term": "bull market",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A market characterized by broadly rising prices"
+},
+{
+"id": "finance_banking-0206",
+"term": "bear market",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A market characterized by broadly falling prices"
+},
+{
+"id": "finance_banking-0207",
+"term": "market correction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A relatively short decline that reverses part of a prior rise"
+},
+{
+"id": "finance_banking-0208",
+"term": "market crash",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A sudden severe fall in market prices"
+},
+{
+"id": "finance_banking-0209",
+"term": "recession",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A significant broad decline in economic activity"
+},
+{
+"id": "finance_banking-0210",
+"term": "gross domestic product",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The total value of final goods and services produced within an economy"
+},
+{
+"id": "finance_banking-0211",
+"term": "unemployment rate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The share of the labor force without work but seeking it"
+},
+{
+"id": "finance_banking-0212",
+"term": "balance of payments",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A record of transactions between an economy and the rest of the world"
+},
+{
+"id": "finance_banking-0213",
+"term": "current account deficit",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A shortfall in an economy’s current external transactions"
+},
+{
+"id": "finance_banking-0214",
+"term": "trade deficit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The excess of a country’s imports over its exports"
+},
+{
+"id": "finance_banking-0215",
+"term": "public debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Money owed by a government"
+},
+{
+"id": "finance_banking-0216",
+"term": "sovereign risk",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The risk that a government will fail to meet its obligations"
+},
+{
+"id": "finance_banking-0217",
+"term": "capital adequacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The sufficiency of a bank’s capital relative to its risks"
+},
+{
+"id": "finance_banking-0218",
+"term": "capital ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A measure of capital compared with risk-weighted assets"
+},
+{
+"id": "finance_banking-0219",
+"term": "reserve requirement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The fraction of deposits a bank must hold in reserve"
+},
+{
+"id": "finance_banking-0220",
+"term": "bank run",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A rapid withdrawal of deposits because customers fear bank failure"
+}
+]
+}

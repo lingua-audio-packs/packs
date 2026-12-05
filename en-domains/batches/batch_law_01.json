@@ -1,0 +1,847 @@
+{
+"domain": "law",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "law-0001",
+"term": "acquittal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a judgment that a criminal defendant is not guilty"
+},
+{
+"id": "law-0002",
+"term": "affidavit",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a written statement sworn to be true"
+},
+{
+"id": "law-0003",
+"term": "affirm",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to uphold a lower court decision on appeal"
+},
+{
+"id": "law-0004",
+"term": "affirmed",
+"level": "C1",
+"pos": "adj",
+"definition_en": "upheld by a higher court"
+},
+{
+"id": "law-0005",
+"term": "allegation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a claim that someone has done something wrong, not yet proved"
+},
+{
+"id": "law-0006",
+"term": "allege",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to state that something wrong has happened without proving it"
+},
+{
+"id": "law-0007",
+"term": "answer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a defendant's formal response to a civil complaint"
+},
+{
+"id": "law-0008",
+"term": "appeal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a request for a higher court to review a decision"
+},
+{
+"id": "law-0009",
+"term": "appellant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the party who brings an appeal"
+},
+{
+"id": "law-0010",
+"term": "appellate",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to an appeal or a court hearing an appeal"
+},
+{
+"id": "law-0011",
+"term": "appellee",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the party responding to an appeal"
+},
+{
+"id": "law-0012",
+"term": "arraignment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a hearing at which a charge is read and a plea is entered"
+},
+{
+"id": "law-0013",
+"term": "arbitration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a process in which a neutral arbitrator decides a dispute"
+},
+{
+"id": "law-0014",
+"term": "arbitrator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a neutral person who decides an arbitration"
+},
+{
+"id": "law-0015",
+"term": "argument",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reason advanced to persuade a court"
+},
+{
+"id": "law-0016",
+"term": "arrest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the act of taking a person into legal custody"
+},
+{
+"id": "law-0017",
+"term": "arrest warrant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a written order authorizing an arrest"
+},
+{
+"id": "law-0018",
+"term": "assault",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an intentional threat or attempt to cause unlawful physical harm"
+},
+{
+"id": "law-0019",
+"term": "attachment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legal seizure of property to secure a claim or judgment"
+},
+{
+"id": "law-0020",
+"term": "attorney",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a lawyer authorized to represent a client"
+},
+{
+"id": "law-0021",
+"term": "attorney-client privilege",
+"level": "C1",
+"pos": "noun",
+"definition_en": "confidentiality protecting communications between lawyer and client"
+},
+{
+"id": "law-0022",
+"term": "attorney of record",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the lawyer formally listed in a case file"
+},
+{
+"id": "law-0023",
+"term": "award",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a decision or sum granted by a court or arbitrator"
+},
+{
+"id": "law-0024",
+"term": "bail",
+"level": "B2",
+"pos": "noun",
+"definition_en": "security for releasing an accused person pending proceedings"
+},
+{
+"id": "law-0025",
+"term": "bailiff",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an officer who carries out court or enforcement duties"
+},
+{
+"id": "law-0026",
+"term": "bankruptcy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legal process for dealing with inability to pay debts"
+},
+{
+"id": "law-0027",
+"term": "bar",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the legal profession or a legal prohibition"
+},
+{
+"id": "law-0028",
+"term": "barrister",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a lawyer who specializes in advocacy and legal opinions"
+},
+{
+"id": "law-0029",
+"term": "bench",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the judge or judges sitting in court"
+},
+{
+"id": "law-0030",
+"term": "bench trial",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a trial decided by a judge without a jury"
+},
+{
+"id": "law-0031",
+"term": "beneficiary",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person entitled to receive a benefit under a will or trust"
+},
+{
+"id": "law-0032",
+"term": "bequest",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a gift of personal property made by will"
+},
+{
+"id": "law-0033",
+"term": "beyond a reasonable doubt",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "the criminal standard requiring very strong proof of guilt"
+},
+{
+"id": "law-0034",
+"term": "binding precedent",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a prior decision that a court must follow"
+},
+{
+"id": "law-0035",
+"term": "bill of costs",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "an itemized statement of recoverable legal costs"
+},
+{
+"id": "law-0036",
+"term": "bill of particulars",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a document giving detailed facts supporting a pleading"
+},
+{
+"id": "law-0037",
+"term": "brief",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a written legal argument submitted to a court"
+},
+{
+"id": "law-0038",
+"term": "burden of proof",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "the duty to prove the facts needed to establish a claim"
+},
+{
+"id": "law-0039",
+"term": "capital offense",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a crime punishable by death"
+},
+{
+"id": "law-0040",
+"term": "case law",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "law developed through judicial decisions"
+},
+{
+"id": "law-0041",
+"term": "case management",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "the organization and control of a case by the court"
+},
+{
+"id": "law-0042",
+"term": "cause of action",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "the facts giving a person a legal basis to sue"
+},
+{
+"id": "law-0043",
+"term": "causation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the link between conduct and a legally recognized result"
+},
+{
+"id": "law-0044",
+"term": "certified copy",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a copy officially confirmed as matching the original"
+},
+{
+"id": "law-0045",
+"term": "certiorari",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an order by a higher court to review a lower decision"
+},
+{
+"id": "law-0046",
+"term": "charge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal allegation that a person committed an offense"
+},
+{
+"id": "law-0047",
+"term": "charge to the jury",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "the judge's instructions on the law for jurors"
+},
+{
+"id": "law-0048",
+"term": "chattel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an item of personal property"
+},
+{
+"id": "law-0049",
+"term": "circumstantial evidence",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "evidence from which a fact may be inferred rather than directly seen"
+},
+{
+"id": "law-0050",
+"term": "citation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reference to legal authority or a summons to appear"
+},
+{
+"id": "law-0051",
+"term": "civil law",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "law concerning disputes between people or organizations"
+},
+{
+"id": "law-0052",
+"term": "claim",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a demand for a legal remedy or recognition of a right"
+},
+{
+"id": "law-0053",
+"term": "claimant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person who brings a claim"
+},
+{
+"id": "law-0054",
+"term": "class action",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a case brought by representatives for a group with common claims"
+},
+{
+"id": "law-0055",
+"term": "clause",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a distinct provision in a legal document"
+},
+{
+"id": "law-0056",
+"term": "client",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person or organization receiving legal services"
+},
+{
+"id": "law-0057",
+"term": "closing argument",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a party's final submission on the facts and law at trial"
+},
+{
+"id": "law-0058",
+"term": "codicil",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a document that supplements or changes a will"
+},
+{
+"id": "law-0059",
+"term": "coercion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the use of pressure or threats to compel conduct"
+},
+{
+"id": "law-0060",
+"term": "collateral",
+"level": "C1",
+"pos": "noun",
+"definition_en": "property pledged to secure repayment of a debt"
+},
+{
+"id": "law-0061",
+"term": "commission",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an authority or fee granted for a particular legal task"
+},
+{
+"id": "law-0062",
+"term": "common law",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "law developed mainly through judicial decisions and custom"
+},
+{
+"id": "law-0063",
+"term": "compensation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "payment for loss, injury, or harm"
+},
+{
+"id": "law-0064",
+"term": "complaint",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the initial pleading stating a claimant's case"
+},
+{
+"id": "law-0065",
+"term": "conciliation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a process in which a neutral helps parties settle a dispute"
+},
+{
+"id": "law-0066",
+"term": "concurrent sentence",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a sentence served at the same time as another sentence"
+},
+{
+"id": "law-0067",
+"term": "condition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a requirement that must be met under an agreement"
+},
+{
+"id": "law-0068",
+"term": "confession",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a statement admitting responsibility for an offense"
+},
+{
+"id": "law-0069",
+"term": "conflict of interest",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "a situation in which competing interests may affect impartiality"
+},
+{
+"id": "law-0070",
+"term": "consent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "voluntary agreement to an act or arrangement"
+},
+{
+"id": "law-0071",
+"term": "consideration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "something of value exchanged to support a contract"
+},
+{
+"id": "law-0072",
+"term": "conspiracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an agreement to commit an unlawful act"
+},
+{
+"id": "law-0073",
+"term": "constitution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the fundamental legal framework of a state"
+},
+{
+"id": "law-0074",
+"term": "constitutional",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to a constitution or its principles"
+},
+{
+"id": "law-0075",
+"term": "contempt of court",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "conduct that disobeys or disrespects a court"
+},
+{
+"id": "law-0076",
+"term": "continuance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a postponement of a hearing or trial"
+},
+{
+"id": "law-0077",
+"term": "contract",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legally enforceable agreement"
+},
+{
+"id": "law-0078",
+"term": "breach of contract",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "failure to perform a contractual obligation"
+},
+{
+"id": "law-0079",
+"term": "contractual",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to a contract"
+},
+{
+"id": "law-0080",
+"term": "conviction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a judgment that a defendant is guilty"
+},
+{
+"id": "law-0081",
+"term": "copyright",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legal right controlling use of an original creative work"
+},
+{
+"id": "law-0082",
+"term": "coroner",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an official who investigates certain deaths"
+},
+{
+"id": "law-0083",
+"term": "corporation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legally recognized business entity"
+},
+{
+"id": "law-0084",
+"term": "costs",
+"level": "B2",
+"pos": "noun",
+"definition_en": "legal expenses awarded or payable in a case"
+},
+{
+"id": "law-0085",
+"term": "counterclaim",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a claim brought by a defendant against a claimant"
+},
+{
+"id": "law-0086",
+"term": "counsel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a lawyer or legal advice"
+},
+{
+"id": "law-0087",
+"term": "court",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a body authorized to decide legal disputes"
+},
+{
+"id": "law-0088",
+"term": "court reporter",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a person who makes an official record of spoken proceedings"
+},
+{
+"id": "law-0089",
+"term": "cross-examination",
+"level": "C1",
+"pos": "noun",
+"definition_en": "questioning a witness by the opposing party"
+},
+{
+"id": "law-0090",
+"term": "custody",
+"level": "B2",
+"pos": "noun",
+"definition_en": "legal control or detention of a person"
+},
+{
+"id": "law-0091",
+"term": "damages",
+"level": "B2",
+"pos": "noun",
+"definition_en": "money awarded for loss or injury"
+},
+{
+"id": "law-0092",
+"term": "de facto",
+"level": "C1",
+"pos": "adj",
+"definition_en": "existing in practice even if not formally recognized"
+},
+{
+"id": "law-0093",
+"term": "de jure",
+"level": "C1",
+"pos": "adj",
+"definition_en": "existing or valid according to law"
+},
+{
+"id": "law-0094",
+"term": "debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "money or an obligation owed to another"
+},
+{
+"id": "law-0095",
+"term": "decree",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an official court order"
+},
+{
+"id": "law-0096",
+"term": "deed",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a signed legal instrument transferring or creating an interest"
+},
+{
+"id": "law-0097",
+"term": "defamation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a false statement that unlawfully harms reputation"
+},
+{
+"id": "law-0098",
+"term": "default judgment",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a judgment entered because a party failed to respond or appear"
+},
+{
+"id": "law-0099",
+"term": "defendant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person or organization sued or accused"
+},
+{
+"id": "law-0100",
+"term": "defense",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the case or legal argument opposing a claim or charge"
+},
+{
+"id": "law-0101",
+"term": "deposition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "sworn testimony recorded outside the courtroom"
+},
+{
+"id": "law-0102",
+"term": "detention",
+"level": "B2",
+"pos": "noun",
+"definition_en": "holding a person in legal custody"
+},
+{
+"id": "law-0103",
+"term": "diligence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the care and investigation reasonably required before action"
+},
+{
+"id": "law-0104",
+"term": "disbursement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a payment made on behalf of a client in legal work"
+},
+{
+"id": "law-0105",
+"term": "disclosure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the required revelation of relevant information or documents"
+},
+{
+"id": "law-0106",
+"term": "discovery",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pretrial exchange of relevant information and evidence"
+},
+{
+"id": "law-0107",
+"term": "discretion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the power to choose among lawful options"
+},
+{
+"id": "law-0108",
+"term": "dismissal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an order ending a claim or case"
+},
+{
+"id": "law-0109",
+"term": "domicile",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person's permanent legal home"
+},
+{
+"id": "law-0110",
+"term": "due process",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "fair legal procedures required before government action"
+},
+{
+"id": "law-0111",
+"term": "duty of care",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a legal obligation to take reasonable care"
+},
+{
+"id": "law-0112",
+"term": "easement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a right to use another person's land for a limited purpose"
+},
+{
+"id": "law-0113",
+"term": "emancipation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the legal release of a person from another's control"
+},
+{
+"id": "law-0114",
+"term": "eminent domain",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "government power to take private property for public use with compensation"
+},
+{
+"id": "law-0115",
+"term": "entitlement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legal right to receive a benefit"
+},
+{
+"id": "law-0116",
+"term": "escrow",
+"level": "C1",
+"pos": "noun",
+"definition_en": "property or money held by a third party until conditions are met"
+},
+{
+"id": "law-0117",
+"term": "estate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person's property, rights, and obligations at death"
+},
+{
+"id": "law-0118",
+"term": "estoppel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rule preventing denial of a position previously relied upon"
+},
+{
+"id": "law-0119",
+"term": "evidence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "information used to prove or disprove a fact"
+},
+{
+"id": "law-0120",
+"term": "evidentiary",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to evidence"
+}
+]
+}

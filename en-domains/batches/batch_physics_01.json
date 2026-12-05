@@ -1,0 +1,854 @@
+{
+"domain": "physics",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "physics-0001",
+"term": "acceleration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate at which velocity changes with time"
+},
+{
+"id": "physics-0002",
+"term": "amplitude",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the maximum displacement of an oscillation from its equilibrium position"
+},
+{
+"id": "physics-0003",
+"term": "angular momentum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rotational quantity equal to moment of inertia times angular velocity"
+},
+{
+"id": "physics-0004",
+"term": "angular velocity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate of change of angular position"
+},
+{
+"id": "physics-0005",
+"term": "apogee",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the point in an orbit farthest from the body being orbited"
+},
+{
+"id": "physics-0006",
+"term": "apparent weight",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the support force a body appears to have in an accelerating frame"
+},
+{
+"id": "physics-0007",
+"term": "atmospheric pressure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the pressure exerted by the atmosphere"
+},
+{
+"id": "physics-0008",
+"term": "buoyancy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the upward force exerted by a fluid on an immersed object"
+},
+{
+"id": "physics-0009",
+"term": "center of mass",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the weighted average position of the mass of a system"
+},
+{
+"id": "physics-0010",
+"term": "centripetal force",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the inward force required for circular motion"
+},
+{
+"id": "physics-0011",
+"term": "coefficient of friction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio describing friction relative to the normal force"
+},
+{
+"id": "physics-0012",
+"term": "collision",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an interaction in which bodies or particles exert forces on one another over a short time"
+},
+{
+"id": "physics-0013",
+"term": "conservation of energy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that total energy remains constant in an isolated system"
+},
+{
+"id": "physics-0014",
+"term": "conservation of momentum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that total momentum remains constant without external force"
+},
+{
+"id": "physics-0015",
+"term": "displacement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the change in position represented by a vector"
+},
+{
+"id": "physics-0016",
+"term": "drag",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a resistive force exerted by a fluid on a moving object"
+},
+{
+"id": "physics-0017",
+"term": "elastic collision",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a collision in which kinetic energy is conserved"
+},
+{
+"id": "physics-0018",
+"term": "elasticity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability of a material to return to its original shape after deformation"
+},
+{
+"id": "physics-0019",
+"term": "equilibrium",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state in which opposing effects balance"
+},
+{
+"id": "physics-0020",
+"term": "force",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an interaction that can change an object's motion"
+},
+{
+"id": "physics-0021",
+"term": "free fall",
+"level": "B2",
+"pos": "noun",
+"definition_en": "motion under gravity when other forces are negligible"
+},
+{
+"id": "physics-0022",
+"term": "friction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force that opposes relative motion between surfaces"
+},
+{
+"id": "physics-0023",
+"term": "gravitational field",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the region in which a mass experiences gravitational force"
+},
+{
+"id": "physics-0024",
+"term": "gravitational potential energy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "energy associated with position in a gravitational field"
+},
+{
+"id": "physics-0025",
+"term": "impulse",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the change in momentum produced by a force over time"
+},
+{
+"id": "physics-0026",
+"term": "inertia",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the tendency of a body to resist changes in its motion"
+},
+{
+"id": "physics-0027",
+"term": "kinematics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of motion without considering its causes"
+},
+{
+"id": "physics-0028",
+"term": "kinetic energy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "energy associated with motion"
+},
+{
+"id": "physics-0029",
+"term": "mass",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the amount of matter in a body"
+},
+{
+"id": "physics-0030",
+"term": "mechanical advantage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of output force to input force in a machine"
+},
+{
+"id": "physics-0031",
+"term": "moment of inertia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of resistance to angular acceleration"
+},
+{
+"id": "physics-0032",
+"term": "momentum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the product of mass and velocity"
+},
+{
+"id": "physics-0033",
+"term": "Newton's first law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the law that a body keeps its state of motion unless a net force acts"
+},
+{
+"id": "physics-0034",
+"term": "Newton's second law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the law relating net force to mass and acceleration"
+},
+{
+"id": "physics-0035",
+"term": "Newton's third law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the law that forces between interacting bodies are equal and opposite"
+},
+{
+"id": "physics-0036",
+"term": "normal force",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the contact force perpendicular to a surface"
+},
+{
+"id": "physics-0037",
+"term": "oscillation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "repeated variation about an equilibrium position"
+},
+{
+"id": "physics-0038",
+"term": "parabolic motion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "motion whose ideal trajectory is a parabola"
+},
+{
+"id": "physics-0039",
+"term": "periodic motion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "motion that repeats after equal time intervals"
+},
+{
+"id": "physics-0040",
+"term": "potential energy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "stored energy associated with position or configuration"
+},
+{
+"id": "physics-0041",
+"term": "power",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate at which energy is transferred or work is done"
+},
+{
+"id": "physics-0042",
+"term": "projectile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an object moving through the air mainly under gravity"
+},
+{
+"id": "physics-0043",
+"term": "rigid body",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an ideal body whose shape does not change under force"
+},
+{
+"id": "physics-0044",
+"term": "scalar",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a quantity described by magnitude only"
+},
+{
+"id": "physics-0045",
+"term": "simple harmonic motion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "oscillatory motion with a restoring force proportional to displacement"
+},
+{
+"id": "physics-0046",
+"term": "strain",
+"level": "C1",
+"pos": "noun",
+"definition_en": "deformation divided by the original dimension"
+},
+{
+"id": "physics-0047",
+"term": "stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "force per unit area within a material"
+},
+{
+"id": "physics-0048",
+"term": "torque",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the turning effect of a force about an axis"
+},
+{
+"id": "physics-0049",
+"term": "trajectory",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the path followed by a moving body"
+},
+{
+"id": "physics-0050",
+"term": "vector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a quantity with magnitude and direction"
+},
+{
+"id": "physics-0051",
+"term": "velocity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate of change of displacement"
+},
+{
+"id": "physics-0052",
+"term": "viscosity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a fluid's resistance to flow"
+},
+{
+"id": "physics-0053",
+"term": "weight",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the gravitational force acting on a mass"
+},
+{
+"id": "physics-0054",
+"term": "work",
+"level": "B2",
+"pos": "noun",
+"definition_en": "energy transferred when a force causes displacement"
+},
+{
+"id": "physics-0055",
+"term": "wavelength",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the distance between corresponding points on successive waves"
+},
+{
+"id": "physics-0056",
+"term": "wave",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a disturbance that transfers energy without net transport of matter"
+},
+{
+"id": "physics-0057",
+"term": "wavefront",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a surface joining points of a wave that are in phase"
+},
+{
+"id": "physics-0058",
+"term": "wavefunction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a mathematical function describing a quantum state"
+},
+{
+"id": "physics-0059",
+"term": "wave interference",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the combination of waves that produces reinforcement or cancellation"
+},
+{
+"id": "physics-0060",
+"term": "wave-particle duality",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that quantum objects show both wave and particle behavior"
+},
+{
+"id": "physics-0061",
+"term": "beat frequency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the frequency of amplitude variation from two nearby frequencies"
+},
+{
+"id": "physics-0062",
+"term": "diffraction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the bending and spreading of waves around obstacles or apertures"
+},
+{
+"id": "physics-0063",
+"term": "Doppler effect",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the change in observed frequency caused by relative motion"
+},
+{
+"id": "physics-0064",
+"term": "echo",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reflected sound heard after the original sound"
+},
+{
+"id": "physics-0065",
+"term": "frequency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the number of cycles per unit time"
+},
+{
+"id": "physics-0066",
+"term": "harmonic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a component whose frequency is an integer multiple of a fundamental frequency"
+},
+{
+"id": "physics-0067",
+"term": "infrasound",
+"level": "C1",
+"pos": "noun",
+"definition_en": "sound with frequency below the usual human hearing range"
+},
+{
+"id": "physics-0068",
+"term": "longitudinal wave",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a wave in which oscillations are parallel to propagation"
+},
+{
+"id": "physics-0069",
+"term": "mechanical wave",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wave that requires a material medium"
+},
+{
+"id": "physics-0070",
+"term": "oscillator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a system that produces or undergoes oscillation"
+},
+{
+"id": "physics-0071",
+"term": "polarization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the restriction of transverse wave oscillations to a direction"
+},
+{
+"id": "physics-0072",
+"term": "resonance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "large response when a driving frequency matches a natural frequency"
+},
+{
+"id": "physics-0073",
+"term": "reflection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the return of a wave from a boundary"
+},
+{
+"id": "physics-0074",
+"term": "refraction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the change in direction when a wave enters a different medium"
+},
+{
+"id": "physics-0075",
+"term": "standing wave",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a wave pattern with stationary nodes and antinodes"
+},
+{
+"id": "physics-0076",
+"term": "superposition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that overlapping linear effects add together"
+},
+{
+"id": "physics-0077",
+"term": "transverse wave",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a wave in which oscillations are perpendicular to propagation"
+},
+{
+"id": "physics-0078",
+"term": "ultrasound",
+"level": "B2",
+"pos": "noun",
+"definition_en": "sound with frequency above the human hearing range"
+},
+{
+"id": "physics-0079",
+"term": "acoustic impedance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the opposition a medium presents to acoustic motion"
+},
+{
+"id": "physics-0080",
+"term": "alternating current",
+"level": "B2",
+"pos": "noun",
+"definition_en": "electric current that periodically reverses direction"
+},
+{
+"id": "physics-0081",
+"term": "ampere",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI base unit of electric current"
+},
+{
+"id": "physics-0082",
+"term": "capacitance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the charge stored per unit potential difference"
+},
+{
+"id": "physics-0083",
+"term": "capacitor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that stores electric charge and energy"
+},
+{
+"id": "physics-0084",
+"term": "charge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a property that determines electromagnetic interaction"
+},
+{
+"id": "physics-0085",
+"term": "conductance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the reciprocal of electrical resistance"
+},
+{
+"id": "physics-0086",
+"term": "conductor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a material that permits electric charge to move readily"
+},
+{
+"id": "physics-0087",
+"term": "Coulomb",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI derived unit of electric charge"
+},
+{
+"id": "physics-0088",
+"term": "Coulomb's law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the law describing electrostatic force between point charges"
+},
+{
+"id": "physics-0089",
+"term": "dielectric",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an insulating material that polarizes in an electric field"
+},
+{
+"id": "physics-0090",
+"term": "electric current",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate of flow of electric charge"
+},
+{
+"id": "physics-0091",
+"term": "electric field",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the force per unit charge at a point"
+},
+{
+"id": "physics-0092",
+"term": "electric potential",
+"level": "C1",
+"pos": "noun",
+"definition_en": "potential energy per unit charge"
+},
+{
+"id": "physics-0093",
+"term": "electromagnet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a magnet produced by electric current"
+},
+{
+"id": "physics-0094",
+"term": "electromagnetic induction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the production of emf by changing magnetic flux"
+},
+{
+"id": "physics-0095",
+"term": "electromagnetic spectrum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the full range of electromagnetic radiation frequencies"
+},
+{
+"id": "physics-0096",
+"term": "electromagnetic wave",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wave of coupled electric and magnetic fields"
+},
+{
+"id": "physics-0097",
+"term": "electronvolt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an energy unit equal to the energy gained by one electron through one volt"
+},
+{
+"id": "physics-0098",
+"term": "Farad",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the SI derived unit of capacitance"
+},
+{
+"id": "physics-0099",
+"term": "frequency modulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "modulation by varying carrier frequency"
+},
+{
+"id": "physics-0100",
+"term": "Gauss",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a cgs unit of magnetic flux density"
+},
+{
+"id": "physics-0101",
+"term": "generator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that converts mechanical energy into electrical energy"
+},
+{
+"id": "physics-0102",
+"term": "inductance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the property by which changing current induces emf"
+},
+{
+"id": "physics-0103",
+"term": "insulator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a material that strongly resists charge flow"
+},
+{
+"id": "physics-0104",
+"term": "magnetic field",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the region where magnetic forces act"
+},
+{
+"id": "physics-0105",
+"term": "magnetic flux",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the magnetic field passing through a surface"
+},
+{
+"id": "physics-0106",
+"term": "magnetic monopole",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a hypothetical isolated source of magnetic charge"
+},
+{
+"id": "physics-0107",
+"term": "Ohm",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI derived unit of electrical resistance"
+},
+{
+"id": "physics-0108",
+"term": "Ohm's law",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the relation stating that voltage equals current times resistance"
+},
+{
+"id": "physics-0109",
+"term": "parallel circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit with branches connected across the same voltage"
+},
+{
+"id": "physics-0110",
+"term": "permittivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of how a medium responds to an electric field"
+},
+{
+"id": "physics-0111",
+"term": "resistance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "opposition to electric current"
+},
+{
+"id": "physics-0112",
+"term": "resistor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component designed to provide electrical resistance"
+},
+{
+"id": "physics-0113",
+"term": "semiconductor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a material with conductivity between that of a conductor and insulator"
+},
+{
+"id": "physics-0114",
+"term": "series circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit with components in one continuous path"
+},
+{
+"id": "physics-0115",
+"term": "Tesla",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the SI derived unit of magnetic flux density"
+},
+{
+"id": "physics-0116",
+"term": "transformer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that changes alternating voltage by electromagnetic induction"
+},
+{
+"id": "physics-0117",
+"term": "volt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI derived unit of electric potential difference"
+},
+{
+"id": "physics-0118",
+"term": "voltage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "electric potential difference between two points"
+},
+{
+"id": "physics-0119",
+"term": "watt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI derived unit of power"
+},
+{
+"id": "physics-0120",
+"term": "absolute zero",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the lowest possible thermodynamic temperature"
+},
+{
+"id": "physics-0121",
+"term": "adiabatic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "occurring without transfer of heat to or from the system"
+}
+]
+}

@@ -1,0 +1,742 @@
+{
+"domain": "medicine",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "medicine-0106",
+"term": "congenital",
+"level": "C1",
+"pos": "adj",
+"definition_en": "present at birth"
+},
+{
+"id": "medicine-0107",
+"term": "contraindication",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a condition or reason that makes a treatment inadvisable"
+},
+{
+"id": "medicine-0108",
+"term": "convalescence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the period of recovery after illness or treatment"
+},
+{
+"id": "medicine-0109",
+"term": "cyanosis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bluish discoloration caused by reduced oxygen in tissues"
+},
+{
+"id": "medicine-0110",
+"term": "cytology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study or examination of cells"
+},
+{
+"id": "medicine-0111",
+"term": "dehydration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a condition caused by losing more body fluid than is replaced"
+},
+{
+"id": "medicine-0112",
+"term": "diagnosis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "identification of a condition from signs, symptoms, and tests"
+},
+{
+"id": "medicine-0113",
+"term": "dialysis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a treatment that removes waste and excess fluid from blood"
+},
+{
+"id": "medicine-0114",
+"term": "dietitian",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a professional who advises on nutrition and diet"
+},
+{
+"id": "medicine-0115",
+"term": "discharge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the release of a patient from a healthcare facility"
+},
+{
+"id": "medicine-0116",
+"term": "dosage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the amount and schedule of a medicine to be taken"
+},
+{
+"id": "medicine-0117",
+"term": "dysphagia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "difficulty swallowing"
+},
+{
+"id": "medicine-0118",
+"term": "dyspnea",
+"level": "C1",
+"pos": "noun",
+"definition_en": "difficult or uncomfortable breathing"
+},
+{
+"id": "medicine-0119",
+"term": "echocardiogram",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an ultrasound image of the heart"
+},
+{
+"id": "medicine-0120",
+"term": "ecology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the branch of medicine concerned with reproductive health in women"
+},
+{
+"id": "medicine-0121",
+"term": "electrocardiogram",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a recording of the heart's electrical activity"
+},
+{
+"id": "medicine-0122",
+"term": "endemic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "regularly found in a particular place or population"
+},
+{
+"id": "medicine-0123",
+"term": "endocrine",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to hormones released into the bloodstream"
+},
+{
+"id": "medicine-0124",
+"term": "epidemic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a disease occurrence above what is normally expected in a population"
+},
+{
+"id": "medicine-0125",
+"term": "epidemiology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of disease patterns and causes in populations"
+},
+{
+"id": "medicine-0126",
+"term": "etiology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the cause or origin of a disease or condition"
+},
+{
+"id": "medicine-0127",
+"term": "exacerbation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a worsening or flare-up of a condition"
+},
+{
+"id": "medicine-0128",
+"term": "excretion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the elimination of waste from the body"
+},
+{
+"id": "medicine-0129",
+"term": "fatigue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "extreme tiredness or lack of energy"
+},
+{
+"id": "medicine-0130",
+"term": "febrile",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to or characterized by fever"
+},
+{
+"id": "medicine-0131",
+"term": "fracture",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a break or crack in a bone"
+},
+{
+"id": "medicine-0132",
+"term": "gastritis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "inflammation of the stomach lining"
+},
+{
+"id": "medicine-0133",
+"term": "gastrointestinal",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the stomach and intestines"
+},
+{
+"id": "medicine-0134",
+"term": "genome",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the complete genetic material of an organism"
+},
+{
+"id": "medicine-0135",
+"term": "geriatric",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the health of older adults"
+},
+{
+"id": "medicine-0136",
+"term": "glucose",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a simple sugar used by cells as an energy source"
+},
+{
+"id": "medicine-0137",
+"term": "hemorrhage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "heavy or uncontrolled bleeding"
+},
+{
+"id": "medicine-0138",
+"term": "hepatic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the liver"
+},
+{
+"id": "medicine-0139",
+"term": "hepatitis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "inflammation of the liver"
+},
+{
+"id": "medicine-0140",
+"term": "hereditary",
+"level": "C1",
+"pos": "adj",
+"definition_en": "passed genetically from parent to child"
+},
+{
+"id": "medicine-0141",
+"term": "histology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of tissues under a microscope"
+},
+{
+"id": "medicine-0142",
+"term": "hypertension",
+"level": "B2",
+"pos": "noun",
+"definition_en": "persistently high blood pressure"
+},
+{
+"id": "medicine-0143",
+"term": "hypotension",
+"level": "C1",
+"pos": "noun",
+"definition_en": "abnormally low blood pressure"
+},
+{
+"id": "medicine-0144",
+"term": "iatrogenic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "caused unintentionally by medical examination or treatment"
+},
+{
+"id": "medicine-0145",
+"term": "immunity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the body's ability to resist a particular infection or disease"
+},
+{
+"id": "medicine-0146",
+"term": "immunization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of making a person protected against an infection"
+},
+{
+"id": "medicine-0147",
+"term": "immunosuppression",
+"level": "C1",
+"pos": "noun",
+"definition_en": "reduced activity of the immune system"
+},
+{
+"id": "medicine-0148",
+"term": "incision",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a cut made in the body during surgery"
+},
+{
+"id": "medicine-0149",
+"term": "incubation period",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the time between exposure to an infection and appearance of symptoms"
+},
+{
+"id": "medicine-0150",
+"term": "inflammation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a protective response of tissue to injury or infection"
+},
+{
+"id": "medicine-0151",
+"term": "inhalation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the act of breathing in air or a substance"
+},
+{
+"id": "medicine-0152",
+"term": "inpatient",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a patient who stays in a healthcare facility for treatment"
+},
+{
+"id": "medicine-0153",
+"term": "insulin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a hormone that helps regulate blood glucose"
+},
+{
+"id": "medicine-0154",
+"term": "intervention",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an action or treatment intended to improve a health condition"
+},
+{
+"id": "medicine-0155",
+"term": "intubation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "insertion of a tube into the airway"
+},
+{
+"id": "medicine-0156",
+"term": "leukocyte",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a white blood cell"
+},
+{
+"id": "medicine-0157",
+"term": "malignant",
+"level": "B2",
+"pos": "adj",
+"definition_en": "cancerous or capable of invasive growth"
+},
+{
+"id": "medicine-0158",
+"term": "metastasis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the spread of cancer from one body site to another"
+},
+{
+"id": "medicine-0159",
+"term": "microbiology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of microorganisms"
+},
+{
+"id": "medicine-0160",
+"term": "mortality",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the state or rate of death in a population"
+},
+{
+"id": "medicine-0161",
+"term": "myocardial infarction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "damage to heart muscle caused by blocked blood flow"
+},
+{
+"id": "medicine-0162",
+"term": "neonatal",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the first weeks after birth"
+},
+{
+"id": "medicine-0163",
+"term": "neoplasm",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an abnormal new growth of tissue"
+},
+{
+"id": "medicine-0164",
+"term": "nosocomial",
+"level": "C1",
+"pos": "adj",
+"definition_en": "acquired in a healthcare facility"
+},
+{
+"id": "medicine-0165",
+"term": "nurse practitioner",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a trained clinician who provides specified medical care and assessment"
+},
+{
+"id": "medicine-0166",
+"term": "oncology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study and treatment of cancer"
+},
+{
+"id": "medicine-0167",
+"term": "oral",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the mouth or taken by mouth"
+},
+{
+"id": "medicine-0168",
+"term": "orthopedic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to bones, joints, and muscles"
+},
+{
+"id": "medicine-0169",
+"term": "osteoporosis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a condition in which bones become less dense and more fragile"
+},
+{
+"id": "medicine-0170",
+"term": "outpatient",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a patient treated without staying overnight in a facility"
+},
+{
+"id": "medicine-0171",
+"term": "palliative care",
+"level": "B2",
+"pos": "noun",
+"definition_en": "care focused on comfort and quality of life during serious illness"
+},
+{
+"id": "medicine-0172",
+"term": "palpation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "examination by feeling parts of the body with the hands"
+},
+{
+"id": "medicine-0173",
+"term": "pandemic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an epidemic that spreads across countries or continents"
+},
+{
+"id": "medicine-0174",
+"term": "pathogen",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organism or agent that can cause disease"
+},
+{
+"id": "medicine-0175",
+"term": "pathology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of disease and its effects on the body"
+},
+{
+"id": "medicine-0176",
+"term": "pediatric",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the medical care of children"
+},
+{
+"id": "medicine-0177",
+"term": "pharmacology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of medicines and their effects"
+},
+{
+"id": "medicine-0178",
+"term": "pharmacy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the practice of preparing and supplying medicines"
+},
+{
+"id": "medicine-0179",
+"term": "physiology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of normal body functions"
+},
+{
+"id": "medicine-0180",
+"term": "pneumonia",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an infection or inflammation of lung tissue"
+},
+{
+"id": "medicine-0181",
+"term": "prognosis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the expected course or outcome of a condition"
+},
+{
+"id": "medicine-0182",
+"term": "prophylaxis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "action taken to prevent disease"
+},
+{
+"id": "medicine-0183",
+"term": "protocol",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a defined plan for clinical care or research"
+},
+{
+"id": "medicine-0184",
+"term": "radiography",
+"level": "B2",
+"pos": "noun",
+"definition_en": "creating images with x-rays"
+},
+{
+"id": "medicine-0185",
+"term": "radiotherapy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "treatment using high-energy radiation"
+},
+{
+"id": "medicine-0186",
+"term": "rehabilitation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "care that helps restore function after illness or injury"
+},
+{
+"id": "medicine-0187",
+"term": "remission",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a period when signs of a disease are reduced or absent"
+},
+{
+"id": "medicine-0188",
+"term": "resuscitation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "measures used to restore breathing or circulation"
+},
+{
+"id": "medicine-0189",
+"term": "retrospective",
+"level": "C1",
+"pos": "adj",
+"definition_en": "looking back at events or records from the past"
+},
+{
+"id": "medicine-0190",
+"term": "secretion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance released by a cell or gland"
+},
+{
+"id": "medicine-0191",
+"term": "serology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study or testing of blood serum for antibodies or other markers"
+},
+{
+"id": "medicine-0192",
+"term": "sign",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an observable finding that may indicate a condition"
+},
+{
+"id": "medicine-0193",
+"term": "sterile",
+"level": "B2",
+"pos": "adj",
+"definition_en": "free from living microorganisms"
+},
+{
+"id": "medicine-0194",
+"term": "stethoscope",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument used to listen to internal body sounds"
+},
+{
+"id": "medicine-0195",
+"term": "subcutaneous",
+"level": "C1",
+"pos": "adj",
+"definition_en": "situated or administered under the skin"
+},
+{
+"id": "medicine-0196",
+"term": "symptom",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a change noticed by a person that may indicate illness"
+},
+{
+"id": "medicine-0197",
+"term": "tachycardia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an abnormally fast heart rate"
+},
+{
+"id": "medicine-0198",
+"term": "titration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "adjustment of a dose or concentration to reach a target level"
+},
+{
+"id": "medicine-0199",
+"term": "toxicity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the degree to which a substance can cause harmful effects"
+},
+{
+"id": "medicine-0200",
+"term": "transfusion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "transfer of blood or a blood component into a person's circulation"
+},
+{
+"id": "medicine-0201",
+"term": "transplantation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "transfer of an organ, tissue, or cells to another site or person"
+},
+{
+"id": "medicine-0202",
+"term": "trauma",
+"level": "B2",
+"pos": "noun",
+"definition_en": "physical injury or its effects"
+},
+{
+"id": "medicine-0203",
+"term": "ultrasonography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "imaging that uses high-frequency sound waves"
+},
+{
+"id": "medicine-0204",
+"term": "vaccination",
+"level": "B2",
+"pos": "noun",
+"definition_en": "administration of a vaccine to stimulate protection"
+},
+{
+"id": "medicine-0205",
+"term": "vaccine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a preparation that trains the immune system to recognize a target"
+},
+{
+"id": "medicine-0206",
+"term": "vertigo",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sensation of spinning or movement when still"
+},
+{
+"id": "medicine-0207",
+"term": "virus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a microscopic infectious agent that replicates in living cells"
+},
+{
+"id": "medicine-0208",
+"term": "vital signs",
+"level": "B2",
+"pos": "noun",
+"definition_en": "basic measurements such as temperature, pulse, and breathing rate"
+},
+{
+"id": "medicine-0209",
+"term": "withdrawal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "physical or psychological effects after stopping a substance"
+},
+{
+"id": "medicine-0210",
+"term": "wound",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an injury in which body tissue is damaged"
+}
+]
+}

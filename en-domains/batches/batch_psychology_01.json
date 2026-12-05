@@ -1,0 +1,735 @@
+{
+"domain": "psychology",
+"batch": 1,
+"of": 2,
+"terms": [
+{
+"id": "psychology-0001",
+"term": "absolute",
+"level": "B2",
+"pos": "adj",
+"definition_en": "not dependent on comparison or external conditions"
+},
+{
+"id": "psychology-0002",
+"term": "accommodation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a change in a mental schema to incorporate new information"
+},
+{
+"id": "psychology-0003",
+"term": "acquired",
+"level": "B2",
+"pos": "adj",
+"definition_en": "developed through experience rather than inherited"
+},
+{
+"id": "psychology-0004",
+"term": "activation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of making a psychological or neural system more active"
+},
+{
+"id": "psychology-0005",
+"term": "adaptation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "adjustment to changing conditions or demands"
+},
+{
+"id": "psychology-0006",
+"term": "addiction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "persistent compulsive use of a substance or activity despite harm"
+},
+{
+"id": "psychology-0007",
+"term": "adherence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extent to which a person follows an agreed treatment or plan"
+},
+{
+"id": "psychology-0008",
+"term": "adolescence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the developmental period between childhood and adulthood"
+},
+{
+"id": "psychology-0009",
+"term": "affect",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the observable expression of emotion"
+},
+{
+"id": "psychology-0010",
+"term": "affective",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to mood or emotion"
+},
+{
+"id": "psychology-0011",
+"term": "affiliation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the desire or tendency to form social connections"
+},
+{
+"id": "psychology-0012",
+"term": "aggression",
+"level": "B2",
+"pos": "noun",
+"definition_en": "behavior intended to harm, threaten, or dominate another"
+},
+{
+"id": "psychology-0013",
+"term": "agoraphobia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "intense fear of situations from which escape may seem difficult"
+},
+{
+"id": "psychology-0014",
+"term": "algorithm",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a fixed procedure used to solve a problem or make a decision"
+},
+{
+"id": "psychology-0015",
+"term": "altruism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "concern for the welfare of others without obvious personal gain"
+},
+{
+"id": "psychology-0016",
+"term": "ambivalence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the coexistence of conflicting feelings or attitudes"
+},
+{
+"id": "psychology-0017",
+"term": "amnesia",
+"level": "B2",
+"pos": "noun",
+"definition_en": "partial or complete loss of memory"
+},
+{
+"id": "psychology-0018",
+"term": "anhedonia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "reduced ability to feel pleasure"
+},
+{
+"id": "psychology-0019",
+"term": "anxiety",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state of apprehension, worry, or physiological tension"
+},
+{
+"id": "psychology-0020",
+"term": "anxiety disorder",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a disorder marked by excessive or persistent anxiety"
+},
+{
+"id": "psychology-0021",
+"term": "arousal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state of physiological and psychological activation"
+},
+{
+"id": "psychology-0022",
+"term": "attachment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an enduring emotional bond with another person"
+},
+{
+"id": "psychology-0023",
+"term": "attachment style",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a characteristic pattern of relating in close relationships"
+},
+{
+"id": "psychology-0024",
+"term": "attribution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an explanation assigned to the cause of behavior or events"
+},
+{
+"id": "psychology-0025",
+"term": "avoidance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an attempt to prevent contact with a feared or unpleasant stimulus"
+},
+{
+"id": "psychology-0026",
+"term": "avoidant",
+"level": "C1",
+"pos": "adj",
+"definition_en": "characterized by efforts to evade feared situations or intimacy"
+},
+{
+"id": "psychology-0027",
+"term": "baseline",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an initial level used for comparison in assessment or research"
+},
+{
+"id": "psychology-0028",
+"term": "behavior",
+"level": "B2",
+"pos": "noun",
+"definition_en": "observable action or response by a person or organism"
+},
+{
+"id": "psychology-0029",
+"term": "behaviorism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an approach that explains behavior through observable learning processes"
+},
+{
+"id": "psychology-0030",
+"term": "bicameral",
+"level": "C1",
+"pos": "adj",
+"definition_en": "having two distinct chambers or divisions"
+},
+{
+"id": "psychology-0031",
+"term": "biofeedback",
+"level": "C1",
+"pos": "noun",
+"definition_en": "information about bodily processes used to help regulate them"
+},
+{
+"id": "psychology-0032",
+"term": "biopsychosocial",
+"level": "C1",
+"pos": "adj",
+"definition_en": "combining biological, psychological, and social perspectives"
+},
+{
+"id": "psychology-0033",
+"term": "blindsight",
+"level": "C1",
+"pos": "noun",
+"definition_en": "visual responsiveness without conscious visual awareness"
+},
+{
+"id": "psychology-0034",
+"term": "burnout",
+"level": "B2",
+"pos": "noun",
+"definition_en": "exhaustion and reduced functioning caused by prolonged stress"
+},
+{
+"id": "psychology-0035",
+"term": "catharsis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "release or relief of strong emotion"
+},
+{
+"id": "psychology-0036",
+"term": "cerebellum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a brain structure involved in coordination and balance"
+},
+{
+"id": "psychology-0037",
+"term": "cerebral cortex",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the outer layer of the brain involved in complex processing"
+},
+{
+"id": "psychology-0038",
+"term": "classical conditioning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "learning by associating a neutral stimulus with an automatic response"
+},
+{
+"id": "psychology-0039",
+"term": "cognition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "mental processes involved in knowing, thinking, and understanding"
+},
+{
+"id": "psychology-0040",
+"term": "cognitive",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to mental processes such as thinking and remembering"
+},
+{
+"id": "psychology-0041",
+"term": "cognitive bias",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a systematic tendency that distorts judgment or decision making"
+},
+{
+"id": "psychology-0042",
+"term": "cognitive dissonance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "psychological discomfort from inconsistent beliefs or actions"
+},
+{
+"id": "psychology-0043",
+"term": "cognitive load",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the amount of mental effort used by working memory"
+},
+{
+"id": "psychology-0044",
+"term": "cognitive reappraisal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "changing the interpretation of a situation to alter its emotional impact"
+},
+{
+"id": "psychology-0045",
+"term": "conditioning",
+"level": "B2",
+"pos": "noun",
+"definition_en": "learning in which experience changes a response to a stimulus"
+},
+{
+"id": "psychology-0046",
+"term": "confabulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a false or distorted memory produced without deliberate lying"
+},
+{
+"id": "psychology-0047",
+"term": "confirmation bias",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a tendency to favor evidence supporting existing beliefs"
+},
+{
+"id": "psychology-0048",
+"term": "conformity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "adjustment of behavior or judgment to fit a group norm"
+},
+{
+"id": "psychology-0049",
+"term": "consciousness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "awareness of oneself and one's surroundings"
+},
+{
+"id": "psychology-0050",
+"term": "construct",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an abstract concept defined for psychological measurement"
+},
+{
+"id": "psychology-0051",
+"term": "content validity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extent to which a measure covers the relevant content"
+},
+{
+"id": "psychology-0052",
+"term": "coping",
+"level": "B2",
+"pos": "noun",
+"definition_en": "thoughts and actions used to manage stress or demands"
+},
+{
+"id": "psychology-0053",
+"term": "correlation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a statistical association between two variables"
+},
+{
+"id": "psychology-0054",
+"term": "counseling",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a professional process that supports reflection and change"
+},
+{
+"id": "psychology-0055",
+"term": "counterconditioning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "replacing an unwanted response with an incompatible learned response"
+},
+{
+"id": "psychology-0056",
+"term": "craving",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a strong desire for a substance or activity"
+},
+{
+"id": "psychology-0057",
+"term": "criterion validity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extent to which a measure relates to an external criterion"
+},
+{
+"id": "psychology-0058",
+"term": "delusion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a firmly held false belief resistant to contrary evidence"
+},
+{
+"id": "psychology-0059",
+"term": "demography",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the statistical study of populations and their characteristics"
+},
+{
+"id": "psychology-0060",
+"term": "depression",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a disorder or state marked by low mood and reduced interest"
+},
+{
+"id": "psychology-0061",
+"term": "desensitization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a reduction in response after repeated or gradual exposure"
+},
+{
+"id": "psychology-0062",
+"term": "determinism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the view that events are shaped by preceding conditions"
+},
+{
+"id": "psychology-0063",
+"term": "diagnostic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to identifying a condition from signs and evidence"
+},
+{
+"id": "psychology-0064",
+"term": "dissociation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a disruption in the integration of consciousness, memory, or identity"
+},
+{
+"id": "psychology-0065",
+"term": "distress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "significant emotional or physical strain"
+},
+{
+"id": "psychology-0066",
+"term": "dopamine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a neurotransmitter involved in movement, motivation, and reward"
+},
+{
+"id": "psychology-0067",
+"term": "double-blind",
+"level": "C1",
+"pos": "adj",
+"definition_en": "designed so that neither participants nor assessors know group assignments"
+},
+{
+"id": "psychology-0068",
+"term": "efficacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the capacity of an intervention to produce a desired effect"
+},
+{
+"id": "psychology-0069",
+"term": "ego",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the part of personality concerned with self and reality management"
+},
+{
+"id": "psychology-0070",
+"term": "empathy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to understand another person's experience and feelings"
+},
+{
+"id": "psychology-0071",
+"term": "encoding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process of converting information into a memory representation"
+},
+{
+"id": "psychology-0072",
+"term": "endorphin",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a peptide produced in the body that can reduce pain perception"
+},
+{
+"id": "psychology-0073",
+"term": "episodic memory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "memory for personally experienced events"
+},
+{
+"id": "psychology-0074",
+"term": "ethics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "principles governing responsible conduct in research or practice"
+},
+{
+"id": "psychology-0075",
+"term": "executive function",
+"level": "C1",
+"pos": "noun",
+"definition_en": "mental control processes used for planning and goal-directed action"
+},
+{
+"id": "psychology-0076",
+"term": "exposure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "intentional contact with a feared stimulus in therapy or research"
+},
+{
+"id": "psychology-0077",
+"term": "extinction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the weakening of a learned response when reinforcement or pairing stops"
+},
+{
+"id": "psychology-0078",
+"term": "extrinsic motivation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "motivation driven by external rewards or pressures"
+},
+{
+"id": "psychology-0079",
+"term": "factor analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a statistical method for identifying underlying dimensions in data"
+},
+{
+"id": "psychology-0080",
+"term": "false memory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a recollection of an event that did not occur or occurred differently"
+},
+{
+"id": "psychology-0081",
+"term": "fMRI",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a method that estimates brain activity from changes in blood oxygenation"
+},
+{
+"id": "psychology-0082",
+"term": "flooding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "intense prolonged exposure to a feared stimulus without gradual steps"
+},
+{
+"id": "psychology-0083",
+"term": "fluid intelligence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to reason in novel situations"
+},
+{
+"id": "psychology-0084",
+"term": "framing effect",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a change in judgment caused by how equivalent information is presented"
+},
+{
+"id": "psychology-0085",
+"term": "free association",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a technique of reporting thoughts as they arise without filtering"
+},
+{
+"id": "psychology-0086",
+"term": "generalization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "applying a learned response to similar stimuli or situations"
+},
+{
+"id": "psychology-0087",
+"term": "genotype",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the genetic constitution of an individual"
+},
+{
+"id": "psychology-0088",
+"term": "gestalt",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a pattern understood as an organized whole"
+},
+{
+"id": "psychology-0089",
+"term": "groupthink",
+"level": "C1",
+"pos": "noun",
+"definition_en": "poor decision making caused by pressure for group consensus"
+},
+{
+"id": "psychology-0090",
+"term": "habituation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "reduced response to a repeated, harmless stimulus"
+},
+{
+"id": "psychology-0091",
+"term": "hallucination",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a perception-like experience without a corresponding external stimulus"
+},
+{
+"id": "psychology-0092",
+"term": "heuristic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a simple mental rule used to make judgments efficiently"
+},
+{
+"id": "psychology-0093",
+"term": "homeostasis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the maintenance of relatively stable internal conditions"
+},
+{
+"id": "psychology-0094",
+"term": "hypothesis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a testable proposed explanation or prediction"
+},
+{
+"id": "psychology-0095",
+"term": "implicit memory",
+"level": "C1",
+"pos": "noun",
+"definition_en": "memory expressed through performance without conscious recall"
+},
+{
+"id": "psychology-0096",
+"term": "implicit bias",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an automatic association that can influence judgment without awareness"
+},
+{
+"id": "psychology-0097",
+"term": "impulsivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a tendency to act quickly without adequate consideration of consequences"
+},
+{
+"id": "psychology-0098",
+"term": "incentive",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an external object or condition that motivates behavior"
+},
+{
+"id": "psychology-0099",
+"term": "inclusion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the practice of ensuring participation and belonging for diverse people"
+},
+{
+"id": "psychology-0100",
+"term": "informed consent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "voluntary agreement after receiving relevant information"
+},
+{
+"id": "psychology-0101",
+"term": "inhibition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a process that restrains or suppresses a response"
+},
+{
+"id": "psychology-0102",
+"term": "insight",
+"level": "B2",
+"pos": "noun",
+"definition_en": "understanding of one's own mental state or behavior"
+},
+{
+"id": "psychology-0103",
+"term": "instrumental conditioning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "learning in which consequences change the likelihood of behavior"
+},
+{
+"id": "psychology-0104",
+"term": "intelligence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the capacity to learn, reason, solve problems, and adapt"
+}
+]
+}

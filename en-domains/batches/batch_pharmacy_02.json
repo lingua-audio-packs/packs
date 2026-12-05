@@ -1,0 +1,714 @@
+{
+"domain": "pharmacy",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "pharmacy-0103",
+"term": "label",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Information attached to a medicine describing its identity, contents, and use."
+},
+{
+"id": "pharmacy-0104",
+"term": "ligand",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A molecule or ion that binds to a receptor or other site."
+},
+{
+"id": "pharmacy-0105",
+"term": "liposome",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A vesicle with a lipid bilayer used to carry substances."
+},
+{
+"id": "pharmacy-0106",
+"term": "lyophilization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Freeze-drying used to remove water from a product under reduced pressure."
+},
+{
+"id": "pharmacy-0107",
+"term": "macromolecule",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A very large molecule made of many smaller units."
+},
+{
+"id": "pharmacy-0108",
+"term": "metabolism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The chemical processes by which an organism builds up and breaks down substances."
+},
+{
+"id": "pharmacy-0109",
+"term": "microcapsule",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A very small capsule enclosing a substance, often for controlled release."
+},
+{
+"id": "pharmacy-0110",
+"term": "microencapsulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The process of enclosing small particles or droplets in a coating."
+},
+{
+"id": "pharmacy-0111",
+"term": "mutagen",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An agent that can cause a genetic mutation."
+},
+{
+"id": "pharmacy-0112",
+"term": "mycotoxin",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A toxic substance produced by a fungus."
+},
+{
+"id": "pharmacy-0113",
+"term": "nanoparticle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A particle with dimensions in the nanoscale range."
+},
+{
+"id": "pharmacy-0114",
+"term": "narcotic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A drug that can cause drowsiness or dependence and is regulated in many contexts."
+},
+{
+"id": "pharmacy-0115",
+"term": "nebulizer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A device that converts liquid medicine into an inhalable aerosol."
+},
+{
+"id": "pharmacy-0116",
+"term": "neutralization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A reaction in which an acid and a base reduce each other’s properties."
+},
+{
+"id": "pharmacy-0117",
+"term": "nonprescription",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Available without a prescription under applicable rules."
+},
+{
+"id": "pharmacy-0118",
+"term": "ophthalmic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Relating to or intended for the eye."
+},
+{
+"id": "pharmacy-0119",
+"term": "osmolarity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The concentration of osmotically active particles in a solution."
+},
+{
+"id": "pharmacy-0120",
+"term": "otic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Relating to or intended for the ear."
+},
+{
+"id": "pharmacy-0121",
+"term": "ovule",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A small particle or vesicle used in some pharmaceutical formulations."
+},
+{
+"id": "pharmacy-0122",
+"term": "parenteral",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Administered by a route other than the digestive tract."
+},
+{
+"id": "pharmacy-0123",
+"term": "pathogen",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A microorganism or agent capable of causing disease."
+},
+{
+"id": "pharmacy-0124",
+"term": "permeability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The ability of a material or membrane to allow substances to pass through it."
+},
+{
+"id": "pharmacy-0125",
+"term": "pharmacist",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A health professional trained in preparing and supplying medicines."
+},
+{
+"id": "pharmacy-0126",
+"term": "pharmacokinetics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The study of how a body absorbs, distributes, metabolizes, and excretes a drug."
+},
+{
+"id": "pharmacy-0127",
+"term": "pharmacodynamics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The study of the biochemical and physiological effects of drugs and their mechanisms."
+},
+{
+"id": "pharmacy-0128",
+"term": "pharmacognosy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The study of medicines and drug materials from natural sources."
+},
+{
+"id": "pharmacy-0129",
+"term": "pharmacology",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The science of drugs, including their actions, uses, and effects."
+},
+{
+"id": "pharmacy-0130",
+"term": "pharmacopoeia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An official or authoritative collection of standards for medicines."
+},
+{
+"id": "pharmacy-0131",
+"term": "pharmacotherapy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Treatment of a condition using medicines."
+},
+{
+"id": "pharmacy-0132",
+"term": "placebo",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An inactive treatment used as a comparator in a study or to assess expectation effects."
+},
+{
+"id": "pharmacy-0133",
+"term": "plasma",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The liquid component of blood in which cells and dissolved substances are suspended."
+},
+{
+"id": "pharmacy-0134",
+"term": "polymorph",
+"level": "C1",
+"pos": "noun",
+"definition_en": "One of several possible crystal forms of the same chemical substance."
+},
+{
+"id": "pharmacy-0135",
+"term": "polymer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance made of many repeating molecular units."
+},
+{
+"id": "pharmacy-0136",
+"term": "potency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The amount of a substance required to produce a specified effect."
+},
+{
+"id": "pharmacy-0137",
+"term": "prescription",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A written or electronic instruction authorizing a medicine for a patient."
+},
+{
+"id": "pharmacy-0138",
+"term": "prodrug",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A compound converted in the body into an active drug."
+},
+{
+"id": "pharmacy-0139",
+"term": "prophylaxis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Action taken to prevent disease or an unwanted condition."
+},
+{
+"id": "pharmacy-0140",
+"term": "protein",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A biological molecule made of amino acids with structural or functional roles."
+},
+{
+"id": "pharmacy-0141",
+"term": "pharmacovigilance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The detection, assessment, understanding, and prevention of medicine-related problems."
+},
+{
+"id": "pharmacy-0142",
+"term": "qualitative",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Relating to the identity or characteristics of a substance rather than its amount."
+},
+{
+"id": "pharmacy-0143",
+"term": "quantitative",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Relating to the measured amount of a substance."
+},
+{
+"id": "pharmacy-0144",
+"term": "receptor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A cellular protein or structure that binds a signaling molecule or drug."
+},
+{
+"id": "pharmacy-0145",
+"term": "reconstitution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Restoration of a dry product to a usable liquid by adding a specified solvent."
+},
+{
+"id": "pharmacy-0146",
+"term": "regimen",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A planned schedule of treatment, including dose and timing."
+},
+{
+"id": "pharmacy-0147",
+"term": "release",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The liberation of an active ingredient from a dosage form."
+},
+{
+"id": "pharmacy-0148",
+"term": "remission",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A period when signs or symptoms of a disease lessen or disappear."
+},
+{
+"id": "pharmacy-0149",
+"term": "repellent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance that drives away or discourages an organism."
+},
+{
+"id": "pharmacy-0150",
+"term": "residue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Material left behind after a process or treatment."
+},
+{
+"id": "pharmacy-0151",
+"term": "route",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The path by which a medicine is administered to the body."
+},
+{
+"id": "pharmacy-0152",
+"term": "saline",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Containing or resembling a solution of sodium chloride in water."
+},
+{
+"id": "pharmacy-0153",
+"term": "semisolid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A formulation with a consistency between a solid and a liquid."
+},
+{
+"id": "pharmacy-0154",
+"term": "suspension",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A liquid preparation containing finely divided insoluble particles."
+},
+{
+"id": "pharmacy-0155",
+"term": "sublingual",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Placed under the tongue for absorption through oral tissues."
+},
+{
+"id": "pharmacy-0156",
+"term": "suppository",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A solid dosage form inserted into a body cavity where it dissolves or melts."
+},
+{
+"id": "pharmacy-0157",
+"term": "surfactant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A substance that lowers surface tension and helps mixing or wetting."
+},
+{
+"id": "pharmacy-0158",
+"term": "syrup",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A concentrated sweet aqueous liquid used as a medicine vehicle or preparation."
+},
+{
+"id": "pharmacy-0159",
+"term": "tablet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A compressed solid dosage form containing one or more ingredients."
+},
+{
+"id": "pharmacy-0160",
+"term": "tachyphylaxis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A rapidly diminishing response after repeated doses over a short period."
+},
+{
+"id": "pharmacy-0161",
+"term": "target",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A molecule, cell, or process at which a medicine is directed."
+},
+{
+"id": "pharmacy-0162",
+"term": "titration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A method of determining concentration by reaction with a solution of known strength."
+},
+{
+"id": "pharmacy-0163",
+"term": "toxicity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The degree to which a substance can cause harmful effects."
+},
+{
+"id": "pharmacy-0164",
+"term": "toxin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A poisonous substance produced by a living organism."
+},
+{
+"id": "pharmacy-0165",
+"term": "transdermal",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Delivered through the skin into systemic circulation."
+},
+{
+"id": "pharmacy-0166",
+"term": "therapeutic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Relating to the treatment of disease or relief of symptoms."
+},
+{
+"id": "pharmacy-0167",
+"term": "therapeutic index",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A comparison of a drug’s effective and toxic dose ranges."
+},
+{
+"id": "pharmacy-0168",
+"term": "vaccine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A biological preparation that stimulates immunity to a specific disease."
+},
+{
+"id": "pharmacy-0169",
+"term": "validation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Documented evidence that a process consistently produces a required result."
+},
+{
+"id": "pharmacy-0170",
+"term": "vehicle",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A carrier medium used to deliver an active ingredient."
+},
+{
+"id": "pharmacy-0171",
+"term": "viscosity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A fluid’s resistance to flow."
+},
+{
+"id": "pharmacy-0172",
+"term": "vitamin",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An organic substance needed in small amounts for normal body function."
+},
+{
+"id": "pharmacy-0173",
+"term": "volatile",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Readily converted into vapor at ordinary temperatures."
+},
+{
+"id": "pharmacy-0174",
+"term": "withdrawal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "Symptoms or effects that may follow reduction or stopping of a substance."
+},
+{
+"id": "pharmacy-0175",
+"term": "active ingredient",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The component of a medicine responsible for its intended pharmacological effect."
+},
+{
+"id": "pharmacy-0176",
+"term": "acute",
+"level": "B2",
+"pos": "adj",
+"definition_en": "Beginning suddenly and usually lasting a limited time."
+},
+{
+"id": "pharmacy-0177",
+"term": "administration route",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The path used to deliver a medicine to the body."
+},
+{
+"id": "pharmacy-0178",
+"term": "alkaloid",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A nitrogen-containing organic compound, often with biological activity."
+},
+{
+"id": "pharmacy-0179",
+"term": "ampoule",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A sealed small container, usually made of glass, for a sterile medicine."
+},
+{
+"id": "pharmacy-0180",
+"term": "aseptic technique",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Procedures used to prevent contamination by microorganisms."
+},
+{
+"id": "pharmacy-0181",
+"term": "batch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A defined quantity of product made in one manufacturing cycle."
+},
+{
+"id": "pharmacy-0182",
+"term": "binder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An excipient that helps particles adhere during tablet manufacture."
+},
+{
+"id": "pharmacy-0183",
+"term": "blister pack",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A package that seals individual doses in formed pockets."
+},
+{
+"id": "pharmacy-0184",
+"term": "clinical pharmacology",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The study of medicines and their effects in human use."
+},
+{
+"id": "pharmacy-0185",
+"term": "compliance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The degree to which a patient follows prescribed instructions."
+},
+{
+"id": "pharmacy-0186",
+"term": "contamination",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The unwanted presence of a substance or microorganism in a product."
+},
+{
+"id": "pharmacy-0187",
+"term": "controlled substance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance whose manufacture, possession, or supply is legally regulated."
+},
+{
+"id": "pharmacy-0188",
+"term": "crude drug",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A natural material used medicinally before purification or processing."
+},
+{
+"id": "pharmacy-0189",
+"term": "dosage form",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The physical form in which a medicine is supplied."
+},
+{
+"id": "pharmacy-0190",
+"term": "dose-response",
+"level": "C1",
+"pos": "adj",
+"definition_en": "Relating to the relationship between dose and the magnitude of response."
+},
+{
+"id": "pharmacy-0191",
+"term": "drug delivery",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The process of transporting an active ingredient to its site of action."
+},
+{
+"id": "pharmacy-0192",
+"term": "excipient compatibility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The suitability of inactive ingredients for use together in a formulation."
+},
+{
+"id": "pharmacy-0193",
+"term": "expiry date",
+"level": "B2",
+"pos": "noun",
+"definition_en": "The date after which a product should not be used under stated conditions."
+},
+{
+"id": "pharmacy-0194",
+"term": "first-pass effect",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Reduction of an orally absorbed drug by metabolism before systemic circulation."
+},
+{
+"id": "pharmacy-0195",
+"term": "herbal medicine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A medicinal product made from plant material."
+},
+{
+"id": "pharmacy-0196",
+"term": "high-throughput screening",
+"level": "C1",
+"pos": "noun",
+"definition_en": "Rapid testing of many substances for a selected biological activity."
+},
+{
+"id": "pharmacy-0197",
+"term": "loading dose",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An initial dose intended to reach a target concentration promptly."
+},
+{
+"id": "pharmacy-0198",
+"term": "maintenance dose",
+"level": "C1",
+"pos": "noun",
+"definition_en": "A dose given to maintain a desired concentration or effect."
+},
+{
+"id": "pharmacy-0199",
+"term": "medicinal chemistry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The design and chemical study of compounds used as medicines."
+},
+{
+"id": "pharmacy-0200",
+"term": "medicine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A substance or preparation used to prevent, diagnose, or treat disease."
+},
+{
+"id": "pharmacy-0201",
+"term": "monograph",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An authoritative document describing a substance and its quality requirements."
+},
+{
+"id": "pharmacy-0202",
+"term": "patent medicine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "A medicinal product protected or marketed under a proprietary name."
+},
+{
+"id": "pharmacy-0203",
+"term": "sterility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "The absence of viable microorganisms in a product or environment."
+}
+]
+}

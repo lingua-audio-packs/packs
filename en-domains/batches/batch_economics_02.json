@@ -1,0 +1,798 @@
+{
+"domain": "economics",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "economics-0114",
+"term": "liability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الالتزام المالي."
+},
+{
+"id": "economics-0115",
+"term": "liquidity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to السيولة."
+},
+{
+"id": "economics-0116",
+"term": "liquidity trap",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to فخ السيولة."
+},
+{
+"id": "economics-0117",
+"term": "long-run",
+"level": "B2",
+"pos": "adj",
+"definition_en": "An economics adjective describing something that is المدى الطويل."
+},
+{
+"id": "economics-0118",
+"term": "macroeconomics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد الكلي."
+},
+{
+"id": "economics-0119",
+"term": "marginal cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التكلفة الحدية."
+},
+{
+"id": "economics-0120",
+"term": "marginal product",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الناتج الحدي."
+},
+{
+"id": "economics-0121",
+"term": "marginal propensity to consume",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الميل الحدي للاستهلاك."
+},
+{
+"id": "economics-0122",
+"term": "marginal propensity to save",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الميل الحدي للادخار."
+},
+{
+"id": "economics-0123",
+"term": "marginal revenue",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الإيراد الحدي."
+},
+{
+"id": "economics-0124",
+"term": "market economy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to اقتصاد السوق."
+},
+{
+"id": "economics-0125",
+"term": "market failure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to فشل السوق."
+},
+{
+"id": "economics-0126",
+"term": "market power",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to القوة السوقية."
+},
+{
+"id": "economics-0127",
+"term": "market share",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الحصة السوقية."
+},
+{
+"id": "economics-0128",
+"term": "medium of exchange",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to وسيط التبادل."
+},
+{
+"id": "economics-0129",
+"term": "microeconomics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد الجزئي."
+},
+{
+"id": "economics-0130",
+"term": "minimum wage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الحد الأدنى للأجور."
+},
+{
+"id": "economics-0131",
+"term": "mixed economy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد المختلط."
+},
+{
+"id": "economics-0132",
+"term": "monetarism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to النقدية."
+},
+{
+"id": "economics-0133",
+"term": "monetary policy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السياسة النقدية."
+},
+{
+"id": "economics-0134",
+"term": "money supply",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to عرض النقود."
+},
+{
+"id": "economics-0135",
+"term": "monopoly",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاحتكار."
+},
+{
+"id": "economics-0136",
+"term": "monopsony",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to احتكار الشراء."
+},
+{
+"id": "economics-0137",
+"term": "moral hazard",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المخاطر الأخلاقية."
+},
+{
+"id": "economics-0138",
+"term": "multiplier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المضاعف."
+},
+{
+"id": "economics-0139",
+"term": "national debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الدين الوطني."
+},
+{
+"id": "economics-0140",
+"term": "national income",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الدخل القومي."
+},
+{
+"id": "economics-0141",
+"term": "natural monopoly",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الاحتكار الطبيعي."
+},
+{
+"id": "economics-0142",
+"term": "natural rate of unemployment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المعدل الطبيعي للبطالة."
+},
+{
+"id": "economics-0143",
+"term": "nominal",
+"level": "C1",
+"pos": "adj",
+"definition_en": "An economics adjective describing something that is اسمي."
+},
+{
+"id": "economics-0144",
+"term": "nominal GDP",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الناتج المحلي الإجمالي الاسمي."
+},
+{
+"id": "economics-0145",
+"term": "non-tariff barrier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to حاجز غير جمركي."
+},
+{
+"id": "economics-0146",
+"term": "oligopoly",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to احتكار القلة."
+},
+{
+"id": "economics-0147",
+"term": "open economy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاقتصاد المفتوح."
+},
+{
+"id": "economics-0148",
+"term": "opportunity cost",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to تكلفة الفرصة البديلة."
+},
+{
+"id": "economics-0149",
+"term": "output",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الناتج."
+},
+{
+"id": "economics-0150",
+"term": "paradox of thrift",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to مفارقة الادخار."
+},
+{
+"id": "economics-0151",
+"term": "perfect competition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المنافسة الكاملة."
+},
+{
+"id": "economics-0152",
+"term": "personal income",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الدخل الشخصي."
+},
+{
+"id": "economics-0153",
+"term": "price ceiling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to سقف السعر."
+},
+{
+"id": "economics-0154",
+"term": "price control",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التحكم في الأسعار."
+},
+{
+"id": "economics-0155",
+"term": "price discrimination",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التمييز السعري."
+},
+{
+"id": "economics-0156",
+"term": "price elasticity of demand",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to مرونة الطلب السعرية."
+},
+{
+"id": "economics-0157",
+"term": "price floor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الحد الأدنى للسعر."
+},
+{
+"id": "economics-0158",
+"term": "price index",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to مؤشر الأسعار."
+},
+{
+"id": "economics-0159",
+"term": "price stability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to استقرار الأسعار."
+},
+{
+"id": "economics-0160",
+"term": "primary market",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to السوق الأولية."
+},
+{
+"id": "economics-0161",
+"term": "privatization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الخصخصة."
+},
+{
+"id": "economics-0162",
+"term": "producer surplus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to فائض المنتج."
+},
+{
+"id": "economics-0163",
+"term": "production",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الإنتاج."
+},
+{
+"id": "economics-0164",
+"term": "production possibility frontier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to حدود إمكانات الإنتاج."
+},
+{
+"id": "economics-0165",
+"term": "productivity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الإنتاجية."
+},
+{
+"id": "economics-0166",
+"term": "profit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الربح."
+},
+{
+"id": "economics-0167",
+"term": "progressive tax",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الضريبة التصاعدية."
+},
+{
+"id": "economics-0168",
+"term": "protectionism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الحمائية."
+},
+{
+"id": "economics-0169",
+"term": "public good",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السلعة العامة."
+},
+{
+"id": "economics-0170",
+"term": "public sector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to القطاع العام."
+},
+{
+"id": "economics-0171",
+"term": "purchasing power",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to القوة الشرائية."
+},
+{
+"id": "economics-0172",
+"term": "quantitative easing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التيسير الكمي."
+},
+{
+"id": "economics-0173",
+"term": "quota",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الحصة أو الكوتا."
+},
+{
+"id": "economics-0174",
+"term": "randomized controlled trial",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التجربة العشوائية المضبوطة."
+},
+{
+"id": "economics-0175",
+"term": "real GDP",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الناتج المحلي الإجمالي الحقيقي."
+},
+{
+"id": "economics-0176",
+"term": "real interest rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to سعر الفائدة الحقيقي."
+},
+{
+"id": "economics-0177",
+"term": "recession",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الركود الاقتصادي."
+},
+{
+"id": "economics-0178",
+"term": "redistribution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to إعادة التوزيع."
+},
+{
+"id": "economics-0179",
+"term": "regressive tax",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الضريبة التنازلية."
+},
+{
+"id": "economics-0180",
+"term": "regulation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التنظيم."
+},
+{
+"id": "economics-0181",
+"term": "reserve requirement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to نسبة الاحتياطي الإلزامي."
+},
+{
+"id": "economics-0182",
+"term": "resource allocation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to تخصيص الموارد."
+},
+{
+"id": "economics-0183",
+"term": "retail",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to البيع بالتجزئة."
+},
+{
+"id": "economics-0184",
+"term": "return on investment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to العائد على الاستثمار."
+},
+{
+"id": "economics-0185",
+"term": "revenue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الإيرادات."
+},
+{
+"id": "economics-0186",
+"term": "risk premium",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to علاوة المخاطر."
+},
+{
+"id": "economics-0187",
+"term": "scarcity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الندرة."
+},
+{
+"id": "economics-0188",
+"term": "secondary market",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to السوق الثانوية."
+},
+{
+"id": "economics-0189",
+"term": "seigniorage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to إيراد الإصدار النقدي."
+},
+{
+"id": "economics-0190",
+"term": "short-run",
+"level": "B2",
+"pos": "adj",
+"definition_en": "An economics adjective describing something that is المدى القصير."
+},
+{
+"id": "economics-0191",
+"term": "shortage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to النقص."
+},
+{
+"id": "economics-0192",
+"term": "social cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التكلفة الاجتماعية."
+},
+{
+"id": "economics-0193",
+"term": "social mobility",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الحراك الاجتماعي."
+},
+{
+"id": "economics-0194",
+"term": "socialism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الاشتراكية."
+},
+{
+"id": "economics-0195",
+"term": "stagflation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الركود التضخمي."
+},
+{
+"id": "economics-0196",
+"term": "standard deviation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الانحراف المعياري."
+},
+{
+"id": "economics-0197",
+"term": "statistical significance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الدلالة الإحصائية."
+},
+{
+"id": "economics-0198",
+"term": "stock",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السهم."
+},
+{
+"id": "economics-0199",
+"term": "subsidy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الإعانة."
+},
+{
+"id": "economics-0200",
+"term": "substitute",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to السلعة البديلة."
+},
+{
+"id": "economics-0201",
+"term": "sunk cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to التكلفة الغارقة."
+},
+{
+"id": "economics-0202",
+"term": "supply",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to العرض."
+},
+{
+"id": "economics-0203",
+"term": "supply curve",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to منحنى العرض."
+},
+{
+"id": "economics-0204",
+"term": "tariff",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التعرفة الجمركية."
+},
+{
+"id": "economics-0205",
+"term": "tax base",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الوعاء الضريبي."
+},
+{
+"id": "economics-0206",
+"term": "tax incentive",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الحافز الضريبي."
+},
+{
+"id": "economics-0207",
+"term": "tax revenue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الإيرادات الضريبية."
+},
+{
+"id": "economics-0208",
+"term": "terms of trade",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to شروط التبادل التجاري."
+},
+{
+"id": "economics-0209",
+"term": "trade balance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الميزان التجاري."
+},
+{
+"id": "economics-0210",
+"term": "trade deficit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to العجز التجاري."
+},
+{
+"id": "economics-0211",
+"term": "trade liberalization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to تحرير التجارة."
+},
+{
+"id": "economics-0212",
+"term": "trade surplus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الفائض التجاري."
+},
+{
+"id": "economics-0213",
+"term": "transaction cost",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to تكلفة المعاملة."
+},
+{
+"id": "economics-0214",
+"term": "transfer payment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to دفعة تحويلية."
+},
+{
+"id": "economics-0215",
+"term": "transparency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الشفافية."
+},
+{
+"id": "economics-0216",
+"term": "unemployment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to البطالة."
+},
+{
+"id": "economics-0217",
+"term": "universal basic income",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to الدخل الأساسي الشامل."
+},
+{
+"id": "economics-0218",
+"term": "utility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to المنفعة."
+},
+{
+"id": "economics-0219",
+"term": "value added",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to القيمة المضافة."
+},
+{
+"id": "economics-0220",
+"term": "variable cost",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to التكلفة المتغيرة."
+},
+{
+"id": "economics-0221",
+"term": "velocity of money",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to سرعة تداول النقود."
+},
+{
+"id": "economics-0222",
+"term": "wage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الأجر."
+},
+{
+"id": "economics-0223",
+"term": "wealth",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to الثروة."
+},
+{
+"id": "economics-0224",
+"term": "welfare economics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to اقتصاد الرفاهية."
+},
+{
+"id": "economics-0225",
+"term": "world bank",
+"level": "B2",
+"pos": "noun",
+"definition_en": "An economics term referring to البنك الدولي."
+},
+{
+"id": "economics-0226",
+"term": "yield",
+"level": "C1",
+"pos": "noun",
+"definition_en": "An economics term referring to العائد."
+}
+]
+}

@@ -1,0 +1,826 @@
+{
+"domain": "chemistry",
+"batch": 2,
+"of": 3,
+"terms": [
+{
+"id": "chemistry-0118",
+"term": "spectroscopy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of how matter interacts with electromagnetic radiation"
+},
+{
+"id": "chemistry-0119",
+"term": "spectrum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the distribution of radiation or signal according to a variable such as wavelength"
+},
+{
+"id": "chemistry-0120",
+"term": "spectrometer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an instrument that measures and analyzes a spectrum"
+},
+{
+"id": "chemistry-0121",
+"term": "chromatography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a method for separating mixture components by differential movement"
+},
+{
+"id": "chemistry-0122",
+"term": "chromatogram",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the recorded output of a chromatographic separation"
+},
+{
+"id": "chemistry-0123",
+"term": "titration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a method for determining concentration by reacting with a measured solution"
+},
+{
+"id": "chemistry-0124",
+"term": "titrant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the solution of known concentration used in a titration"
+},
+{
+"id": "chemistry-0125",
+"term": "analyte",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the substance being identified or measured in an analysis"
+},
+{
+"id": "chemistry-0126",
+"term": "calibration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "comparison with a standard to establish measurement accuracy"
+},
+{
+"id": "chemistry-0127",
+"term": "qualitative analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis that identifies what substances are present"
+},
+{
+"id": "chemistry-0128",
+"term": "quantitative analysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis that determines how much of a substance is present"
+},
+{
+"id": "chemistry-0129",
+"term": "gravimetry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "quantitative analysis based on measuring mass"
+},
+{
+"id": "chemistry-0130",
+"term": "volumetry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "quantitative analysis based on measured volume"
+},
+{
+"id": "chemistry-0131",
+"term": "electrochemistry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study of chemical processes involving electricity"
+},
+{
+"id": "chemistry-0132",
+"term": "electrode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a conductor through which current enters or leaves an electrochemical system"
+},
+{
+"id": "chemistry-0133",
+"term": "anode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electrode at which oxidation occurs"
+},
+{
+"id": "chemistry-0134",
+"term": "cathode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electrode at which reduction occurs"
+},
+{
+"id": "chemistry-0135",
+"term": "electrochemical cell",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a system in which chemical and electrical energy are interconverted"
+},
+{
+"id": "chemistry-0136",
+"term": "galvanic cell",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an electrochemical cell that produces electrical energy from a spontaneous reaction"
+},
+{
+"id": "chemistry-0137",
+"term": "electrolysis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "chemical decomposition driven by an electric current"
+},
+{
+"id": "chemistry-0138",
+"term": "overpotential",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extra potential required beyond the thermodynamic value for an electrode process"
+},
+{
+"id": "chemistry-0139",
+"term": "corrosion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "chemical or electrochemical deterioration of a material"
+},
+{
+"id": "chemistry-0140",
+"term": "passivation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "formation of a protective surface layer that slows further reaction"
+},
+{
+"id": "chemistry-0141",
+"term": "adsorption",
+"level": "C1",
+"pos": "noun",
+"definition_en": "accumulation of a substance at a surface"
+},
+{
+"id": "chemistry-0142",
+"term": "absorption",
+"level": "C1",
+"pos": "noun",
+"definition_en": "uptake of a substance into the bulk of another material"
+},
+{
+"id": "chemistry-0143",
+"term": "desorption",
+"level": "C1",
+"pos": "noun",
+"definition_en": "release of an adsorbed substance from a surface"
+},
+{
+"id": "chemistry-0144",
+"term": "surface tension",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the tendency of a liquid surface to resist expansion"
+},
+{
+"id": "chemistry-0145",
+"term": "viscosity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "resistance of a fluid to flow"
+},
+{
+"id": "chemistry-0146",
+"term": "diffusion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "net movement caused by random molecular motion down a concentration gradient"
+},
+{
+"id": "chemistry-0147",
+"term": "osmosis",
+"level": "C1",
+"pos": "noun",
+"definition_en": "movement of solvent through a selectively permeable membrane"
+},
+{
+"id": "chemistry-0148",
+"term": "colloid",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dispersion with particles intermediate in size between a solution and a suspension"
+},
+{
+"id": "chemistry-0149",
+"term": "emulsion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dispersion of one liquid in another immiscible liquid"
+},
+{
+"id": "chemistry-0150",
+"term": "aerosol",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a suspension of fine solid or liquid particles in a gas"
+},
+{
+"id": "chemistry-0151",
+"term": "gel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a semisolid system in which liquid is held in a network"
+},
+{
+"id": "chemistry-0152",
+"term": "crystal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a solid with an ordered repeating structure"
+},
+{
+"id": "chemistry-0153",
+"term": "crystallization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "formation of crystals from a melt or solution"
+},
+{
+"id": "chemistry-0154",
+"term": "lattice",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a regular repeating arrangement of points or particles"
+},
+{
+"id": "chemistry-0155",
+"term": "amorphous",
+"level": "C1",
+"pos": "noun",
+"definition_en": "lacking a long-range ordered crystal structure"
+},
+{
+"id": "chemistry-0156",
+"term": "polymorph",
+"level": "C1",
+"pos": "noun",
+"definition_en": "one of several crystal forms of the same substance"
+},
+{
+"id": "chemistry-0157",
+"term": "allotrope",
+"level": "C1",
+"pos": "noun",
+"definition_en": "one of several structural forms of an element"
+},
+{
+"id": "chemistry-0158",
+"term": "phase",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a physically distinct and uniform form of matter"
+},
+{
+"id": "chemistry-0159",
+"term": "phase transition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a change from one physical state or phase to another"
+},
+{
+"id": "chemistry-0160",
+"term": "solid",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state of matter with fixed shape and volume"
+},
+{
+"id": "chemistry-0161",
+"term": "liquid",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state of matter with fixed volume but no fixed shape"
+},
+{
+"id": "chemistry-0162",
+"term": "gas",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state of matter with neither fixed shape nor fixed volume"
+},
+{
+"id": "chemistry-0163",
+"term": "plasma",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an ionized gas containing free charged particles"
+},
+{
+"id": "chemistry-0164",
+"term": "volatile",
+"level": "C1",
+"pos": "noun",
+"definition_en": "readily changing from liquid to vapor"
+},
+{
+"id": "chemistry-0165",
+"term": "sublimation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "direct change from a solid to a gas"
+},
+{
+"id": "chemistry-0166",
+"term": "deposition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "direct change from a gas to a solid"
+},
+{
+"id": "chemistry-0167",
+"term": "viscometer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an instrument used to measure viscosity"
+},
+{
+"id": "chemistry-0168",
+"term": "reagent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance used to cause or detect a chemical reaction"
+},
+{
+"id": "chemistry-0169",
+"term": "indicator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a substance that changes visibly under particular chemical conditions"
+},
+{
+"id": "chemistry-0170",
+"term": "buffer capacity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the amount of acid or base a buffer can absorb before its pH changes substantially"
+},
+{
+"id": "chemistry-0171",
+"term": "standard solution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a solution whose concentration is accurately known"
+},
+{
+"id": "chemistry-0172",
+"term": "reference electrode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an electrode with a stable, known potential"
+},
+{
+"id": "chemistry-0173",
+"term": "ligand",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an ion or molecule that donates electron density to a central atom"
+},
+{
+"id": "chemistry-0174",
+"term": "complex",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a species containing a central atom bonded to surrounding ligands"
+},
+{
+"id": "chemistry-0175",
+"term": "chelation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "binding of a metal ion by a multidentate ligand"
+},
+{
+"id": "chemistry-0176",
+"term": "coordination number",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the number of atoms or groups directly bonded to a central atom"
+},
+{
+"id": "chemistry-0177",
+"term": "crystal field",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the electrostatic environment produced by surrounding ligands"
+},
+{
+"id": "chemistry-0178",
+"term": "quantum chemistry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the application of quantum mechanics to chemical systems"
+},
+{
+"id": "chemistry-0179",
+"term": "orbital hybridization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "mixing atomic orbitals to form hybrid orbitals"
+},
+{
+"id": "chemistry-0180",
+"term": "molecular orbital",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an orbital extending over more than one atom in a molecule"
+},
+{
+"id": "chemistry-0181",
+"term": "bond order",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a number indicating the effective number of bonds between two atoms"
+},
+{
+"id": "chemistry-0182",
+"term": "electron affinity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the energy change when an atom gains an electron"
+},
+{
+"id": "chemistry-0183",
+"term": "ionization energy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the energy needed to remove an electron from an atom or ion"
+},
+{
+"id": "chemistry-0184",
+"term": "electronegativity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the tendency of an atom to attract bonding electrons"
+},
+{
+"id": "chemistry-0185",
+"term": "dipole moment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of charge separation in a molecule"
+},
+{
+"id": "chemistry-0186",
+"term": "Lewis structure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a representation showing valence electrons and bonds"
+},
+{
+"id": "chemistry-0187",
+"term": "molecular geometry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the three-dimensional arrangement of atoms in a molecule"
+},
+{
+"id": "chemistry-0188",
+"term": "hybridization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the mixing of atomic orbitals to describe bonding"
+},
+{
+"id": "chemistry-0189",
+"term": "reaction quotient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a ratio of product and reactant activities at a given moment"
+},
+{
+"id": "chemistry-0190",
+"term": "rate law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an equation relating reaction rate to concentrations"
+},
+{
+"id": "chemistry-0191",
+"term": "order of reaction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the exponent pattern describing concentration dependence of rate"
+},
+{
+"id": "chemistry-0192",
+"term": "half-life",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the time required for a quantity to fall to half its initial value"
+},
+{
+"id": "chemistry-0193",
+"term": "activation complex",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a high-energy arrangement of atoms at the top of a reaction barrier"
+},
+{
+"id": "chemistry-0194",
+"term": "exothermic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "releasing heat to the surroundings"
+},
+{
+"id": "chemistry-0195",
+"term": "endothermic",
+"level": "C1",
+"pos": "noun",
+"definition_en": "absorbing heat from the surroundings"
+},
+{
+"id": "chemistry-0196",
+"term": "spontaneous",
+"level": "C1",
+"pos": "noun",
+"definition_en": "able to proceed under stated conditions without continuous external driving"
+},
+{
+"id": "chemistry-0197",
+"term": "reversible",
+"level": "C1",
+"pos": "noun",
+"definition_en": "able to proceed in both forward and reverse directions"
+},
+{
+"id": "chemistry-0198",
+"term": "irreversible",
+"level": "C1",
+"pos": "noun",
+"definition_en": "not readily able to return to the original state under the same conditions"
+},
+{
+"id": "chemistry-0199",
+"term": "aqueous",
+"level": "C1",
+"pos": "noun",
+"definition_en": "dissolved in or involving water"
+},
+{
+"id": "chemistry-0200",
+"term": "anhydrous",
+"level": "C1",
+"pos": "noun",
+"definition_en": "containing no water of crystallization or other bound water"
+},
+{
+"id": "chemistry-0201",
+"term": "hydrated",
+"level": "C1",
+"pos": "noun",
+"definition_en": "combined with water in a defined chemical form"
+},
+{
+"id": "chemistry-0202",
+"term": "stoichiometric coefficient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a number multiplying a species in a balanced chemical equation"
+},
+{
+"id": "chemistry-0203",
+"term": "empirical formula",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the simplest whole-number ratio of atoms in a compound"
+},
+{
+"id": "chemistry-0204",
+"term": "molecular formula",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formula showing the actual number of each atom in a molecule"
+},
+{
+"id": "chemistry-0205",
+"term": "structural formula",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formula showing how atoms are connected"
+},
+{
+"id": "chemistry-0206",
+"term": "molecular weight",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the relative mass of a molecule compared with a standard"
+},
+{
+"id": "chemistry-0207",
+"term": "functionalization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "adding a functional group to a molecule"
+},
+{
+"id": "chemistry-0208",
+"term": "purification",
+"level": "C1",
+"pos": "noun",
+"definition_en": "removing unwanted substances from a material"
+},
+{
+"id": "chemistry-0209",
+"term": "distillation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separating liquids using differences in volatility"
+},
+{
+"id": "chemistry-0210",
+"term": "fractional distillation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "distillation using repeated vaporization and condensation to improve separation"
+},
+{
+"id": "chemistry-0211",
+"term": "extraction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separating a substance by transferring it between phases"
+},
+{
+"id": "chemistry-0212",
+"term": "recrystallization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "purifying a solid by dissolving and crystallizing it again"
+},
+{
+"id": "chemistry-0213",
+"term": "filtration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separating a solid from a fluid with a porous barrier"
+},
+{
+"id": "chemistry-0214",
+"term": "centrifugation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separating components by spinning a mixture rapidly"
+},
+{
+"id": "chemistry-0215",
+"term": "decantation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separating a liquid from a settled solid by carefully pouring"
+},
+{
+"id": "chemistry-0216",
+"term": "aliquot",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measured portion taken from a larger sample"
+},
+{
+"id": "chemistry-0217",
+"term": "standardization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "determining the exact concentration of a solution or instrument response"
+},
+{
+"id": "chemistry-0218",
+"term": "uncertainty",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a quantified indication of doubt in a measurement"
+},
+{
+"id": "chemistry-0219",
+"term": "accuracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "closeness of a measurement to an accepted value"
+},
+{
+"id": "chemistry-0220",
+"term": "precision",
+"level": "C1",
+"pos": "noun",
+"definition_en": "closeness of repeated measurements to one another"
+},
+{
+"id": "chemistry-0221",
+"term": "limit of detection",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the lowest amount reliably distinguishable from background"
+},
+{
+"id": "chemistry-0222",
+"term": "contaminant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an unwanted substance present in a sample"
+},
+{
+"id": "chemistry-0223",
+"term": "impurity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an undesired substance mixed with a material"
+},
+{
+"id": "chemistry-0224",
+"term": "molar absorptivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a coefficient describing absorption by a species at a wavelength"
+},
+{
+"id": "chemistry-0225",
+"term": "Beer–Lambert law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a relation between absorbance, concentration, path length, and absorptivity"
+},
+{
+"id": "chemistry-0226",
+"term": "infrared spectroscopy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "spectroscopy using infrared radiation to probe molecular vibrations"
+},
+{
+"id": "chemistry-0227",
+"term": "mass spectrometry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis that separates ions according to mass-to-charge ratio"
+},
+{
+"id": "chemistry-0228",
+"term": "nuclear magnetic resonance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "spectroscopy based on magnetic behavior of atomic nuclei"
+},
+{
+"id": "chemistry-0229",
+"term": "ultraviolet–visible spectroscopy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "spectroscopy using ultraviolet and visible radiation"
+},
+{
+"id": "chemistry-0230",
+"term": "X-ray diffraction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "analysis of diffraction patterns produced by X-rays interacting with matter"
+},
+{
+"id": "chemistry-0231",
+"term": "gas chromatography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "chromatography in which a gas carries analytes through a column"
+},
+{
+"id": "chemistry-0232",
+"term": "liquid chromatography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "chromatography in which a liquid carries analytes through a column"
+},
+{
+"id": "chemistry-0233",
+"term": "high-performance liquid chromatography",
+"level": "C1",
+"pos": "noun",
+"definition_en": "liquid chromatography using high pressure and efficient columns"
+},
+{
+"id": "chemistry-0234",
+"term": "mass-to-charge ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of an ion’s mass to its charge"
+}
+]
+}

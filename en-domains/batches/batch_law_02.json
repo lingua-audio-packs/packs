@@ -1,0 +1,847 @@
+{
+"domain": "law",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "law-0121",
+"term": "ex parte",
+"level": "C1",
+"pos": "adj",
+"definition_en": "made by or involving one side without the other present"
+},
+{
+"id": "law-0122",
+"term": "exclusionary rule",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a rule barring certain improperly obtained evidence"
+},
+{
+"id": "law-0123",
+"term": "exculpatory",
+"level": "C1",
+"pos": "adj",
+"definition_en": "tending to show that a person is not guilty"
+},
+{
+"id": "law-0124",
+"term": "executor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person appointed to carry out a will"
+},
+{
+"id": "law-0125",
+"term": "executory",
+"level": "C1",
+"pos": "adj",
+"definition_en": "not yet fully performed"
+},
+{
+"id": "law-0126",
+"term": "extradition",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the surrender of a person to another jurisdiction for prosecution"
+},
+{
+"id": "law-0127",
+"term": "felony",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a serious crime, usually punishable by imprisonment"
+},
+{
+"id": "law-0128",
+"term": "fiduciary",
+"level": "C1",
+"pos": "adj",
+"definition_en": "involving a duty to act loyally for another's benefit"
+},
+{
+"id": "law-0129",
+"term": "fine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a monetary penalty imposed for an offense"
+},
+{
+"id": "law-0130",
+"term": "forbearance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a deliberate decision not to enforce a legal right immediately"
+},
+{
+"id": "law-0131",
+"term": "foreclosure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legal process enforcing a lender's claim over mortgaged property"
+},
+{
+"id": "law-0132",
+"term": "forfeiture",
+"level": "C1",
+"pos": "noun",
+"definition_en": "loss of property or rights as a legal penalty"
+},
+{
+"id": "law-0133",
+"term": "fraud",
+"level": "B2",
+"pos": "noun",
+"definition_en": "intentional deception for unlawful gain or harm"
+},
+{
+"id": "law-0134",
+"term": "garnishment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legal order directing money owed to a debtor to be paid to a creditor"
+},
+{
+"id": "law-0135",
+"term": "good faith",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "honesty and absence of intent to deceive"
+},
+{
+"id": "law-0136",
+"term": "guardianship",
+"level": "C1",
+"pos": "noun",
+"definition_en": "legal authority to care for another person or property"
+},
+{
+"id": "law-0137",
+"term": "guilty",
+"level": "B2",
+"pos": "adj",
+"definition_en": "having committed the offense charged"
+},
+{
+"id": "law-0138",
+"term": "habeas corpus",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a procedure requiring justification for a person's detention"
+},
+{
+"id": "law-0139",
+"term": "hearsay",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an out-of-court statement offered to prove what it asserts"
+},
+{
+"id": "law-0140",
+"term": "indemnity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "protection against loss or liability through compensation"
+},
+{
+"id": "law-0141",
+"term": "indictment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formal criminal accusation issued by a grand jury or authority"
+},
+{
+"id": "law-0142",
+"term": "injunction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a court order requiring or prohibiting specified conduct"
+},
+{
+"id": "law-0143",
+"term": "innuendo",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an indirect or implied statement, especially one harming reputation"
+},
+{
+"id": "law-0144",
+"term": "insolvency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "inability to pay debts when they are due"
+},
+{
+"id": "law-0145",
+"term": "intellectual property",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "legally protected creations, inventions, and distinctive signs"
+},
+{
+"id": "law-0146",
+"term": "interlocutory",
+"level": "C1",
+"pos": "adj",
+"definition_en": "made during a case before the final judgment"
+},
+{
+"id": "law-0147",
+"term": "intestate",
+"level": "C1",
+"pos": "adj",
+"definition_en": "having died without a valid will"
+},
+{
+"id": "law-0148",
+"term": "jurisdiction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the authority of a court or legal system"
+},
+{
+"id": "law-0149",
+"term": "jurisprudence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the study or philosophy of law"
+},
+{
+"id": "law-0150",
+"term": "jury",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a group that decides facts in a trial"
+},
+{
+"id": "law-0151",
+"term": "juvenile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person below the legally defined adult age"
+},
+{
+"id": "law-0152",
+"term": "laches",
+"level": "C1",
+"pos": "noun",
+"definition_en": "unreasonable delay that may bar equitable relief"
+},
+{
+"id": "law-0153",
+"term": "landlord",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person who rents property to a tenant"
+},
+{
+"id": "law-0154",
+"term": "lease",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a contract granting possession of property for a period"
+},
+{
+"id": "law-0155",
+"term": "legacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "property or money left to someone by will"
+},
+{
+"id": "law-0156",
+"term": "liability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "legal responsibility for an act, debt, or loss"
+},
+{
+"id": "law-0157",
+"term": "libel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "defamation published in a lasting form"
+},
+{
+"id": "law-0158",
+"term": "lien",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legal right to retain property until a debt is paid"
+},
+{
+"id": "law-0159",
+"term": "litigant",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person or organization involved in litigation"
+},
+{
+"id": "law-0160",
+"term": "litigation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of resolving a dispute through court proceedings"
+},
+{
+"id": "law-0161",
+"term": "magistrate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a judicial officer with limited or specified powers"
+},
+{
+"id": "law-0162",
+"term": "malice",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an intention to do wrongful harm"
+},
+{
+"id": "law-0163",
+"term": "mandamus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a court order requiring an official to perform a legal duty"
+},
+{
+"id": "law-0164",
+"term": "mediation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a process in which a neutral helps parties reach agreement"
+},
+{
+"id": "law-0165",
+"term": "mens rea",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "the mental element required for a criminal offense"
+},
+{
+"id": "law-0166",
+"term": "misdemeanor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a less serious criminal offense"
+},
+{
+"id": "law-0167",
+"term": "misrepresentation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a false or misleading statement of material fact"
+},
+{
+"id": "law-0168",
+"term": "mistrial",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a trial ended without a valid verdict"
+},
+{
+"id": "law-0169",
+"term": "mortgage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a loan secured by an interest in real property"
+},
+{
+"id": "law-0170",
+"term": "motion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal request asking a court to make an order"
+},
+{
+"id": "law-0171",
+"term": "negligence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "failure to use legally required reasonable care"
+},
+{
+"id": "law-0172",
+"term": "notary",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official authorized to witness and certify documents"
+},
+{
+"id": "law-0173",
+"term": "notice",
+"level": "B2",
+"pos": "noun",
+"definition_en": "formal information or warning given as required by law"
+},
+{
+"id": "law-0174",
+"term": "notwithstanding",
+"level": "C1",
+"pos": "prep",
+"definition_en": "despite a stated fact or rule"
+},
+{
+"id": "law-0175",
+"term": "oath",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a solemn promise to tell the truth or perform a duty"
+},
+{
+"id": "law-0176",
+"term": "objection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal challenge to evidence or procedure"
+},
+{
+"id": "law-0177",
+"term": "obligation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legal duty to do or not do something"
+},
+{
+"id": "law-0178",
+"term": "offense",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an act or omission punishable by law"
+},
+{
+"id": "law-0179",
+"term": "offer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a proposal capable of acceptance to form an agreement"
+},
+{
+"id": "law-0180",
+"term": "ordinance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a law made by a local authority"
+},
+{
+"id": "law-0181",
+"term": "parole",
+"level": "C1",
+"pos": "noun",
+"definition_en": "conditional release of a prisoner before sentence completion"
+},
+{
+"id": "law-0182",
+"term": "party",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person or entity involved in legal proceedings or an agreement"
+},
+{
+"id": "law-0183",
+"term": "patent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an exclusive legal right over an invention"
+},
+{
+"id": "law-0184",
+"term": "perjury",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the offense of knowingly lying under oath"
+},
+{
+"id": "law-0185",
+"term": "plaintiff",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the person who brings a civil action"
+},
+{
+"id": "law-0186",
+"term": "plea",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a defendant's formal answer to a criminal charge"
+},
+{
+"id": "law-0187",
+"term": "plead",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to state a formal response or legal case"
+},
+{
+"id": "law-0188",
+"term": "pleading",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formal written statement of a party's case"
+},
+{
+"id": "law-0189",
+"term": "precedent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an earlier decision used as a guide in later cases"
+},
+{
+"id": "law-0190",
+"term": "probable cause",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "reasonable grounds for believing a fact or offense exists"
+},
+{
+"id": "law-0191",
+"term": "probate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the legal process for validating and administering a will"
+},
+{
+"id": "law-0192",
+"term": "procedural",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to the process used by a court"
+},
+{
+"id": "law-0193",
+"term": "proceedings",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the formal activities and steps in a legal case"
+},
+{
+"id": "law-0194",
+"term": "prosecution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the party or process presenting a criminal case"
+},
+{
+"id": "law-0195",
+"term": "prosecutor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a lawyer who conducts a criminal prosecution"
+},
+{
+"id": "law-0196",
+"term": "proxy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "authority given to another to act on one's behalf"
+},
+{
+"id": "law-0197",
+"term": "quantum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the amount of money or damages determined to be due"
+},
+{
+"id": "law-0198",
+"term": "quash",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to set aside or annul a legal decision or process"
+},
+{
+"id": "law-0199",
+"term": "reasonable doubt",
+"level": "B2",
+"pos": "phrase",
+"definition_en": "a doubt that would make a reasonable person hesitate to convict"
+},
+{
+"id": "law-0200",
+"term": "recusal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the withdrawal of a judge or official because of possible bias"
+},
+{
+"id": "law-0201",
+"term": "redress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a remedy or compensation for a wrong"
+},
+{
+"id": "law-0202",
+"term": "register",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to record a legal document or interest officially"
+},
+{
+"id": "law-0203",
+"term": "remand",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to send a person back into custody or a case back for action"
+},
+{
+"id": "law-0204",
+"term": "remedy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legal means of enforcing a right or correcting a wrong"
+},
+{
+"id": "law-0205",
+"term": "restitution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "payment or return intended to restore a loss"
+},
+{
+"id": "law-0206",
+"term": "respondent",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a party who answers an application or appeal"
+},
+{
+"id": "law-0207",
+"term": "restraining order",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a court order limiting specified conduct"
+},
+{
+"id": "law-0208",
+"term": "retainer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an advance fee or agreement securing legal services"
+},
+{
+"id": "law-0209",
+"term": "retrial",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a second trial of the same matter"
+},
+{
+"id": "law-0210",
+"term": "revoke",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to officially cancel or withdraw a right or decision"
+},
+{
+"id": "law-0211",
+"term": "sanction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a penalty or an official approval"
+},
+{
+"id": "law-0212",
+"term": "sentence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the punishment imposed after criminal conviction"
+},
+{
+"id": "law-0213",
+"term": "settlement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an agreement resolving a dispute"
+},
+{
+"id": "law-0214",
+"term": "slander",
+"level": "C1",
+"pos": "noun",
+"definition_en": "defamation expressed in spoken words"
+},
+{
+"id": "law-0215",
+"term": "solicitor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a lawyer who advises clients and prepares legal work"
+},
+{
+"id": "law-0216",
+"term": "sovereignty",
+"level": "C1",
+"pos": "noun",
+"definition_en": "supreme authority of a state over its affairs"
+},
+{
+"id": "law-0217",
+"term": "statute",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a law enacted by a legislature"
+},
+{
+"id": "law-0218",
+"term": "statutory",
+"level": "C1",
+"pos": "adj",
+"definition_en": "created or required by legislation"
+},
+{
+"id": "law-0219",
+"term": "stay",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a court order temporarily stopping a proceeding or enforcement"
+},
+{
+"id": "law-0220",
+"term": "subpoena",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legal order requiring attendance or production of evidence"
+},
+{
+"id": "law-0221",
+"term": "summons",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official order to appear before a court"
+},
+{
+"id": "law-0222",
+"term": "testimony",
+"level": "B2",
+"pos": "noun",
+"definition_en": "evidence given by a witness under oath"
+},
+{
+"id": "law-0223",
+"term": "tort",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a civil wrong causing legally recognized harm"
+},
+{
+"id": "law-0224",
+"term": "tortious",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to a civil wrong"
+},
+{
+"id": "law-0225",
+"term": "transaction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legally significant deal or exchange"
+},
+{
+"id": "law-0226",
+"term": "tribunal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a body authorized to adjudicate disputes"
+},
+{
+"id": "law-0227",
+"term": "trust",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an arrangement in which property is held for another's benefit"
+},
+{
+"id": "law-0228",
+"term": "trustee",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person who manages trust property for beneficiaries"
+},
+{
+"id": "law-0229",
+"term": "unclean hands",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "a doctrine denying equitable relief to a claimant's improper conduct"
+},
+{
+"id": "law-0230",
+"term": "undertaking",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formal promise given in legal proceedings"
+},
+{
+"id": "law-0231",
+"term": "verdict",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the formal decision of a jury or court"
+},
+{
+"id": "law-0232",
+"term": "vicarious liability",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "legal responsibility for another person's acts"
+},
+{
+"id": "law-0233",
+"term": "voir dire",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "questioning used to select jurors or test a witness's qualification"
+},
+{
+"id": "law-0234",
+"term": "waiver",
+"level": "C1",
+"pos": "noun",
+"definition_en": "intentional surrender of a known right"
+},
+{
+"id": "law-0235",
+"term": "warrant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official document authorizing an act such as arrest or search"
+},
+{
+"id": "law-0236",
+"term": "warranty",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a contractual promise about a fact or quality"
+},
+{
+"id": "law-0237",
+"term": "will",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legal document stating how property should pass at death"
+},
+{
+"id": "law-0238",
+"term": "witness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person who gives evidence or observes an event"
+},
+{
+"id": "law-0239",
+"term": "writ",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a formal written order issued by a court"
+},
+{
+"id": "law-0240",
+"term": "wrongful dismissal",
+"level": "C1",
+"pos": "phrase",
+"definition_en": "termination of employment in breach of contract or law"
+}
+]
+}

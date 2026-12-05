@@ -1,0 +1,840 @@
+{
+"domain": "electrical_engineering",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "electrical_engineering-0121",
+"term": "operational amplifier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a high-gain amplifier used for analog signal operations"
+},
+{
+"id": "electrical_engineering-0122",
+"term": "oscillation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "repeated variation about a reference value"
+},
+{
+"id": "electrical_engineering-0123",
+"term": "oscillator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit that generates a periodic signal"
+},
+{
+"id": "electrical_engineering-0124",
+"term": "output",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the signal or power delivered by a system"
+},
+{
+"id": "electrical_engineering-0125",
+"term": "overcurrent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "current greater than a rated or safe value"
+},
+{
+"id": "electrical_engineering-0126",
+"term": "overload",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a condition in which demand exceeds rated capacity"
+},
+{
+"id": "electrical_engineering-0127",
+"term": "parallel circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit with branches connected across the same nodes"
+},
+{
+"id": "electrical_engineering-0128",
+"term": "permeability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material property describing response to magnetic field"
+},
+{
+"id": "electrical_engineering-0129",
+"term": "phase",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the timing position of a periodic waveform"
+},
+{
+"id": "electrical_engineering-0130",
+"term": "phase angle",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the angular difference between periodic quantities"
+},
+{
+"id": "electrical_engineering-0131",
+"term": "photodiode",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a diode whose current changes with incident light"
+},
+{
+"id": "electrical_engineering-0132",
+"term": "photovoltaic",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "relating to conversion of light into electrical energy"
+},
+{
+"id": "electrical_engineering-0133",
+"term": "piezoelectric",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "producing charge when mechanically stressed"
+},
+{
+"id": "electrical_engineering-0134",
+"term": "power",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate at which electrical energy is transferred"
+},
+{
+"id": "electrical_engineering-0135",
+"term": "power factor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of real power to apparent power in AC operation"
+},
+{
+"id": "electrical_engineering-0136",
+"term": "power supply",
+"level": "B2",
+"pos": "noun",
+"definition_en": "equipment that provides specified electrical power"
+},
+{
+"id": "electrical_engineering-0137",
+"term": "printed circuit board",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a board supporting and connecting electronic components"
+},
+{
+"id": "electrical_engineering-0138",
+"term": "pulse",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a brief change in a signal or quantity"
+},
+{
+"id": "electrical_engineering-0139",
+"term": "pulse-width modulation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "control of average power by varying pulse duration"
+},
+{
+"id": "electrical_engineering-0140",
+"term": "quality factor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of resonance sharpness or stored-to-lost energy"
+},
+{
+"id": "electrical_engineering-0141",
+"term": "reactance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the frequency-dependent opposition to AC from capacitance or inductance"
+},
+{
+"id": "electrical_engineering-0142",
+"term": "reactive power",
+"level": "C1",
+"pos": "noun",
+"definition_en": "AC power exchanged by reactive elements"
+},
+{
+"id": "electrical_engineering-0143",
+"term": "recloser",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a protective switch that automatically recloses after a fault"
+},
+{
+"id": "electrical_engineering-0144",
+"term": "rectifier",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that converts AC into unidirectional current"
+},
+{
+"id": "electrical_engineering-0145",
+"term": "relay",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an electrically operated switch"
+},
+{
+"id": "electrical_engineering-0146",
+"term": "reluctance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "opposition to magnetic flux in a magnetic circuit"
+},
+{
+"id": "electrical_engineering-0147",
+"term": "residual current",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the vector sum of currents in a protected circuit"
+},
+{
+"id": "electrical_engineering-0148",
+"term": "resistance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "opposition to the flow of electric current"
+},
+{
+"id": "electrical_engineering-0149",
+"term": "resistor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a component designed to provide electrical resistance"
+},
+{
+"id": "electrical_engineering-0150",
+"term": "resonance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a condition of maximum response at a characteristic frequency"
+},
+{
+"id": "electrical_engineering-0151",
+"term": "rheostat",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a variable resistor used to control current"
+},
+{
+"id": "electrical_engineering-0152",
+"term": "ripple",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an unwanted periodic variation on a nominal DC output"
+},
+{
+"id": "electrical_engineering-0153",
+"term": "rotor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rotating part of an electrical machine"
+},
+{
+"id": "electrical_engineering-0154",
+"term": "short circuit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an unintended low-resistance path carrying excessive current"
+},
+{
+"id": "electrical_engineering-0155",
+"term": "signal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a varying quantity that conveys information"
+},
+{
+"id": "electrical_engineering-0156",
+"term": "single-phase",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "having one alternating voltage waveform"
+},
+{
+"id": "electrical_engineering-0157",
+"term": "slip",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the relative speed difference between a motor field and rotor"
+},
+{
+"id": "electrical_engineering-0158",
+"term": "solenoid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a coil that produces a magnetic field and often linear motion"
+},
+{
+"id": "electrical_engineering-0159",
+"term": "solid-state",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "using semiconductor devices rather than moving parts"
+},
+{
+"id": "electrical_engineering-0160",
+"term": "spark",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a brief electrical discharge across a gap"
+},
+{
+"id": "electrical_engineering-0161",
+"term": "spectral",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "relating to the distribution of energy by frequency"
+},
+{
+"id": "electrical_engineering-0162",
+"term": "stator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the stationary part of an electrical machine"
+},
+{
+"id": "electrical_engineering-0163",
+"term": "step-down transformer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a transformer that reduces voltage"
+},
+{
+"id": "electrical_engineering-0164",
+"term": "step-up transformer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a transformer that increases voltage"
+},
+{
+"id": "electrical_engineering-0165",
+"term": "substation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a facility that transforms or switches electrical power"
+},
+{
+"id": "electrical_engineering-0166",
+"term": "surge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a sudden temporary increase in voltage or current"
+},
+{
+"id": "electrical_engineering-0167",
+"term": "surge protector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that limits transient overvoltage"
+},
+{
+"id": "electrical_engineering-0168",
+"term": "switch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that opens or closes an electrical circuit"
+},
+{
+"id": "electrical_engineering-0169",
+"term": "switchgear",
+"level": "C1",
+"pos": "noun",
+"definition_en": "equipment for controlling, protecting, and isolating circuits"
+},
+{
+"id": "electrical_engineering-0170",
+"term": "terminal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a point for making an electrical connection"
+},
+{
+"id": "electrical_engineering-0171",
+"term": "three-phase",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "having three alternating waveforms separated in phase"
+},
+{
+"id": "electrical_engineering-0172",
+"term": "thyristor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a latching semiconductor switch controlled by a gate"
+},
+{
+"id": "electrical_engineering-0173",
+"term": "transducer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device that converts one form of energy or quantity into another"
+},
+{
+"id": "electrical_engineering-0174",
+"term": "transformer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that transfers AC energy between circuits by induction"
+},
+{
+"id": "electrical_engineering-0175",
+"term": "transient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a short-lived change before a system reaches steady behavior"
+},
+{
+"id": "electrical_engineering-0176",
+"term": "transistor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a semiconductor device used to switch or amplify signals"
+},
+{
+"id": "electrical_engineering-0177",
+"term": "transmission line",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a conductor system designed to carry signals or power over distance"
+},
+{
+"id": "electrical_engineering-0178",
+"term": "triac",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bidirectional thyristor used for AC switching"
+},
+{
+"id": "electrical_engineering-0179",
+"term": "turbine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that converts fluid energy into rotational motion"
+},
+{
+"id": "electrical_engineering-0180",
+"term": "uninterruptible power supply",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a power system that maintains output during supply interruption"
+},
+{
+"id": "electrical_engineering-0181",
+"term": "varactor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a diode used as a voltage-controlled capacitor"
+},
+{
+"id": "electrical_engineering-0182",
+"term": "vector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a quantity described by magnitude and phase or direction"
+},
+{
+"id": "electrical_engineering-0183",
+"term": "voltage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the electric potential difference between two points"
+},
+{
+"id": "electrical_engineering-0184",
+"term": "voltage divider",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a circuit that produces a fraction of an input voltage"
+},
+{
+"id": "electrical_engineering-0185",
+"term": "voltage regulator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that maintains voltage near a set value"
+},
+{
+"id": "electrical_engineering-0186",
+"term": "voltage transformer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a transformer used to measure or isolate voltage"
+},
+{
+"id": "electrical_engineering-0187",
+"term": "watt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI unit of power"
+},
+{
+"id": "electrical_engineering-0188",
+"term": "watt-hour",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a unit of energy equal to one watt for one hour"
+},
+{
+"id": "electrical_engineering-0189",
+"term": "waveform",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the shape of a signal as it varies with time"
+},
+{
+"id": "electrical_engineering-0190",
+"term": "wavelength",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the distance between corresponding points of successive waves"
+},
+{
+"id": "electrical_engineering-0191",
+"term": "winding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a coil of wire in an electrical machine or component"
+},
+{
+"id": "electrical_engineering-0192",
+"term": "wire",
+"level": "A1",
+"pos": "noun",
+"definition_en": "a flexible metal conductor used to carry current"
+},
+{
+"id": "electrical_engineering-0193",
+"term": "work function",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the minimum energy needed to remove an electron from a material"
+},
+{
+"id": "electrical_engineering-0194",
+"term": "error amplifier",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an amplifier that produces a signal proportional to a control error"
+},
+{
+"id": "electrical_engineering-0195",
+"term": "feedback",
+"level": "B2",
+"pos": "noun",
+"definition_en": "return of part of an output to influence the input"
+},
+{
+"id": "electrical_engineering-0196",
+"term": "frequency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the number of cycles completed per unit time"
+},
+{
+"id": "electrical_engineering-0197",
+"term": "frequency response",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the output behavior of a system across input frequencies"
+},
+{
+"id": "electrical_engineering-0198",
+"term": "fundamental frequency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the lowest frequency component of a periodic signal"
+},
+{
+"id": "electrical_engineering-0199",
+"term": "power electronics",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the application of electronics to control electrical power"
+},
+{
+"id": "electrical_engineering-0200",
+"term": "power grid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an interconnected network for generating and distributing electricity"
+},
+{
+"id": "electrical_engineering-0201",
+"term": "smart meter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a meter that records and communicates energy use digitally"
+},
+{
+"id": "electrical_engineering-0202",
+"term": "energy storage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the retention of energy for later use"
+},
+{
+"id": "electrical_engineering-0203",
+"term": "photovoltaic cell",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a cell that converts light directly into electrical power"
+},
+{
+"id": "electrical_engineering-0204",
+"term": "wind turbine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a turbine that converts wind energy into electricity"
+},
+{
+"id": "electrical_engineering-0205",
+"term": "cable",
+"level": "A1",
+"pos": "noun",
+"definition_en": "a bundle or length of insulated conductors"
+},
+{
+"id": "electrical_engineering-0206",
+"term": "insulated gate bipolar transistor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a power transistor combining an insulated gate with bipolar conduction"
+},
+{
+"id": "electrical_engineering-0207",
+"term": "light-emitting diode",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a diode that emits light when current passes through it"
+},
+{
+"id": "electrical_engineering-0208",
+"term": "liquid-crystal display",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a display using electrically controlled liquid crystals"
+},
+{
+"id": "electrical_engineering-0209",
+"term": "embedded system",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a computer system built into a larger device"
+},
+{
+"id": "electrical_engineering-0210",
+"term": "sensor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that detects a physical quantity and produces a signal"
+},
+{
+"id": "electrical_engineering-0211",
+"term": "actuator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device that converts a control signal into physical action"
+},
+{
+"id": "electrical_engineering-0212",
+"term": "calibration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "comparison and adjustment against a known reference"
+},
+{
+"id": "electrical_engineering-0213",
+"term": "instrumentation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the use of instruments to measure and control processes"
+},
+{
+"id": "electrical_engineering-0214",
+"term": "measurement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the determination of a quantity using a standard"
+},
+{
+"id": "electrical_engineering-0215",
+"term": "precision",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the closeness of repeated measurements to one another"
+},
+{
+"id": "electrical_engineering-0216",
+"term": "accuracy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the closeness of a measurement to the accepted value"
+},
+{
+"id": "electrical_engineering-0217",
+"term": "rated current",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the current a device is designed to carry under stated conditions"
+},
+{
+"id": "electrical_engineering-0218",
+"term": "rated power",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the power a device is designed to handle under stated conditions"
+},
+{
+"id": "electrical_engineering-0219",
+"term": "rated voltage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the voltage assigned for specified operating conditions"
+},
+{
+"id": "electrical_engineering-0220",
+"term": "thermal runaway",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a self-reinforcing temperature rise that can damage a device"
+},
+{
+"id": "electrical_engineering-0221",
+"term": "short-circuit current",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the current that flows when terminals are directly shorted"
+},
+{
+"id": "electrical_engineering-0222",
+"term": "insulation resistance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "resistance offered by insulation to leakage current"
+},
+{
+"id": "electrical_engineering-0223",
+"term": "leakage current",
+"level": "C1",
+"pos": "noun",
+"definition_en": "small unintended current through or around insulation"
+},
+{
+"id": "electrical_engineering-0224",
+"term": "creepage distance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the shortest surface distance between conductive parts"
+},
+{
+"id": "electrical_engineering-0225",
+"term": "clearance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the shortest distance through air between conductive parts"
+},
+{
+"id": "electrical_engineering-0226",
+"term": "protective earth",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a conductor used to connect exposed metal to earth for safety"
+},
+{
+"id": "electrical_engineering-0227",
+"term": "residual-current device",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a protective device that trips on residual current"
+},
+{
+"id": "electrical_engineering-0228",
+"term": "arc flash",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a hazardous flashover through air between energized conductors"
+},
+{
+"id": "electrical_engineering-0229",
+"term": "lockout",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a procedure that prevents equipment re-energization during work"
+},
+{
+"id": "electrical_engineering-0230",
+"term": "energize",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to connect equipment to an electrical supply"
+},
+{
+"id": "electrical_engineering-0231",
+"term": "isolate",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to separate equipment electrically from its source"
+},
+{
+"id": "electrical_engineering-0232",
+"term": "rectify",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to convert alternating current into unidirectional current"
+},
+{
+"id": "electrical_engineering-0233",
+"term": "regulate",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to maintain a quantity within a specified range"
+},
+{
+"id": "electrical_engineering-0234",
+"term": "conduct",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to allow electric charge to pass through a material"
+},
+{
+"id": "electrical_engineering-0235",
+"term": "induce",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to produce voltage or current through electromagnetic action"
+},
+{
+"id": "electrical_engineering-0236",
+"term": "modulate",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to vary a carrier or signal according to information"
+},
+{
+"id": "electrical_engineering-0237",
+"term": "oscillate",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to vary repeatedly around a reference value"
+},
+{
+"id": "electrical_engineering-0238",
+"term": "saturate",
+"level": "C1",
+"pos": "verb",
+"definition_en": "to reach a state where further input produces little change"
+},
+{
+"id": "electrical_engineering-0239",
+"term": "switching",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the operation of changing a circuit between states"
+}
+]
+}

@@ -1,0 +1,728 @@
+{
+"domain": "politics_government",
+"batch": 1,
+"of": 3,
+"terms": [
+{
+"id": "politics_government-0001",
+"term": "state",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a politically organized territory with its own government and authority"
+},
+{
+"id": "politics_government-0002",
+"term": "nation-state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state whose population shares a national identity and whose government represents it"
+},
+{
+"id": "politics_government-0003",
+"term": "sovereignty",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the supreme authority of a state to govern itself"
+},
+{
+"id": "politics_government-0004",
+"term": "jurisdiction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the official power to make legal decisions or administer a territory"
+},
+{
+"id": "politics_government-0005",
+"term": "territorial integrity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that a state's territory should remain whole and protected"
+},
+{
+"id": "politics_government-0006",
+"term": "constitution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the fundamental rules and principles by which a state is governed"
+},
+{
+"id": "politics_government-0007",
+"term": "constitutionalism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the principle that government authority is limited by a constitution"
+},
+{
+"id": "politics_government-0008",
+"term": "constitutional monarchy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a monarchy in which the monarch's powers are limited by a constitution"
+},
+{
+"id": "politics_government-0009",
+"term": "republic",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state in which power is exercised through elected representatives rather than a hereditary monarch"
+},
+{
+"id": "politics_government-0010",
+"term": "monarchy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a system of government headed by a monarch"
+},
+{
+"id": "politics_government-0011",
+"term": "democracy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a system in which people participate in choosing and scrutinizing their government"
+},
+{
+"id": "politics_government-0012",
+"term": "liberal democracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a democracy that protects individual rights and limits majority power through law"
+},
+{
+"id": "politics_government-0013",
+"term": "authoritarianism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a system in which political power is concentrated and public freedoms are restricted"
+},
+{
+"id": "politics_government-0014",
+"term": "totalitarianism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a system seeking extensive control over public and private life"
+},
+{
+"id": "politics_government-0015",
+"term": "dictatorship",
+"level": "B2",
+"pos": "noun",
+"definition_en": "government by one ruler or a small group without effective democratic constraints"
+},
+{
+"id": "politics_government-0016",
+"term": "oligarchy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "government by a small, powerful group"
+},
+{
+"id": "politics_government-0017",
+"term": "plutocracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "government or influence dominated by wealthy people"
+},
+{
+"id": "politics_government-0018",
+"term": "theocracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "government in which religious authorities hold political power"
+},
+{
+"id": "politics_government-0019",
+"term": "technocracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "government led or strongly influenced by technical experts"
+},
+{
+"id": "politics_government-0020",
+"term": "meritocracy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a system in which positions are awarded according to ability or achievement"
+},
+{
+"id": "politics_government-0021",
+"term": "federalism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a system dividing authority between a central government and regional governments"
+},
+{
+"id": "politics_government-0022",
+"term": "federation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a union of regions or states that retain some self-government"
+},
+{
+"id": "politics_government-0023",
+"term": "confederation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a loose association of states that retain substantial sovereignty"
+},
+{
+"id": "politics_government-0024",
+"term": "unitary state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a state in which the central government holds the main constitutional authority"
+},
+{
+"id": "politics_government-0025",
+"term": "devolution",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the transfer of powers from a central government to lower levels"
+},
+{
+"id": "politics_government-0026",
+"term": "decentralization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the distribution of authority away from a central institution"
+},
+{
+"id": "politics_government-0027",
+"term": "autonomy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the right or ability of a region or group to govern itself"
+},
+{
+"id": "politics_government-0028",
+"term": "self-determination",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the right of a people to choose its political status and direction"
+},
+{
+"id": "politics_government-0029",
+"term": "state capacity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of public institutions to implement decisions and provide services"
+},
+{
+"id": "politics_government-0030",
+"term": "public authority",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an institution or office exercising official governmental power"
+},
+{
+"id": "politics_government-0031",
+"term": "public administration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the management and implementation of government policy"
+},
+{
+"id": "politics_government-0032",
+"term": "bureaucracy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a system of administration based on officials, rules, and procedures"
+},
+{
+"id": "politics_government-0033",
+"term": "bureaucrat",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official who works in a government administration"
+},
+{
+"id": "politics_government-0034",
+"term": "civil service",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the permanent professional staff of a government"
+},
+{
+"id": "politics_government-0035",
+"term": "civil servant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person employed in the public administration"
+},
+{
+"id": "politics_government-0036",
+"term": "public sector",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the part of the economy controlled or funded by government"
+},
+{
+"id": "politics_government-0037",
+"term": "public institution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organization created or funded to serve a public purpose"
+},
+{
+"id": "politics_government-0038",
+"term": "executive",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the branch of government responsible for implementing laws and policy"
+},
+{
+"id": "politics_government-0039",
+"term": "legislature",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the body that debates and makes laws"
+},
+{
+"id": "politics_government-0040",
+"term": "judiciary",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the branch of government responsible for interpreting and applying law"
+},
+{
+"id": "politics_government-0041",
+"term": "separation of powers",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the division of government authority among independent branches"
+},
+{
+"id": "politics_government-0042",
+"term": "checks and balances",
+"level": "C1",
+"pos": "noun",
+"definition_en": "arrangements allowing branches of government to limit one another"
+},
+{
+"id": "politics_government-0043",
+"term": "head of state",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the person who formally represents a state"
+},
+{
+"id": "politics_government-0044",
+"term": "head of government",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the person who leads the government and directs its policy"
+},
+{
+"id": "politics_government-0045",
+"term": "prime minister",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the head of government in a parliamentary system"
+},
+{
+"id": "politics_government-0046",
+"term": "president",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an elected or appointed head of state or government"
+},
+{
+"id": "politics_government-0047",
+"term": "cabinet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the senior ministers who direct the main departments of government"
+},
+{
+"id": "politics_government-0048",
+"term": "minister",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a senior government official responsible for a department"
+},
+{
+"id": "politics_government-0049",
+"term": "portfolio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the area of policy assigned to a minister"
+},
+{
+"id": "politics_government-0050",
+"term": "coalition government",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government formed by two or more parties working together"
+},
+{
+"id": "politics_government-0051",
+"term": "caretaker government",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a temporary government that handles routine affairs until a new one is formed"
+},
+{
+"id": "politics_government-0052",
+"term": "opposition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the parties or members that do not form the government"
+},
+{
+"id": "politics_government-0053",
+"term": "shadow cabinet",
+"level": "C1",
+"pos": "noun",
+"definition_en": "senior opposition members who monitor government departments"
+},
+{
+"id": "politics_government-0054",
+"term": "majority government",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government whose party or coalition holds more than half the seats"
+},
+{
+"id": "politics_government-0055",
+"term": "minority government",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government that lacks more than half the seats"
+},
+{
+"id": "politics_government-0056",
+"term": "confidence vote",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a vote on whether a government retains legislative support"
+},
+{
+"id": "politics_government-0057",
+"term": "vote of no confidence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vote expressing that a government no longer has support"
+},
+{
+"id": "politics_government-0058",
+"term": "mandate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the authority voters give a government to carry out its program"
+},
+{
+"id": "politics_government-0059",
+"term": "policy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a planned course of action adopted by a government or organization"
+},
+{
+"id": "politics_government-0060",
+"term": "public policy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government plan for addressing a public issue"
+},
+{
+"id": "politics_government-0061",
+"term": "policymaker",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person who develops or decides public policy"
+},
+{
+"id": "politics_government-0062",
+"term": "policy brief",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a short document presenting evidence and recommendations on a policy issue"
+},
+{
+"id": "politics_government-0063",
+"term": "regulation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official rule made by a government or authority"
+},
+{
+"id": "politics_government-0064",
+"term": "legislation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "laws considered or enacted by a legislature"
+},
+{
+"id": "politics_government-0065",
+"term": "bill",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a proposed law submitted to a legislature"
+},
+{
+"id": "politics_government-0066",
+"term": "statute",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a written law formally enacted by a legislature"
+},
+{
+"id": "politics_government-0067",
+"term": "amendment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal change made to a law or constitution"
+},
+{
+"id": "politics_government-0068",
+"term": "ordinance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rule or law made by a local authority"
+},
+{
+"id": "politics_government-0069",
+"term": "decree",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an official order issued by a ruler or government"
+},
+{
+"id": "politics_government-0070",
+"term": "executive order",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an official directive issued by the executive branch"
+},
+{
+"id": "politics_government-0071",
+"term": "veto",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the power to reject a proposal or law"
+},
+{
+"id": "politics_government-0072",
+"term": "ratification",
+"level": "C1",
+"pos": "noun",
+"definition_en": "formal approval of an agreement or treaty"
+},
+{
+"id": "politics_government-0073",
+"term": "implementation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of putting a policy or decision into effect"
+},
+{
+"id": "politics_government-0074",
+"term": "enforcement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the act of making sure that rules or laws are obeyed"
+},
+{
+"id": "politics_government-0075",
+"term": "compliance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the act of following a rule, order, or requirement"
+},
+{
+"id": "politics_government-0076",
+"term": "accountability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the obligation to explain decisions and accept responsibility"
+},
+{
+"id": "politics_government-0077",
+"term": "transparency",
+"level": "B2",
+"pos": "noun",
+"definition_en": "openness that allows actions and decisions to be examined"
+},
+{
+"id": "politics_government-0078",
+"term": "oversight",
+"level": "C1",
+"pos": "noun",
+"definition_en": "official monitoring of an organization or activity"
+},
+{
+"id": "politics_government-0079",
+"term": "audit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official examination of accounts, procedures, or performance"
+},
+{
+"id": "politics_government-0080",
+"term": "ombudsman",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an independent official who investigates complaints against public bodies"
+},
+{
+"id": "politics_government-0081",
+"term": "corruption",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the abuse of entrusted power for private gain"
+},
+{
+"id": "politics_government-0082",
+"term": "bribery",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the offering or receiving of something valuable to influence an official act"
+},
+{
+"id": "politics_government-0083",
+"term": "nepotism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "favoring relatives when giving jobs or advantages"
+},
+{
+"id": "politics_government-0084",
+"term": "patronage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the use of public power to give jobs or benefits to supporters"
+},
+{
+"id": "politics_government-0085",
+"term": "conflict of interest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a situation in which private interests could influence public duties"
+},
+{
+"id": "politics_government-0086",
+"term": "whistleblower",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person who reports suspected wrongdoing within an organization"
+},
+{
+"id": "politics_government-0087",
+"term": "integrity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "honesty and strong ethical standards in public conduct"
+},
+{
+"id": "politics_government-0088",
+"term": "public consultation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a process of seeking views from the public before a decision"
+},
+{
+"id": "politics_government-0089",
+"term": "stakeholder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a person or group affected by or interested in a public decision"
+},
+{
+"id": "politics_government-0090",
+"term": "civil society",
+"level": "B2",
+"pos": "noun",
+"definition_en": "voluntary groups and institutions outside government and business"
+},
+{
+"id": "politics_government-0091",
+"term": "non-governmental organization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an independent organization that pursues public or social goals"
+},
+{
+"id": "politics_government-0092",
+"term": "interest group",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organized group seeking to influence public policy"
+},
+{
+"id": "politics_government-0093",
+"term": "lobbyist",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a person who seeks to influence officials on behalf of an interest"
+},
+{
+"id": "politics_government-0094",
+"term": "lobbying",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the practice of trying to influence government decisions"
+},
+{
+"id": "politics_government-0095",
+"term": "advocacy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "public support for a cause or policy"
+},
+{
+"id": "politics_government-0096",
+"term": "activism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "organized action to promote political or social change"
+},
+{
+"id": "politics_government-0097",
+"term": "protest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organized public expression of opposition"
+},
+{
+"id": "politics_government-0098",
+"term": "civil disobedience",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the deliberate nonviolent refusal to obey a law seen as unjust"
+},
+{
+"id": "politics_government-0099",
+"term": "social movement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a sustained collective effort to promote or resist social change"
+},
+{
+"id": "politics_government-0100",
+"term": "public opinion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the views held by a population on public issues"
+},
+{
+"id": "politics_government-0101",
+"term": "poll",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a survey measuring public views or voting intentions"
+},
+{
+"id": "politics_government-0102",
+"term": "electorate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "all the people entitled to vote in an election"
+},
+{
+"id": "politics_government-0103",
+"term": "voter turnout",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the proportion of eligible voters who cast a ballot"
+}
+]
+}

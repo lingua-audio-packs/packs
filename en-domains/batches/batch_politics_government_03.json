@@ -1,0 +1,728 @@
+{
+"domain": "politics_government",
+"batch": 3,
+"of": 3,
+"terms": [
+{
+"id": "politics_government-0207",
+"term": "migration policy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "government rules for managing movement across borders"
+},
+{
+"id": "politics_government-0208",
+"term": "border control",
+"level": "B2",
+"pos": "noun",
+"definition_en": "official management of people and goods crossing a border"
+},
+{
+"id": "politics_government-0209",
+"term": "territorial dispute",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a disagreement between states about control of an area"
+},
+{
+"id": "politics_government-0210",
+"term": "occupation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "control of a territory by a foreign military power"
+},
+{
+"id": "politics_government-0211",
+"term": "annexation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the formal incorporation of territory into a state"
+},
+{
+"id": "politics_government-0212",
+"term": "secession",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the formal withdrawal of a region from a state"
+},
+{
+"id": "politics_government-0213",
+"term": "insurgency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an organized attempt to challenge government authority by force"
+},
+{
+"id": "politics_government-0214",
+"term": "coup",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a sudden and illegal seizure of government power"
+},
+{
+"id": "politics_government-0215",
+"term": "revolution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a major and often rapid change in political order"
+},
+{
+"id": "politics_government-0216",
+"term": "regime",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a government or system of rule"
+},
+{
+"id": "politics_government-0217",
+"term": "regime change",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the replacement of one governing system by another"
+},
+{
+"id": "politics_government-0218",
+"term": "political violence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the use of force to influence political authority or outcomes"
+},
+{
+"id": "politics_government-0219",
+"term": "terrorism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the use or threat of violence to create fear for a political aim"
+},
+{
+"id": "politics_government-0220",
+"term": "radicalization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process by which a person adopts increasingly extreme political views"
+},
+{
+"id": "politics_government-0221",
+"term": "counterterrorism",
+"level": "C1",
+"pos": "noun",
+"definition_en": "policies and actions intended to prevent terrorism"
+},
+{
+"id": "politics_government-0222",
+"term": "military junta",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a government controlled by military leaders"
+},
+{
+"id": "politics_government-0223",
+"term": "martial law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary rule by military authorities during an emergency"
+},
+{
+"id": "politics_government-0224",
+"term": "civil war",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an armed conflict between groups within one state"
+},
+{
+"id": "politics_government-0225",
+"term": "peace process",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a series of negotiations intended to end a conflict"
+},
+{
+"id": "politics_government-0226",
+"term": "transitional government",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a temporary government during a change between political systems"
+},
+{
+"id": "politics_government-0227",
+"term": "truth commission",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a public body that investigates past abuses and records victims' experiences"
+},
+{
+"id": "politics_government-0228",
+"term": "reparations",
+"level": "C1",
+"pos": "noun",
+"definition_en": "measures intended to repair harm caused by past wrongdoing"
+},
+{
+"id": "politics_government-0229",
+"term": "political settlement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an agreement that resolves a political conflict"
+},
+{
+"id": "politics_government-0230",
+"term": "public finance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the management of government revenue, spending, and debt"
+},
+{
+"id": "politics_government-0231",
+"term": "public expenditure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "money spent by government"
+},
+{
+"id": "politics_government-0232",
+"term": "public revenue",
+"level": "B2",
+"pos": "noun",
+"definition_en": "income received by government"
+},
+{
+"id": "politics_government-0233",
+"term": "public debt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "money owed by a government"
+},
+{
+"id": "politics_government-0234",
+"term": "taxation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the system of collecting compulsory payments from people or organizations"
+},
+{
+"id": "politics_government-0235",
+"term": "fiscal policy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "government decisions about taxation and public spending"
+},
+{
+"id": "politics_government-0236",
+"term": "budget deficit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the amount by which government spending exceeds revenue"
+},
+{
+"id": "politics_government-0237",
+"term": "public budget",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a government's planned income and expenditure"
+},
+{
+"id": "politics_government-0238",
+"term": "procurement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process by which a public body buys goods or services"
+},
+{
+"id": "politics_government-0239",
+"term": "public-private partnership",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a cooperative project between government and private organizations"
+},
+{
+"id": "politics_government-0240",
+"term": "state-owned enterprise",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a company owned or controlled by government"
+},
+{
+"id": "politics_government-0241",
+"term": "welfare state",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state that provides social protection and public services"
+},
+{
+"id": "politics_government-0242",
+"term": "social safety net",
+"level": "B2",
+"pos": "noun",
+"definition_en": "public support protecting people from severe economic hardship"
+},
+{
+"id": "politics_government-0243",
+"term": "public service",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a service provided or funded for the public"
+},
+{
+"id": "politics_government-0244",
+"term": "public goods",
+"level": "C1",
+"pos": "noun",
+"definition_en": "goods or services available for shared public benefit"
+},
+{
+"id": "politics_government-0245",
+"term": "administrative law",
+"level": "C1",
+"pos": "noun",
+"definition_en": "rules governing the actions of public authorities"
+},
+{
+"id": "politics_government-0246",
+"term": "local government",
+"level": "B2",
+"pos": "noun",
+"definition_en": "government responsible for a town, city, or local area"
+},
+{
+"id": "politics_government-0247",
+"term": "municipality",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a local government area or its governing body"
+},
+{
+"id": "politics_government-0248",
+"term": "mayor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the elected head of a city or town"
+},
+{
+"id": "politics_government-0249",
+"term": "council",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a body of elected or appointed people managing public affairs"
+},
+{
+"id": "politics_government-0250",
+"term": "urban governance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the way public decisions are made and implemented in cities"
+},
+{
+"id": "politics_government-0251",
+"term": "open government",
+"level": "C1",
+"pos": "noun",
+"definition_en": "government that promotes transparency, participation, and access to information"
+},
+{
+"id": "politics_government-0252",
+"term": "freedom of information",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the public's right to access government-held information"
+},
+{
+"id": "politics_government-0253",
+"term": "access to justice",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the practical ability to obtain fair resolution through institutions"
+},
+{
+"id": "politics_government-0254",
+"term": "political accountability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the duty of political leaders to explain and answer for their actions"
+},
+{
+"id": "politics_government-0255",
+"term": "public trust",
+"level": "B2",
+"pos": "noun",
+"definition_en": "confidence that institutions will act competently and fairly"
+},
+{
+"id": "politics_government-0256",
+"term": "institutional capacity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of an institution to perform its functions effectively"
+},
+{
+"id": "politics_government-0257",
+"term": "policy evaluation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the systematic assessment of a policy's design or results"
+},
+{
+"id": "politics_government-0258",
+"term": "impact assessment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an analysis of the likely effects of a proposed action"
+},
+{
+"id": "politics_government-0259",
+"term": "regulatory impact assessment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an analysis of the effects and costs of a proposed regulation"
+},
+{
+"id": "politics_government-0260",
+"term": "public hearing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal meeting where people can present views to officials"
+},
+{
+"id": "politics_government-0261",
+"term": "executive branch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the branch that carries out laws and directs administration"
+},
+{
+"id": "politics_government-0262",
+"term": "legislative branch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the branch that debates and passes laws"
+},
+{
+"id": "politics_government-0263",
+"term": "judicial review",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a court's examination of whether an official act is lawful"
+},
+{
+"id": "politics_government-0264",
+"term": "constitutional court",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a court that decides questions about constitutional rules"
+},
+{
+"id": "politics_government-0265",
+"term": "parliamentary system",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a system in which government depends on legislative confidence"
+},
+{
+"id": "politics_government-0266",
+"term": "presidential system",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a system in which an elected president leads the executive"
+},
+{
+"id": "politics_government-0267",
+"term": "semi-presidential system",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a system combining a president with a government responsible to a legislature"
+},
+{
+"id": "politics_government-0268",
+"term": "bicameral legislature",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legislature divided into two chambers"
+},
+{
+"id": "politics_government-0269",
+"term": "unicameral legislature",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a legislature with one chamber"
+},
+{
+"id": "politics_government-0270",
+"term": "quorum",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the minimum number of members needed to conduct official business"
+},
+{
+"id": "politics_government-0271",
+"term": "parliamentary committee",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a smaller legislative group that examines specific matters"
+},
+{
+"id": "politics_government-0272",
+"term": "committee hearing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal committee meeting to receive evidence or views"
+},
+{
+"id": "politics_government-0273",
+"term": "parliamentary privilege",
+"level": "C1",
+"pos": "noun",
+"definition_en": "special legal protections allowing legislators to perform their duties"
+},
+{
+"id": "politics_government-0274",
+"term": "filibuster",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a prolonged speech or procedural tactic used to delay a vote"
+},
+{
+"id": "politics_government-0275",
+"term": "motion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal proposal for a legislature or meeting to consider"
+},
+{
+"id": "politics_government-0276",
+"term": "resolution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a formal decision or expression of opinion by a body"
+},
+{
+"id": "politics_government-0277",
+"term": "question time",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a scheduled period when legislators question ministers"
+},
+{
+"id": "politics_government-0278",
+"term": "Hansard",
+"level": "C1",
+"pos": "proper noun",
+"definition_en": "the official verbatim record of debates in a legislature"
+},
+{
+"id": "politics_government-0279",
+"term": "census",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an official count of a population and its characteristics"
+},
+{
+"id": "politics_government-0280",
+"term": "demographic",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the structure of a population"
+},
+{
+"id": "politics_government-0281",
+"term": "constituency service",
+"level": "C1",
+"pos": "noun",
+"definition_en": "assistance an elected representative provides to local residents"
+},
+{
+"id": "politics_government-0282",
+"term": "public mandate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "authority claimed from voters after an election"
+},
+{
+"id": "politics_government-0283",
+"term": "political communication",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the exchange of messages about political ideas and decisions"
+},
+{
+"id": "politics_government-0284",
+"term": "disinformation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "false information spread deliberately to mislead"
+},
+{
+"id": "politics_government-0285",
+"term": "misinformation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "false or inaccurate information shared without deliberate intent to deceive"
+},
+{
+"id": "politics_government-0286",
+"term": "propaganda",
+"level": "B2",
+"pos": "noun",
+"definition_en": "organized communication designed to influence political attitudes"
+},
+{
+"id": "politics_government-0287",
+"term": "media literacy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to assess and use media information critically"
+},
+{
+"id": "politics_government-0288",
+"term": "political advertising",
+"level": "B2",
+"pos": "noun",
+"definition_en": "paid communication intended to influence political choices"
+},
+{
+"id": "politics_government-0289",
+"term": "agenda-setting",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process of making some issues more prominent in public debate"
+},
+{
+"id": "politics_government-0290",
+"term": "framing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the presentation of an issue in a way that shapes interpretation"
+},
+{
+"id": "politics_government-0291",
+"term": "political rhetoric",
+"level": "C1",
+"pos": "noun",
+"definition_en": "language used to persuade people in political contexts"
+},
+{
+"id": "politics_government-0292",
+"term": "public diplomacy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "efforts by a state to influence foreign publics through communication and culture"
+},
+{
+"id": "politics_government-0293",
+"term": "soft power",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to influence others through attraction rather than force"
+},
+{
+"id": "politics_government-0294",
+"term": "hard power",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to influence others through force or material pressure"
+},
+{
+"id": "politics_government-0295",
+"term": "national interest",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the goals a state considers important for its security and welfare"
+},
+{
+"id": "politics_government-0296",
+"term": "strategic autonomy",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the capacity to make independent strategic decisions"
+},
+{
+"id": "politics_government-0297",
+"term": "balance of power",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a distribution of power intended to prevent one actor dominating"
+},
+{
+"id": "politics_government-0298",
+"term": "sphere of influence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an area where a state claims special political influence"
+},
+{
+"id": "politics_government-0299",
+"term": "proxy conflict",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a conflict in which opposing powers support other actors rather than fight directly"
+},
+{
+"id": "politics_government-0300",
+"term": "strategic partnership",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a long-term cooperative relationship between states or institutions"
+},
+{
+"id": "politics_government-0301",
+"term": "confidence-building measure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an action intended to reduce mistrust between parties"
+},
+{
+"id": "politics_government-0302",
+"term": "crisis management",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the organization of responses to a serious threat or disruption"
+},
+{
+"id": "politics_government-0303",
+"term": "risk governance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the institutions and processes used to manage public risks"
+},
+{
+"id": "politics_government-0304",
+"term": "climate governance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rules and institutions guiding responses to climate change"
+},
+{
+"id": "politics_government-0305",
+"term": "sustainable development",
+"level": "B2",
+"pos": "noun",
+"definition_en": "development that meets present needs without undermining future needs"
+},
+{
+"id": "politics_government-0306",
+"term": "environmental governance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the institutions and rules managing human impacts on the environment"
+},
+{
+"id": "politics_government-0307",
+"term": "public health governance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the public institutions and processes coordinating health-related decisions"
+},
+{
+"id": "politics_government-0308",
+"term": "cyber governance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "rules and institutions for managing digital systems and online risks"
+},
+{
+"id": "politics_government-0309",
+"term": "algorithmic accountability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the duty to explain and oversee decisions made with algorithms"
+}
+]
+}

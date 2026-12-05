@@ -1,0 +1,742 @@
+{
+"domain": "civil_engineering",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "civil_engineering-0106",
+"term": "overburden",
+"level": "C1",
+"pos": "noun",
+"definition_en": "soil or rock overlying a geological layer or deposit"
+},
+{
+"id": "civil_engineering-0107",
+"term": "overpass",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a bridge carrying one route over another"
+},
+{
+"id": "civil_engineering-0108",
+"term": "pavement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a constructed surface for traffic, usually layered over the ground"
+},
+{
+"id": "civil_engineering-0109",
+"term": "pile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a long structural member driven or cast into the ground for support"
+},
+{
+"id": "civil_engineering-0110",
+"term": "pile cap",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a structural block that connects a group of piles and distributes load"
+},
+{
+"id": "civil_engineering-0111",
+"term": "piling",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a group or system of piles used for foundation support"
+},
+{
+"id": "civil_engineering-0112",
+"term": "pipe bedding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "supporting material placed beneath a buried pipe"
+},
+{
+"id": "civil_engineering-0113",
+"term": "pipe jacking",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a trenchless method that pushes pipe through the ground"
+},
+{
+"id": "civil_engineering-0114",
+"term": "plasticity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of soil or material to deform without immediate cracking or rupture"
+},
+{
+"id": "civil_engineering-0115",
+"term": "plinth",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a base supporting a column, wall, or equipment"
+},
+{
+"id": "civil_engineering-0116",
+"term": "ponding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the accumulation of water in shallow depressions on a surface"
+},
+{
+"id": "civil_engineering-0117",
+"term": "porosity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the proportion of void space in a material"
+},
+{
+"id": "civil_engineering-0118",
+"term": "prestressed",
+"level": "C1",
+"pos": "adj",
+"definition_en": "having internal stress deliberately introduced before service loading"
+},
+{
+"id": "civil_engineering-0119",
+"term": "precast",
+"level": "B2",
+"pos": "adj",
+"definition_en": "cast in a controlled location before being installed in the structure"
+},
+{
+"id": "civil_engineering-0120",
+"term": "pressure head",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the height of fluid corresponding to a pressure in a hydraulic system"
+},
+{
+"id": "civil_engineering-0121",
+"term": "proctor test",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a laboratory test for the relationship between soil moisture and compaction"
+},
+{
+"id": "civil_engineering-0122",
+"term": "project schedule",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a planned sequence and timing of project activities"
+},
+{
+"id": "civil_engineering-0123",
+"term": "quantity takeoff",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the process of measuring quantities of work or materials from design information"
+},
+{
+"id": "civil_engineering-0124",
+"term": "reinforcement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "steel or another material added to resist structural forces"
+},
+{
+"id": "civil_engineering-0125",
+"term": "retaining wall",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wall that holds back soil or other material"
+},
+{
+"id": "civil_engineering-0126",
+"term": "revetment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a facing or armor layer protecting a slope or bank from erosion"
+},
+{
+"id": "civil_engineering-0127",
+"term": "rigid pavement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "pavement whose main structural layer is cement concrete"
+},
+{
+"id": "civil_engineering-0128",
+"term": "right of way",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a legally or practically defined strip reserved for transport or utilities"
+},
+{
+"id": "civil_engineering-0129",
+"term": "riprap",
+"level": "C1",
+"pos": "noun",
+"definition_en": "loose rock placed to protect a bank, slope, or bed from erosion"
+},
+{
+"id": "civil_engineering-0130",
+"term": "roadbase",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the compacted structural layer beneath a road surface"
+},
+{
+"id": "civil_engineering-0131",
+"term": "roadway",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the part of a road intended for vehicle travel"
+},
+{
+"id": "civil_engineering-0132",
+"term": "rockfill",
+"level": "C1",
+"pos": "noun",
+"definition_en": "compacted rock used as fill in an embankment or structure"
+},
+{
+"id": "civil_engineering-0133",
+"term": "runoff",
+"level": "B2",
+"pos": "noun",
+"definition_en": "water flowing over land or from a surface after rainfall"
+},
+{
+"id": "civil_engineering-0134",
+"term": "safety factor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a margin between expected demand and a limiting capacity"
+},
+{
+"id": "civil_engineering-0135",
+"term": "scour",
+"level": "C1",
+"pos": "noun",
+"definition_en": "erosion caused by swiftly moving water around a structure or channel"
+},
+{
+"id": "civil_engineering-0136",
+"term": "sediment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "particles transported and deposited by water, wind, or ice"
+},
+{
+"id": "civil_engineering-0137",
+"term": "segregation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separation of components in a mixture such as fresh concrete"
+},
+{
+"id": "civil_engineering-0138",
+"term": "seismic",
+"level": "C1",
+"pos": "adj",
+"definition_en": "relating to earthquakes or ground vibration"
+},
+{
+"id": "civil_engineering-0139",
+"term": "settlement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "downward movement of soil or a structure under load"
+},
+{
+"id": "civil_engineering-0140",
+"term": "sheet pile",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an interlocking pile section used to form a retaining wall or cutoff"
+},
+{
+"id": "civil_engineering-0141",
+"term": "shear",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force or stress acting parallel to a surface"
+},
+{
+"id": "civil_engineering-0142",
+"term": "shear wall",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a wall designed to resist lateral forces"
+},
+{
+"id": "civil_engineering-0143",
+"term": "shoring",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary supports used to prevent collapse of an excavation or structure"
+},
+{
+"id": "civil_engineering-0144",
+"term": "silt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "fine mineral soil particles between sand and clay in size"
+},
+{
+"id": "civil_engineering-0145",
+"term": "slope stability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the resistance of a slope to sliding or collapse"
+},
+{
+"id": "civil_engineering-0146",
+"term": "slump",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a measure of the consistency and workability of fresh concrete"
+},
+{
+"id": "civil_engineering-0147",
+"term": "soil nailing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a technique that reinforces soil with closely spaced steel bars"
+},
+{
+"id": "civil_engineering-0148",
+"term": "soil profile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vertical section showing the layers and properties of soil"
+},
+{
+"id": "civil_engineering-0149",
+"term": "soil stabilization",
+"level": "C1",
+"pos": "noun",
+"definition_en": "improvement of soil properties by mechanical or chemical means"
+},
+{
+"id": "civil_engineering-0150",
+"term": "spall",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a fragment or area that breaks away from concrete, rock, or masonry"
+},
+{
+"id": "civil_engineering-0151",
+"term": "spillway",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a passage that safely releases excess water from a dam or reservoir"
+},
+{
+"id": "civil_engineering-0152",
+"term": "spread footing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a footing that spreads a column or wall load over a wider soil area"
+},
+{
+"id": "civil_engineering-0153",
+"term": "stiffness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "resistance to deformation under load"
+},
+{
+"id": "civil_engineering-0154",
+"term": "stockpile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a stored heap of material kept for future construction use"
+},
+{
+"id": "civil_engineering-0155",
+"term": "stormwater",
+"level": "B2",
+"pos": "noun",
+"definition_en": "rainwater collected or flowing over developed surfaces"
+},
+{
+"id": "civil_engineering-0156",
+"term": "strain",
+"level": "B2",
+"pos": "noun",
+"definition_en": "deformation per unit length caused by stress"
+},
+{
+"id": "civil_engineering-0157",
+"term": "stress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "internal force per unit area in a material"
+},
+{
+"id": "civil_engineering-0158",
+"term": "strip footing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a continuous footing supporting a wall or line of columns"
+},
+{
+"id": "civil_engineering-0159",
+"term": "structural",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to the load-carrying system of a structure"
+},
+{
+"id": "civil_engineering-0160",
+"term": "subbase",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a layer beneath a pavement base that supports drainage and load distribution"
+},
+{
+"id": "civil_engineering-0161",
+"term": "subgrade",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the prepared soil surface beneath a pavement or foundation"
+},
+{
+"id": "civil_engineering-0162",
+"term": "surveying",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the measurement and mapping of land and constructed features"
+},
+{
+"id": "civil_engineering-0163",
+"term": "surcharge",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an additional load applied to soil or a structure"
+},
+{
+"id": "civil_engineering-0164",
+"term": "suspended slab",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a slab supported above the ground by beams, walls, or columns"
+},
+{
+"id": "civil_engineering-0165",
+"term": "sustainable",
+"level": "B2",
+"pos": "adj",
+"definition_en": "using resources in a way that limits long-term environmental harm"
+},
+{
+"id": "civil_engineering-0166",
+"term": "swale",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a shallow landscaped channel that conveys and filters runoff"
+},
+{
+"id": "civil_engineering-0167",
+"term": "tensile",
+"level": "B2",
+"pos": "adj",
+"definition_en": "relating to a force that stretches a material"
+},
+{
+"id": "civil_engineering-0168",
+"term": "tension",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a pulling force or state of being stretched"
+},
+{
+"id": "civil_engineering-0169",
+"term": "test pit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a small excavation made to inspect subsurface conditions"
+},
+{
+"id": "civil_engineering-0170",
+"term": "tieback",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an anchor extending into soil or rock to support a wall"
+},
+{
+"id": "civil_engineering-0171",
+"term": "timbering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary or permanent timber supports in an excavation or structure"
+},
+{
+"id": "civil_engineering-0172",
+"term": "topography",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the shape and elevation of the ground surface"
+},
+{
+"id": "civil_engineering-0173",
+"term": "torque",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the rotational effect of a force about an axis"
+},
+{
+"id": "civil_engineering-0174",
+"term": "torsion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "twisting deformation or the action producing it"
+},
+{
+"id": "civil_engineering-0175",
+"term": "total station",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a surveying instrument that measures angles and distances electronically"
+},
+{
+"id": "civil_engineering-0176",
+"term": "traffic loading",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the structural effect of vehicles using a pavement or bridge"
+},
+{
+"id": "civil_engineering-0177",
+"term": "trench",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a long narrow excavation in the ground"
+},
+{
+"id": "civil_engineering-0178",
+"term": "trenchless",
+"level": "C1",
+"pos": "adj",
+"definition_en": "constructed or installed with little or no open excavation"
+},
+{
+"id": "civil_engineering-0179",
+"term": "truss",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a triangulated framework that carries loads through axial members"
+},
+{
+"id": "civil_engineering-0180",
+"term": "tunnel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an underground or underwater passage"
+},
+{
+"id": "civil_engineering-0181",
+"term": "turbidity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "cloudiness in water caused by suspended particles"
+},
+{
+"id": "civil_engineering-0182",
+"term": "underpinning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "work that strengthens or extends the foundation of an existing structure"
+},
+{
+"id": "civil_engineering-0183",
+"term": "urban drainage",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the management and conveyance of water in built-up areas"
+},
+{
+"id": "civil_engineering-0184",
+"term": "utility",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a service infrastructure such as water, power, gas, or telecommunications"
+},
+{
+"id": "civil_engineering-0185",
+"term": "vault",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an arched roof or a below-ground chamber with a roof or ceiling"
+},
+{
+"id": "civil_engineering-0186",
+"term": "vibration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "repeated oscillation about a position or state"
+},
+{
+"id": "civil_engineering-0187",
+"term": "void ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of void volume to solid volume in a soil"
+},
+{
+"id": "civil_engineering-0188",
+"term": "wall tie",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a connector that links leaves of a wall or masonry to another element"
+},
+{
+"id": "civil_engineering-0189",
+"term": "water table",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the upper surface of the saturated groundwater zone"
+},
+{
+"id": "civil_engineering-0190",
+"term": "waterproofing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "treatment that prevents or limits water penetration"
+},
+{
+"id": "civil_engineering-0191",
+"term": "watershed",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an area draining to a common outlet"
+},
+{
+"id": "civil_engineering-0192",
+"term": "welding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "joining materials by heat, pressure, or both"
+},
+{
+"id": "civil_engineering-0193",
+"term": "weir",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a low barrier across a channel used to control or measure flow"
+},
+{
+"id": "civil_engineering-0194",
+"term": "workability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ease with which a material can be mixed, placed, and finished"
+},
+{
+"id": "civil_engineering-0195",
+"term": "yield strength",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the stress at which a material begins significant permanent deformation"
+},
+{
+"id": "civil_engineering-0196",
+"term": "zoning",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the division of land into areas with specified permitted uses"
+},
+{
+"id": "civil_engineering-0197",
+"term": "annual exceedance probability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the chance that a specified event magnitude will be exceeded in one year"
+},
+{
+"id": "civil_engineering-0198",
+"term": "borehole",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a drilled hole used to investigate or access soil, rock, or groundwater"
+},
+{
+"id": "civil_engineering-0199",
+"term": "buckling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "sudden bending instability of a slender member under compression"
+},
+{
+"id": "civil_engineering-0200",
+"term": "catchment",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an area from which water drains to a common point"
+},
+{
+"id": "civil_engineering-0201",
+"term": "consolidation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "gradual compression of saturated soil as pore water is expelled"
+},
+{
+"id": "civil_engineering-0202",
+"term": "cutoff wall",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a low-permeability barrier that limits groundwater or seepage flow"
+},
+{
+"id": "civil_engineering-0203",
+"term": "design life",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the planned period during which a facility is expected to perform its function"
+},
+{
+"id": "civil_engineering-0204",
+"term": "ductility",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of a material to deform substantially before fracture"
+},
+{
+"id": "civil_engineering-0205",
+"term": "easement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a right to use a defined strip of land for access or infrastructure"
+},
+{
+"id": "civil_engineering-0206",
+"term": "freeway",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a controlled-access road intended for high-speed traffic"
+},
+{
+"id": "civil_engineering-0207",
+"term": "hydraulic gradient",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the change in hydraulic head per unit distance in a flow direction"
+},
+{
+"id": "civil_engineering-0208",
+"term": "liquefaction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "loss of soil strength when saturated soil behaves temporarily like a fluid"
+},
+{
+"id": "civil_engineering-0209",
+"term": "permeability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability of a material to allow fluid to pass through its connected pores"
+},
+{
+"id": "civil_engineering-0210",
+"term": "screed",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a layer or tool used to level and finish a surface"
+}
+]
+}

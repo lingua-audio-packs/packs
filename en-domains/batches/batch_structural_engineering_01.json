@@ -1,0 +1,735 @@
+{
+"domain": "structural_engineering",
+"batch": 1,
+"of": 3,
+"terms": [
+{
+"id": "structural_engineering-0001",
+"term": "beam",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a horizontal structural member that carries loads primarily by bending"
+},
+{
+"id": "structural_engineering-0002",
+"term": "column",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vertical structural member that carries mainly axial compression"
+},
+{
+"id": "structural_engineering-0003",
+"term": "truss",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a triangulated framework of straight members used to carry loads"
+},
+{
+"id": "structural_engineering-0004",
+"term": "girder",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a large beam that supports other beams or a deck"
+},
+{
+"id": "structural_engineering-0005",
+"term": "joist",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a closely spaced horizontal member supporting a floor or ceiling"
+},
+{
+"id": "structural_engineering-0006",
+"term": "rafter",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an inclined roof member supporting the roof covering"
+},
+{
+"id": "structural_engineering-0007",
+"term": "purlin",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a longitudinal roof member supporting rafters or roof sheeting"
+},
+{
+"id": "structural_engineering-0008",
+"term": "lintel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a horizontal member spanning an opening in a wall"
+},
+{
+"id": "structural_engineering-0009",
+"term": "sill",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a horizontal member at the base of an opening or wall"
+},
+{
+"id": "structural_engineering-0010",
+"term": "stud",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vertical wall member in a framed structure"
+},
+{
+"id": "structural_engineering-0011",
+"term": "post",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vertical member used to support a structure"
+},
+{
+"id": "structural_engineering-0012",
+"term": "strut",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a member designed mainly to resist compression"
+},
+{
+"id": "structural_engineering-0013",
+"term": "tie",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a member designed mainly to resist tension"
+},
+{
+"id": "structural_engineering-0014",
+"term": "brace",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a member that increases a frame's resistance to lateral movement"
+},
+{
+"id": "structural_engineering-0015",
+"term": "bracing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an arrangement of members that stabilizes a structure"
+},
+{
+"id": "structural_engineering-0016",
+"term": "frame",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an assembled system of structural members"
+},
+{
+"id": "structural_engineering-0017",
+"term": "portal frame",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a rigid frame with moment-resisting joints, often used for wide spaces"
+},
+{
+"id": "structural_engineering-0018",
+"term": "moment frame",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a frame designed to resist lateral loads through joint flexure"
+},
+{
+"id": "structural_engineering-0019",
+"term": "space frame",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a three-dimensional framework of interconnected members"
+},
+{
+"id": "structural_engineering-0020",
+"term": "composite frame",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a frame in which members or materials act together structurally"
+},
+{
+"id": "structural_engineering-0021",
+"term": "shear wall",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wall designed to resist lateral shear and overturning"
+},
+{
+"id": "structural_engineering-0022",
+"term": "retaining wall",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wall that holds back soil or other material"
+},
+{
+"id": "structural_engineering-0023",
+"term": "diaphragm",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a floor or roof element that transfers lateral forces to vertical resisting elements"
+},
+{
+"id": "structural_engineering-0024",
+"term": "load-bearing wall",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wall that carries structural loads above it"
+},
+{
+"id": "structural_engineering-0025",
+"term": "curtain wall",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a non-load-bearing external wall attached to a building frame"
+},
+{
+"id": "structural_engineering-0026",
+"term": "partition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a dividing wall that normally carries no primary structural load"
+},
+{
+"id": "structural_engineering-0027",
+"term": "foundation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the part of a structure that transfers loads to the ground"
+},
+{
+"id": "structural_engineering-0028",
+"term": "footing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an enlarged base that spreads a column or wall load into soil"
+},
+{
+"id": "structural_engineering-0029",
+"term": "strip footing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a continuous footing supporting a wall or line of columns"
+},
+{
+"id": "structural_engineering-0030",
+"term": "pad footing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an isolated footing supporting one column or pier"
+},
+{
+"id": "structural_engineering-0031",
+"term": "raft foundation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a large slab foundation supporting many columns or walls"
+},
+{
+"id": "structural_engineering-0032",
+"term": "pile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a deep foundation member transferring load to stronger soil or rock"
+},
+{
+"id": "structural_engineering-0033",
+"term": "piled foundation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a foundation system supported by multiple piles"
+},
+{
+"id": "structural_engineering-0034",
+"term": "caisson",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a watertight chamber or deep foundation unit used in construction"
+},
+{
+"id": "structural_engineering-0035",
+"term": "pier",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a vertical support, especially for a bridge or wall"
+},
+{
+"id": "structural_engineering-0036",
+"term": "abutment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a structure supporting the end of a bridge and retaining approach soil"
+},
+{
+"id": "structural_engineering-0037",
+"term": "bearing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device or contact surface that transfers load while allowing specified movement"
+},
+{
+"id": "structural_engineering-0038",
+"term": "base plate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a plate that spreads a column load onto its support"
+},
+{
+"id": "structural_engineering-0039",
+"term": "anchor bolt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a bolt fixed into concrete or masonry to secure a structural element"
+},
+{
+"id": "structural_engineering-0040",
+"term": "anchor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that transfers tension or restraint into a supporting material"
+},
+{
+"id": "structural_engineering-0041",
+"term": "concrete",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a cement-based composite material containing aggregate and water"
+},
+{
+"id": "structural_engineering-0042",
+"term": "reinforced concrete",
+"level": "B2",
+"pos": "noun",
+"definition_en": "concrete containing reinforcement to resist tensile effects"
+},
+{
+"id": "structural_engineering-0043",
+"term": "prestressed concrete",
+"level": "C1",
+"pos": "noun",
+"definition_en": "concrete given intentional internal stress before service loading"
+},
+{
+"id": "structural_engineering-0044",
+"term": "post-tensioning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "prestressing applied after concrete has hardened"
+},
+{
+"id": "structural_engineering-0045",
+"term": "pre-tensioning",
+"level": "C1",
+"pos": "noun",
+"definition_en": "prestressing applied before concrete has hardened"
+},
+{
+"id": "structural_engineering-0046",
+"term": "cement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a binder that hardens and binds aggregate in concrete"
+},
+{
+"id": "structural_engineering-0047",
+"term": "aggregate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "granular material such as sand or stone used in concrete"
+},
+{
+"id": "structural_engineering-0048",
+"term": "mortar",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a workable binder mixture used to join masonry units"
+},
+{
+"id": "structural_engineering-0049",
+"term": "grout",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a flowable cementitious material used to fill gaps or bond elements"
+},
+{
+"id": "structural_engineering-0050",
+"term": "admixture",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a material added to concrete to modify a property"
+},
+{
+"id": "structural_engineering-0051",
+"term": "formwork",
+"level": "B2",
+"pos": "noun",
+"definition_en": "temporary moulds that shape and support fresh concrete"
+},
+{
+"id": "structural_engineering-0052",
+"term": "shuttering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary panels used as formwork for concrete"
+},
+{
+"id": "structural_engineering-0053",
+"term": "curing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "maintaining moisture and temperature so concrete can gain strength"
+},
+{
+"id": "structural_engineering-0054",
+"term": "hydration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the chemical reaction of cement with water"
+},
+{
+"id": "structural_engineering-0055",
+"term": "workability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ease with which fresh concrete can be mixed, placed, and compacted"
+},
+{
+"id": "structural_engineering-0056",
+"term": "slump",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a measure of the consistency of fresh concrete"
+},
+{
+"id": "structural_engineering-0057",
+"term": "segregation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "separation of concrete constituents during handling or placement"
+},
+{
+"id": "structural_engineering-0058",
+"term": "bleeding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the upward movement of water in freshly placed concrete"
+},
+{
+"id": "structural_engineering-0059",
+"term": "shrinkage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reduction in material volume, often as concrete dries"
+},
+{
+"id": "structural_engineering-0060",
+"term": "creep",
+"level": "C1",
+"pos": "noun",
+"definition_en": "time-dependent deformation under sustained load"
+},
+{
+"id": "structural_engineering-0061",
+"term": "carbonation",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a reaction in concrete that reduces its alkalinity through carbon dioxide"
+},
+{
+"id": "structural_engineering-0062",
+"term": "corrosion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "deterioration of metal through chemical or electrochemical reaction"
+},
+{
+"id": "structural_engineering-0063",
+"term": "spalling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "breaking away of surface concrete or masonry"
+},
+{
+"id": "structural_engineering-0064",
+"term": "reinforcement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "steel or other material placed to resist tensile or shear effects"
+},
+{
+"id": "structural_engineering-0065",
+"term": "rebar",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a steel reinforcing bar embedded in concrete"
+},
+{
+"id": "structural_engineering-0066",
+"term": "reinforcing mesh",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a grid of reinforcing bars or wires used in concrete"
+},
+{
+"id": "structural_engineering-0067",
+"term": "stirrup",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a closed reinforcement link resisting shear in a concrete beam"
+},
+{
+"id": "structural_engineering-0068",
+"term": "tendon",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a high-strength element used to apply or carry prestress"
+},
+{
+"id": "structural_engineering-0069",
+"term": "cover",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the thickness of concrete between reinforcement and the surface"
+},
+{
+"id": "structural_engineering-0070",
+"term": "development length",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the length needed to transfer reinforcement force into concrete"
+},
+{
+"id": "structural_engineering-0071",
+"term": "lap splice",
+"level": "C1",
+"pos": "noun",
+"definition_en": "an overlap used to transfer force between reinforcement bars"
+},
+{
+"id": "structural_engineering-0072",
+"term": "steel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an iron-based alloy widely used for structural members"
+},
+{
+"id": "structural_engineering-0073",
+"term": "structural steel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "steel manufactured and shaped for load-bearing construction"
+},
+{
+"id": "structural_engineering-0074",
+"term": "rolled section",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a steel section formed by passing material through rollers"
+},
+{
+"id": "structural_engineering-0075",
+"term": "I-section",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a section with flanges and a web resembling the letter I"
+},
+{
+"id": "structural_engineering-0076",
+"term": "H-section",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wide-flange structural section resembling the letter H"
+},
+{
+"id": "structural_engineering-0077",
+"term": "box section",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a hollow rectangular structural section"
+},
+{
+"id": "structural_engineering-0078",
+"term": "angle section",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an L-shaped structural steel section"
+},
+{
+"id": "structural_engineering-0079",
+"term": "channel section",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a U- or C-shaped structural steel section"
+},
+{
+"id": "structural_engineering-0080",
+"term": "plate girder",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a girder built from plates joined to form a deep web and flanges"
+},
+{
+"id": "structural_engineering-0081",
+"term": "steel plate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a flat steel product used as a structural element or connection component"
+},
+{
+"id": "structural_engineering-0082",
+"term": "flange",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a projecting part of a section that contributes to bending resistance"
+},
+{
+"id": "structural_engineering-0083",
+"term": "web",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the central plate of a beam or girder connecting its flanges"
+},
+{
+"id": "structural_engineering-0084",
+"term": "stiffener",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a plate or member added to prevent local deformation"
+},
+{
+"id": "structural_engineering-0085",
+"term": "gusset plate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a plate connecting members at a truss or frame joint"
+},
+{
+"id": "structural_engineering-0086",
+"term": "splice plate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a plate used to join two structural members"
+},
+{
+"id": "structural_engineering-0087",
+"term": "bolt",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a threaded fastener used to connect structural components"
+},
+{
+"id": "structural_engineering-0088",
+"term": "high-strength bolt",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bolt specified for high tensile capacity in structural connections"
+},
+{
+"id": "structural_engineering-0089",
+"term": "washer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a plate or ring placed under a bolt head or nut"
+},
+{
+"id": "structural_engineering-0090",
+"term": "nut",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a threaded fastener tightened onto a bolt"
+},
+{
+"id": "structural_engineering-0091",
+"term": "weld",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a permanent joint formed by fusing materials"
+},
+{
+"id": "structural_engineering-0092",
+"term": "fillet weld",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a weld with a roughly triangular cross-section at an inside corner"
+},
+{
+"id": "structural_engineering-0093",
+"term": "groove weld",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a weld placed in a groove between joined members"
+},
+{
+"id": "structural_engineering-0094",
+"term": "welding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the process of joining materials by heat, pressure, or both"
+},
+{
+"id": "structural_engineering-0095",
+"term": "connection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a joint that transfers force or movement between members"
+},
+{
+"id": "structural_engineering-0096",
+"term": "moment connection",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a connection designed to transfer bending moment as well as shear"
+},
+{
+"id": "structural_engineering-0097",
+"term": "pinned connection",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a connection idealized as allowing rotation while transferring force"
+},
+{
+"id": "structural_engineering-0098",
+"term": "rigid connection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a connection that restrains relative rotation"
+},
+{
+"id": "structural_engineering-0099",
+"term": "slip-critical connection",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bolted connection designed to prevent slip at its faying surfaces"
+},
+{
+"id": "structural_engineering-0100",
+"term": "shear key",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a projecting element that resists sliding shear"
+},
+{
+"id": "structural_engineering-0101",
+"term": "load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force or weight applied to a structure"
+},
+{
+"id": "structural_engineering-0102",
+"term": "dead load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the permanent weight of a structure and its fixed components"
+},
+{
+"id": "structural_engineering-0103",
+"term": "live load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a variable load from occupants, furniture, vehicles, or movable objects"
+},
+{
+"id": "structural_engineering-0104",
+"term": "dynamic load",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a load that changes with time or causes acceleration"
+}
+]
+}

@@ -1,0 +1,826 @@
+{
+"domain": "chemistry",
+"batch": 1,
+"of": 3,
+"terms": [
+{
+"id": "chemistry-0001",
+"term": "atom",
+"level": "B1",
+"pos": "noun",
+"definition_en": "the smallest unit of an element that retains its chemical identity"
+},
+{
+"id": "chemistry-0002",
+"term": "molecule",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a group of atoms joined by chemical bonds"
+},
+{
+"id": "chemistry-0003",
+"term": "element",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a substance made of atoms with the same number of protons"
+},
+{
+"id": "chemistry-0004",
+"term": "compound",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a substance formed when two or more elements combine chemically"
+},
+{
+"id": "chemistry-0005",
+"term": "mixture",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a physical combination of substances that are not chemically joined"
+},
+{
+"id": "chemistry-0006",
+"term": "solution",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a homogeneous mixture in which one substance is dissolved in another"
+},
+{
+"id": "chemistry-0007",
+"term": "solute",
+"level": "B1",
+"pos": "noun",
+"definition_en": "the substance dissolved in a solution"
+},
+{
+"id": "chemistry-0008",
+"term": "solvent",
+"level": "B1",
+"pos": "noun",
+"definition_en": "the substance that dissolves a solute"
+},
+{
+"id": "chemistry-0009",
+"term": "acid",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a substance that can donate a proton or increase hydrogen-ion concentration"
+},
+{
+"id": "chemistry-0010",
+"term": "base",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a substance that can accept a proton or produce hydroxide ions in water"
+},
+{
+"id": "chemistry-0011",
+"term": "salt",
+"level": "B1",
+"pos": "noun",
+"definition_en": "an ionic compound formed from positive and negative ions"
+},
+{
+"id": "chemistry-0012",
+"term": "metal",
+"level": "B1",
+"pos": "noun",
+"definition_en": "an element that usually conducts heat and electricity well"
+},
+{
+"id": "chemistry-0013",
+"term": "nonmetal",
+"level": "B1",
+"pos": "noun",
+"definition_en": "an element that generally lacks metallic properties"
+},
+{
+"id": "chemistry-0014",
+"term": "ion",
+"level": "B1",
+"pos": "noun",
+"definition_en": "an atom or molecule with a net electric charge"
+},
+{
+"id": "chemistry-0015",
+"term": "isotope",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a form of an element with a different number of neutrons"
+},
+{
+"id": "chemistry-0016",
+"term": "reaction",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a chemical process in which substances are transformed"
+},
+{
+"id": "chemistry-0017",
+"term": "product",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a substance formed in a chemical reaction"
+},
+{
+"id": "chemistry-0018",
+"term": "reactant",
+"level": "B1",
+"pos": "noun",
+"definition_en": "a substance consumed in a chemical reaction"
+},
+{
+"id": "chemistry-0019",
+"term": "bond",
+"level": "B1",
+"pos": "noun",
+"definition_en": "an attractive force that holds atoms or ions together"
+},
+{
+"id": "chemistry-0020",
+"term": "proton",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a positively charged particle in an atomic nucleus"
+},
+{
+"id": "chemistry-0021",
+"term": "neutron",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an uncharged particle in an atomic nucleus"
+},
+{
+"id": "chemistry-0022",
+"term": "electron",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a negatively charged particle associated with an atom"
+},
+{
+"id": "chemistry-0023",
+"term": "nucleus",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the dense central region of an atom"
+},
+{
+"id": "chemistry-0024",
+"term": "orbital",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a region where an electron is likely to be found"
+},
+{
+"id": "chemistry-0025",
+"term": "valence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the combining capacity of an atom, often related to its outer electrons"
+},
+{
+"id": "chemistry-0026",
+"term": "cation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a positively charged ion"
+},
+{
+"id": "chemistry-0027",
+"term": "anion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a negatively charged ion"
+},
+{
+"id": "chemistry-0028",
+"term": "electrolyte",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that forms mobile ions in solution or when molten"
+},
+{
+"id": "chemistry-0029",
+"term": "catalyst",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that changes reaction rate without being consumed overall"
+},
+{
+"id": "chemistry-0030",
+"term": "enzyme",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a biological catalyst, usually a protein"
+},
+{
+"id": "chemistry-0031",
+"term": "inhibitor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that slows or prevents a chemical reaction"
+},
+{
+"id": "chemistry-0032",
+"term": "equilibrium",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a state in which opposing chemical processes occur at equal rates"
+},
+{
+"id": "chemistry-0033",
+"term": "kinetics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of reaction rates and their mechanisms"
+},
+{
+"id": "chemistry-0034",
+"term": "thermodynamics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of energy and heat changes in chemical systems"
+},
+{
+"id": "chemistry-0035",
+"term": "enthalpy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a thermodynamic quantity related to heat change at constant pressure"
+},
+{
+"id": "chemistry-0036",
+"term": "entropy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a measure related to energy dispersal or the number of possible arrangements"
+},
+{
+"id": "chemistry-0037",
+"term": "activation energy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the minimum energy needed for a reaction to begin"
+},
+{
+"id": "chemistry-0038",
+"term": "concentration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the amount of a substance in a given volume or amount of mixture"
+},
+{
+"id": "chemistry-0039",
+"term": "molarity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the number of moles of solute per litre of solution"
+},
+{
+"id": "chemistry-0040",
+"term": "molality",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the number of moles of solute per kilogram of solvent"
+},
+{
+"id": "chemistry-0041",
+"term": "mole fraction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ratio of a component’s amount to the total amount of substance"
+},
+{
+"id": "chemistry-0042",
+"term": "mole",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the SI amount of substance containing a specified number of entities"
+},
+{
+"id": "chemistry-0043",
+"term": "molar mass",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the mass of one mole of a substance"
+},
+{
+"id": "chemistry-0044",
+"term": "pH",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a logarithmic measure of hydrogen-ion activity in a solution"
+},
+{
+"id": "chemistry-0045",
+"term": "buffer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a solution that resists large changes in pH"
+},
+{
+"id": "chemistry-0046",
+"term": "precipitate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a solid that forms from a solution during a reaction"
+},
+{
+"id": "chemistry-0047",
+"term": "precipitation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the formation of a solid from a solution"
+},
+{
+"id": "chemistry-0048",
+"term": "solubility",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the maximum amount of a substance that dissolves under specified conditions"
+},
+{
+"id": "chemistry-0049",
+"term": "miscibility",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability of liquids to mix in all proportions"
+},
+{
+"id": "chemistry-0050",
+"term": "polarity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "unequal distribution of charge within a bond or molecule"
+},
+{
+"id": "chemistry-0051",
+"term": "dipole",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a separation of positive and negative charge"
+},
+{
+"id": "chemistry-0052",
+"term": "hydrogen bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an attraction involving hydrogen and an electronegative atom"
+},
+{
+"id": "chemistry-0053",
+"term": "ionic bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "electrostatic attraction between oppositely charged ions"
+},
+{
+"id": "chemistry-0054",
+"term": "covalent bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a bond formed by sharing electron pairs"
+},
+{
+"id": "chemistry-0055",
+"term": "metallic bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "attraction between metal ions and delocalized electrons"
+},
+{
+"id": "chemistry-0056",
+"term": "oxidation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loss of electrons or increase in oxidation state"
+},
+{
+"id": "chemistry-0057",
+"term": "reduction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "gain of electrons or decrease in oxidation state"
+},
+{
+"id": "chemistry-0058",
+"term": "redox",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reaction involving oxidation and reduction together"
+},
+{
+"id": "chemistry-0059",
+"term": "oxidizing agent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that causes another substance to be oxidized"
+},
+{
+"id": "chemistry-0060",
+"term": "reducing agent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that causes another substance to be reduced"
+},
+{
+"id": "chemistry-0061",
+"term": "oxidation state",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the formal charge assigned to an atom in a compound"
+},
+{
+"id": "chemistry-0062",
+"term": "stoichiometry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the quantitative relationship between substances in a reaction"
+},
+{
+"id": "chemistry-0063",
+"term": "limiting reagent",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the reactant that is consumed first and limits product formation"
+},
+{
+"id": "chemistry-0064",
+"term": "yield",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the amount of product obtained from a reaction"
+},
+{
+"id": "chemistry-0065",
+"term": "selectivity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the preference of a reaction for forming one product over others"
+},
+{
+"id": "chemistry-0066",
+"term": "mechanism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the sequence of elementary steps in a chemical reaction"
+},
+{
+"id": "chemistry-0067",
+"term": "intermediate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a species formed and consumed during a reaction mechanism"
+},
+{
+"id": "chemistry-0068",
+"term": "transition state",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a high-energy arrangement between reactants and products"
+},
+{
+"id": "chemistry-0069",
+"term": "organic chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of carbon-containing compounds"
+},
+{
+"id": "chemistry-0070",
+"term": "inorganic chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of compounds outside the main scope of organic chemistry"
+},
+{
+"id": "chemistry-0071",
+"term": "analytical chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of identifying and measuring chemical substances"
+},
+{
+"id": "chemistry-0072",
+"term": "physical chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of physical principles governing chemical systems"
+},
+{
+"id": "chemistry-0073",
+"term": "biochemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of chemical processes in living systems"
+},
+{
+"id": "chemistry-0074",
+"term": "polymer chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of polymers and their formation and properties"
+},
+{
+"id": "chemistry-0075",
+"term": "nuclear chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of chemical effects and transformations involving atomic nuclei"
+},
+{
+"id": "chemistry-0076",
+"term": "coordination chemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of compounds containing a central atom bound to ligands"
+},
+{
+"id": "chemistry-0077",
+"term": "functional group",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a group of atoms responsible for characteristic chemical behavior"
+},
+{
+"id": "chemistry-0078",
+"term": "hydrocarbon",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compound made only of hydrogen and carbon"
+},
+{
+"id": "chemistry-0079",
+"term": "alkane",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a saturated hydrocarbon containing only single carbon-carbon bonds"
+},
+{
+"id": "chemistry-0080",
+"term": "alkene",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a hydrocarbon containing at least one carbon-carbon double bond"
+},
+{
+"id": "chemistry-0081",
+"term": "alkyne",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a hydrocarbon containing at least one carbon-carbon triple bond"
+},
+{
+"id": "chemistry-0082",
+"term": "arene",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an aromatic hydrocarbon"
+},
+{
+"id": "chemistry-0083",
+"term": "aromatic compound",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compound containing a stabilized aromatic ring system"
+},
+{
+"id": "chemistry-0084",
+"term": "alcohol",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound containing a hydroxyl group attached to carbon"
+},
+{
+"id": "chemistry-0085",
+"term": "phenol",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an aromatic compound with a hydroxyl group attached to the ring"
+},
+{
+"id": "chemistry-0086",
+"term": "ether",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound with an oxygen atom between two carbon groups"
+},
+{
+"id": "chemistry-0087",
+"term": "aldehyde",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound containing a terminal carbonyl group"
+},
+{
+"id": "chemistry-0088",
+"term": "ketone",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound containing a carbonyl group between carbon groups"
+},
+{
+"id": "chemistry-0089",
+"term": "carboxylic acid",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound containing a carboxyl group"
+},
+{
+"id": "chemistry-0090",
+"term": "ester",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compound commonly formed from an acid and an alcohol, with an ester group"
+},
+{
+"id": "chemistry-0091",
+"term": "amide",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compound containing a nitrogen bonded to a carbonyl carbon"
+},
+{
+"id": "chemistry-0092",
+"term": "amine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic derivative of ammonia containing a nitrogen atom"
+},
+{
+"id": "chemistry-0093",
+"term": "nitrile",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound containing a carbon-nitrogen triple bond"
+},
+{
+"id": "chemistry-0094",
+"term": "thiol",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an organic compound containing a sulfhydryl group"
+},
+{
+"id": "chemistry-0095",
+"term": "halide",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a compound containing a halogen or halide ion"
+},
+{
+"id": "chemistry-0096",
+"term": "alkyl group",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a univalent group derived from an alkane by removing hydrogen"
+},
+{
+"id": "chemistry-0097",
+"term": "isomer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "one of two or more compounds with the same formula but different structures"
+},
+{
+"id": "chemistry-0098",
+"term": "stereoisomer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an isomer differing in three-dimensional arrangement"
+},
+{
+"id": "chemistry-0099",
+"term": "enantiomer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "one of a pair of non-superimposable mirror-image molecules"
+},
+{
+"id": "chemistry-0100",
+"term": "diastereomer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a stereoisomer that is not an enantiomer"
+},
+{
+"id": "chemistry-0101",
+"term": "racemate",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a mixture containing equal amounts of two enantiomers"
+},
+{
+"id": "chemistry-0102",
+"term": "chirality",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the property of not being superimposable on a mirror image"
+},
+{
+"id": "chemistry-0103",
+"term": "stereochemistry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of three-dimensional arrangement in molecules"
+},
+{
+"id": "chemistry-0104",
+"term": "resonance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "delocalization represented by alternative contributing structures"
+},
+{
+"id": "chemistry-0105",
+"term": "conjugation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "overlapping p orbitals across adjacent multiple bonds"
+},
+{
+"id": "chemistry-0106",
+"term": "substitution",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reaction in which one atom or group replaces another"
+},
+{
+"id": "chemistry-0107",
+"term": "addition",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reaction in which atoms or groups add across a multiple bond"
+},
+{
+"id": "chemistry-0108",
+"term": "elimination",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reaction that removes groups to form a multiple bond"
+},
+{
+"id": "chemistry-0109",
+"term": "hydrolysis",
+"level": "B2",
+"pos": "noun",
+"definition_en": "chemical cleavage by reaction with water"
+},
+{
+"id": "chemistry-0110",
+"term": "condensation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a reaction that joins molecules, often with loss of a small molecule"
+},
+{
+"id": "chemistry-0111",
+"term": "polymerization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the chemical process of joining monomers into a polymer"
+},
+{
+"id": "chemistry-0112",
+"term": "monomer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a small molecule that can join with others to form a polymer"
+},
+{
+"id": "chemistry-0113",
+"term": "polymer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance made of repeating molecular units"
+},
+{
+"id": "chemistry-0114",
+"term": "copolymer",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a polymer made from two or more different monomers"
+},
+{
+"id": "chemistry-0115",
+"term": "cross-linking",
+"level": "B2",
+"pos": "noun",
+"definition_en": "formation of bonds between polymer chains"
+},
+{
+"id": "chemistry-0116",
+"term": "isomerization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "conversion of a compound into an isomer"
+},
+{
+"id": "chemistry-0117",
+"term": "derivatization",
+"level": "B2",
+"pos": "noun",
+"definition_en": "chemical conversion of a compound into a derivative"
+}
+]
+}

@@ -1,0 +1,707 @@
+{
+"domain": "mechanical_engineering",
+"batch": 2,
+"of": 2,
+"terms": [
+{
+"id": "mechanical_engineering-0101",
+"term": "kinematics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of motion without considering its causes"
+},
+{
+"id": "mechanical_engineering-0102",
+"term": "kinetic energy",
+"level": "B2",
+"pos": "noun",
+"definition_en": "energy associated with motion"
+},
+{
+"id": "mechanical_engineering-0103",
+"term": "knurling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a machining process that forms a patterned rough surface"
+},
+{
+"id": "mechanical_engineering-0104",
+"term": "laminar flow",
+"level": "C1",
+"pos": "noun",
+"definition_en": "fluid flow in smooth, orderly layers with little mixing"
+},
+{
+"id": "mechanical_engineering-0105",
+"term": "lathe",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine tool that rotates a workpiece against a cutting tool"
+},
+{
+"id": "mechanical_engineering-0106",
+"term": "leakage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "unintended escape of a fluid or gas through a gap or defect"
+},
+{
+"id": "mechanical_engineering-0107",
+"term": "lever",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a rigid bar that pivots about a fulcrum to transmit force"
+},
+{
+"id": "mechanical_engineering-0108",
+"term": "linear actuator",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a device that produces controlled motion along a straight line"
+},
+{
+"id": "mechanical_engineering-0109",
+"term": "lubricant",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a substance that reduces friction and wear between surfaces"
+},
+{
+"id": "mechanical_engineering-0110",
+"term": "lubrication",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the application of a lubricant to reduce friction and wear"
+},
+{
+"id": "mechanical_engineering-0111",
+"term": "machining",
+"level": "B2",
+"pos": "noun",
+"definition_en": "removing material with a cutting tool to produce a desired shape"
+},
+{
+"id": "mechanical_engineering-0112",
+"term": "manifold",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a chamber or pipe assembly that distributes or collects fluid"
+},
+{
+"id": "mechanical_engineering-0113",
+"term": "mass flow rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the mass of fluid passing a section per unit time"
+},
+{
+"id": "mechanical_engineering-0114",
+"term": "material fatigue",
+"level": "C1",
+"pos": "noun",
+"definition_en": "progressive damage from repeated stress cycles"
+},
+{
+"id": "mechanical_engineering-0115",
+"term": "mechanical advantage",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ratio of output force to input force in a machine"
+},
+{
+"id": "mechanical_engineering-0116",
+"term": "mechanical seal",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a seal that limits leakage between a rotating shaft and housing"
+},
+{
+"id": "mechanical_engineering-0117",
+"term": "mechanism",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an arrangement of linked parts that transmits or modifies motion"
+},
+{
+"id": "mechanical_engineering-0118",
+"term": "modulus of elasticity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of stress to strain in the elastic range"
+},
+{
+"id": "mechanical_engineering-0119",
+"term": "moment of inertia",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of resistance to angular acceleration about an axis"
+},
+{
+"id": "mechanical_engineering-0120",
+"term": "motor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that converts energy into mechanical motion"
+},
+{
+"id": "mechanical_engineering-0121",
+"term": "milling",
+"level": "B2",
+"pos": "noun",
+"definition_en": "machining in which a rotating cutter removes material"
+},
+{
+"id": "mechanical_engineering-0122",
+"term": "momentum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the product of mass and velocity"
+},
+{
+"id": "mechanical_engineering-0123",
+"term": "natural frequency",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the frequency at which a system tends to vibrate freely"
+},
+{
+"id": "mechanical_engineering-0124",
+"term": "net positive suction head",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure head available at a pump inlet above vapor pressure"
+},
+{
+"id": "mechanical_engineering-0125",
+"term": "nozzle",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a shaped passage that directs or accelerates fluid flow"
+},
+{
+"id": "mechanical_engineering-0126",
+"term": "numerical control",
+"level": "C1",
+"pos": "noun",
+"definition_en": "machine control using coded numerical instructions"
+},
+{
+"id": "mechanical_engineering-0127",
+"term": "oil seal",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a seal that prevents lubricant from escaping around a shaft"
+},
+{
+"id": "mechanical_engineering-0128",
+"term": "orifice",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a small opening that restricts or meters fluid flow"
+},
+{
+"id": "mechanical_engineering-0129",
+"term": "oscillation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "repeated movement about an equilibrium position"
+},
+{
+"id": "mechanical_engineering-0130",
+"term": "output shaft",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a shaft that delivers torque from a machine to its load"
+},
+{
+"id": "mechanical_engineering-0131",
+"term": "overhaul",
+"level": "B2",
+"pos": "verb",
+"definition_en": "to inspect, repair, and restore a machine comprehensively"
+},
+{
+"id": "mechanical_engineering-0132",
+"term": "permeability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability of a material to allow a fluid to pass through it"
+},
+{
+"id": "mechanical_engineering-0133",
+"term": "piston",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a sliding component that moves inside a cylinder"
+},
+{
+"id": "mechanical_engineering-0134",
+"term": "piston ring",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a ring fitted around a piston to seal and control oil"
+},
+{
+"id": "mechanical_engineering-0135",
+"term": "pitch",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the distance between corresponding points on adjacent threads or teeth"
+},
+{
+"id": "mechanical_engineering-0136",
+"term": "plasma cutting",
+"level": "C1",
+"pos": "noun",
+"definition_en": "cutting metal with a high-temperature plasma jet"
+},
+{
+"id": "mechanical_engineering-0137",
+"term": "pneumatics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the engineering use of compressed gas to transmit power"
+},
+{
+"id": "mechanical_engineering-0138",
+"term": "Poisson's ratio",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of transverse strain to axial strain in a material"
+},
+{
+"id": "mechanical_engineering-0139",
+"term": "power",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rate at which work is done or energy is transferred"
+},
+{
+"id": "mechanical_engineering-0140",
+"term": "pressure",
+"level": "B2",
+"pos": "noun",
+"definition_en": "force distributed over a unit area"
+},
+{
+"id": "mechanical_engineering-0141",
+"term": "pressure drop",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the decrease in pressure along a flow path"
+},
+{
+"id": "mechanical_engineering-0142",
+"term": "pressure vessel",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a container designed to hold fluid at a pressure different from ambient"
+},
+{
+"id": "mechanical_engineering-0143",
+"term": "process control",
+"level": "C1",
+"pos": "noun",
+"definition_en": "automatic regulation of process variables such as temperature or pressure"
+},
+{
+"id": "mechanical_engineering-0144",
+"term": "pump",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that adds energy to move a liquid or gas"
+},
+{
+"id": "mechanical_engineering-0145",
+"term": "pulley",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a wheel with a groove used with a belt or rope"
+},
+{
+"id": "mechanical_engineering-0146",
+"term": "quenching",
+"level": "C1",
+"pos": "noun",
+"definition_en": "rapid cooling used to alter the structure and hardness of a material"
+},
+{
+"id": "mechanical_engineering-0147",
+"term": "radiator",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a heat exchanger that releases heat to air or another fluid"
+},
+{
+"id": "mechanical_engineering-0148",
+"term": "reciprocating motion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "back-and-forth motion along a line"
+},
+{
+"id": "mechanical_engineering-0149",
+"term": "refrigeration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the removal of heat to maintain a lower temperature"
+},
+{
+"id": "mechanical_engineering-0150",
+"term": "relative humidity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ratio of water vapor present to the saturation amount at a temperature"
+},
+{
+"id": "mechanical_engineering-0151",
+"term": "relief valve",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a valve that opens to limit excessive pressure"
+},
+{
+"id": "mechanical_engineering-0152",
+"term": "resonance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "large oscillation caused when excitation matches a system frequency"
+},
+{
+"id": "mechanical_engineering-0153",
+"term": "Reynolds number",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dimensionless number comparing inertial and viscous effects in fluid flow"
+},
+{
+"id": "mechanical_engineering-0154",
+"term": "rigid body",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an ideal body whose shape does not change under loading"
+},
+{
+"id": "mechanical_engineering-0155",
+"term": "rivet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a permanent fastener formed by deforming a shank"
+},
+{
+"id": "mechanical_engineering-0156",
+"term": "roller bearing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a bearing that uses rollers between races to reduce friction"
+},
+{
+"id": "mechanical_engineering-0157",
+"term": "rotor",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the rotating part of a machine"
+},
+{
+"id": "mechanical_engineering-0158",
+"term": "roughness",
+"level": "B2",
+"pos": "noun",
+"definition_en": "small surface irregularities that affect contact or friction"
+},
+{
+"id": "mechanical_engineering-0159",
+"term": "safety factor",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio between a limiting capacity and a design demand"
+},
+{
+"id": "mechanical_engineering-0160",
+"term": "shaft",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a rotating member that transmits torque or power"
+},
+{
+"id": "mechanical_engineering-0161",
+"term": "shear force",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a force acting parallel to a surface or cross-section"
+},
+{
+"id": "mechanical_engineering-0162",
+"term": "shear stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "stress acting tangentially to a surface"
+},
+{
+"id": "mechanical_engineering-0163",
+"term": "sintering",
+"level": "C1",
+"pos": "noun",
+"definition_en": "heating compacted particles below melting point to form a solid mass"
+},
+{
+"id": "mechanical_engineering-0164",
+"term": "slip",
+"level": "B2",
+"pos": "noun",
+"definition_en": "relative motion between surfaces or a difference in speed in a drive"
+},
+{
+"id": "mechanical_engineering-0165",
+"term": "specific heat",
+"level": "C1",
+"pos": "noun",
+"definition_en": "heat required to raise the temperature of unit mass by one degree"
+},
+{
+"id": "mechanical_engineering-0166",
+"term": "spring",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an elastic component that stores and releases mechanical energy"
+},
+{
+"id": "mechanical_engineering-0167",
+"term": "stiffness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "resistance to deformation under load"
+},
+{
+"id": "mechanical_engineering-0168",
+"term": "strain",
+"level": "B2",
+"pos": "noun",
+"definition_en": "deformation expressed relative to original dimension"
+},
+{
+"id": "mechanical_engineering-0169",
+"term": "stress",
+"level": "B2",
+"pos": "noun",
+"definition_en": "internal force per unit area in a material"
+},
+{
+"id": "mechanical_engineering-0170",
+"term": "stress concentration",
+"level": "C1",
+"pos": "noun",
+"definition_en": "local increase in stress caused by a geometric discontinuity"
+},
+{
+"id": "mechanical_engineering-0171",
+"term": "stress–strain curve",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a graph showing material stress against strain"
+},
+{
+"id": "mechanical_engineering-0172",
+"term": "suction head",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure head measured at the suction side of a pump"
+},
+{
+"id": "mechanical_engineering-0173",
+"term": "supercharger",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a compressor that forces more air into an engine"
+},
+{
+"id": "mechanical_engineering-0174",
+"term": "tensile strength",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the maximum tensile stress a material can withstand"
+},
+{
+"id": "mechanical_engineering-0175",
+"term": "thermodynamics",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the study of heat, work, temperature, and energy"
+},
+{
+"id": "mechanical_engineering-0176",
+"term": "thermocouple",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a temperature sensor made from two dissimilar metals"
+},
+{
+"id": "mechanical_engineering-0177",
+"term": "thermal conductivity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a measure of how readily a material conducts heat"
+},
+{
+"id": "mechanical_engineering-0178",
+"term": "thermal expansion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "increase in dimensions caused by a rise in temperature"
+},
+{
+"id": "mechanical_engineering-0179",
+"term": "thrust",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a force directed along an axis, often to propel a body"
+},
+{
+"id": "mechanical_engineering-0180",
+"term": "torque",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the turning effect of a force about an axis"
+},
+{
+"id": "mechanical_engineering-0181",
+"term": "torsion",
+"level": "C1",
+"pos": "noun",
+"definition_en": "twisting deformation caused by an applied torque"
+},
+{
+"id": "mechanical_engineering-0182",
+"term": "turbine",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a machine that converts fluid energy into shaft power"
+},
+{
+"id": "mechanical_engineering-0183",
+"term": "turbulence",
+"level": "C1",
+"pos": "noun",
+"definition_en": "irregular unsteady fluid motion with strong mixing"
+},
+{
+"id": "mechanical_engineering-0184",
+"term": "ultrasonic testing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "inspection using high-frequency sound waves to detect flaws"
+},
+{
+"id": "mechanical_engineering-0185",
+"term": "universal joint",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a joint that transmits rotation between shafts at an angle"
+},
+{
+"id": "mechanical_engineering-0186",
+"term": "vacuum",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a space containing gas at pressure below atmospheric pressure"
+},
+{
+"id": "mechanical_engineering-0187",
+"term": "valve",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a device that controls, directs, or stops fluid flow"
+},
+{
+"id": "mechanical_engineering-0188",
+"term": "velocity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "speed in a specified direction"
+},
+{
+"id": "mechanical_engineering-0189",
+"term": "venturi",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a passage that accelerates flow through a narrowed section"
+},
+{
+"id": "mechanical_engineering-0190",
+"term": "viscosity",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a fluid's resistance to flow or shearing"
+},
+{
+"id": "mechanical_engineering-0191",
+"term": "vibration",
+"level": "B2",
+"pos": "noun",
+"definition_en": "oscillatory motion about an equilibrium position"
+},
+{
+"id": "mechanical_engineering-0192",
+"term": "volumetric flow rate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the volume of fluid passing a section per unit time"
+},
+{
+"id": "mechanical_engineering-0193",
+"term": "welding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "joining materials by heat, pressure, or both"
+},
+{
+"id": "mechanical_engineering-0194",
+"term": "wear",
+"level": "B2",
+"pos": "noun",
+"definition_en": "loss of material from surfaces during contact and motion"
+},
+{
+"id": "mechanical_engineering-0195",
+"term": "weld bead",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the deposited metal produced by one welding pass"
+},
+{
+"id": "mechanical_engineering-0196",
+"term": "weldability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ease with which a material can be welded to required quality"
+},
+{
+"id": "mechanical_engineering-0197",
+"term": "work hardening",
+"level": "C1",
+"pos": "noun",
+"definition_en": "strengthening caused by plastic deformation"
+},
+{
+"id": "mechanical_engineering-0198",
+"term": "yield strength",
+"level": "B2",
+"pos": "noun",
+"definition_en": "stress at which significant permanent deformation begins"
+},
+{
+"id": "mechanical_engineering-0199",
+"term": "Young's modulus",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ratio of tensile stress to tensile strain in the elastic range"
+},
+{
+"id": "mechanical_engineering-0200",
+"term": "zero error",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an instrument reading that is nonzero when the true input is zero"
+}
+]
+}

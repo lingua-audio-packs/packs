@@ -1,0 +1,721 @@
+{
+"domain": "diplomacy",
+"batch": 3,
+"of": 3,
+"terms": [
+{
+"id": "diplomacy-0209",
+"term": "customary international law",
+"level": "C1",
+"pos": "n",
+"definition_en": "international law arising from general state practice accepted as law"
+},
+{
+"id": "diplomacy-0210",
+"term": "treaty",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal written agreement between states or other subjects of international law"
+},
+{
+"id": "diplomacy-0211",
+"term": "convention",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal international agreement, often negotiated under an organization"
+},
+{
+"id": "diplomacy-0212",
+"term": "protocol",
+"level": "B2",
+"pos": "n",
+"definition_en": "an instrument that supplements or amends an international agreement"
+},
+{
+"id": "diplomacy-0213",
+"term": "accord",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal agreement between parties or states"
+},
+{
+"id": "diplomacy-0214",
+"term": "agreement",
+"level": "B2",
+"pos": "n",
+"definition_en": "a negotiated understanding accepted by the parties"
+},
+{
+"id": "diplomacy-0215",
+"term": "memorandum of understanding",
+"level": "B2",
+"pos": "n",
+"definition_en": "a document recording a shared understanding without necessarily being a treaty"
+},
+{
+"id": "diplomacy-0216",
+"term": "charter",
+"level": "B2",
+"pos": "n",
+"definition_en": "a founding document setting out an organization's purposes and rules"
+},
+{
+"id": "diplomacy-0217",
+"term": "statute",
+"level": "C1",
+"pos": "n",
+"definition_en": "a formal instrument establishing an institution or its governing rules"
+},
+{
+"id": "diplomacy-0218",
+"term": "instrument of ratification",
+"level": "C1",
+"pos": "n",
+"definition_en": "a formal document by which a state confirms consent to be bound"
+},
+{
+"id": "diplomacy-0219",
+"term": "signature",
+"level": "B2",
+"pos": "n",
+"definition_en": "the act by which an authorized representative signs an agreement"
+},
+{
+"id": "diplomacy-0220",
+"term": "ratification",
+"level": "C1",
+"pos": "n",
+"definition_en": "formal confirmation by a state of its consent to be bound by a treaty"
+},
+{
+"id": "diplomacy-0221",
+"term": "accession",
+"level": "C1",
+"pos": "n",
+"definition_en": "joining an existing treaty as a state that did not sign it initially"
+},
+{
+"id": "diplomacy-0222",
+"term": "entry into force",
+"level": "C1",
+"pos": "n",
+"definition_en": "the point at which an agreement becomes legally effective"
+},
+{
+"id": "diplomacy-0223",
+"term": "reservation",
+"level": "C1",
+"pos": "n",
+"definition_en": "a unilateral statement modifying how a state accepts a treaty obligation"
+},
+{
+"id": "diplomacy-0224",
+"term": "declaration",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal statement of a state's position or understanding"
+},
+{
+"id": "diplomacy-0225",
+"term": "interpretative declaration",
+"level": "C1",
+"pos": "n",
+"definition_en": "a statement explaining a state's understanding of an agreement"
+},
+{
+"id": "diplomacy-0226",
+"term": "amendment",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal change made to an agreement or instrument"
+},
+{
+"id": "diplomacy-0227",
+"term": "implementation",
+"level": "B2",
+"pos": "n",
+"definition_en": "the process of putting an agreement or decision into effect"
+},
+{
+"id": "diplomacy-0228",
+"term": "compliance",
+"level": "B2",
+"pos": "n",
+"definition_en": "acting in accordance with an obligation or agreement"
+},
+{
+"id": "diplomacy-0229",
+"term": "non-compliance",
+"level": "C1",
+"pos": "n",
+"definition_en": "failure to act in accordance with an obligation"
+},
+{
+"id": "diplomacy-0230",
+"term": "verification",
+"level": "B2",
+"pos": "n",
+"definition_en": "the process of checking whether commitments are being met"
+},
+{
+"id": "diplomacy-0231",
+"term": "monitoring mechanism",
+"level": "C1",
+"pos": "n",
+"definition_en": "an arrangement for observing and reporting compliance"
+},
+{
+"id": "diplomacy-0232",
+"term": "reporting obligation",
+"level": "C1",
+"pos": "n",
+"definition_en": "a duty to provide information required by an agreement"
+},
+{
+"id": "diplomacy-0233",
+"term": "review conference",
+"level": "C1",
+"pos": "n",
+"definition_en": "a conference held to assess and possibly update an agreement"
+},
+{
+"id": "diplomacy-0234",
+"term": "renewal",
+"level": "B2",
+"pos": "n",
+"definition_en": "the act of extending an agreement or arrangement"
+},
+{
+"id": "diplomacy-0235",
+"term": "withdrawal",
+"level": "B2",
+"pos": "n",
+"definition_en": "the act of formally leaving an agreement or organization"
+},
+{
+"id": "diplomacy-0236",
+"term": "termination clause",
+"level": "C1",
+"pos": "n",
+"definition_en": "a provision stating how an agreement may end"
+},
+{
+"id": "diplomacy-0237",
+"term": "sunset clause",
+"level": "C1",
+"pos": "n",
+"definition_en": "a provision causing a measure to expire at a specified time"
+},
+{
+"id": "diplomacy-0238",
+"term": "confidentiality",
+"level": "B2",
+"pos": "n",
+"definition_en": "the duty or practice of keeping information secret"
+},
+{
+"id": "diplomacy-0239",
+"term": "classified information",
+"level": "B2",
+"pos": "n",
+"definition_en": "information officially restricted from public access"
+},
+{
+"id": "diplomacy-0240",
+"term": "confidential channel",
+"level": "C1",
+"pos": "n",
+"definition_en": "a secure route for sensitive diplomatic communication"
+},
+{
+"id": "diplomacy-0241",
+"term": "leak",
+"level": "B2",
+"pos": "n",
+"definition_en": "the unauthorized disclosure of confidential information"
+},
+{
+"id": "diplomacy-0242",
+"term": "transparency",
+"level": "B2",
+"pos": "n",
+"definition_en": "openness that allows actions or information to be examined"
+},
+{
+"id": "diplomacy-0243",
+"term": "accountability",
+"level": "B2",
+"pos": "n",
+"definition_en": "responsibility to explain actions and accept consequences"
+},
+{
+"id": "diplomacy-0244",
+"term": "constructive ambiguity",
+"level": "C1",
+"pos": "n",
+"definition_en": "deliberately imprecise wording that permits different parties to accept a text"
+},
+{
+"id": "diplomacy-0245",
+"term": "ambiguity",
+"level": "B2",
+"pos": "n",
+"definition_en": "the quality of allowing more than one interpretation"
+},
+{
+"id": "diplomacy-0246",
+"term": "wording",
+"level": "B2",
+"pos": "n",
+"definition_en": "the particular choice and arrangement of words in a text"
+},
+{
+"id": "diplomacy-0247",
+"term": "formulation",
+"level": "C1",
+"pos": "n",
+"definition_en": "the precise expression of a policy or agreement"
+},
+{
+"id": "diplomacy-0248",
+"term": "provision",
+"level": "B2",
+"pos": "n",
+"definition_en": "a clause or requirement in an agreement"
+},
+{
+"id": "diplomacy-0249",
+"term": "clause",
+"level": "B2",
+"pos": "n",
+"definition_en": "a distinct section of a formal document"
+},
+{
+"id": "diplomacy-0250",
+"term": "preamble",
+"level": "C1",
+"pos": "n",
+"definition_en": "an introductory statement explaining an instrument's purpose"
+},
+{
+"id": "diplomacy-0251",
+"term": "operative paragraph",
+"level": "C1",
+"pos": "n",
+"definition_en": "a paragraph stating an action or decision in a formal resolution"
+},
+{
+"id": "diplomacy-0252",
+"term": "consensus",
+"level": "B2",
+"pos": "n",
+"definition_en": "general agreement reached without a formal vote"
+},
+{
+"id": "diplomacy-0253",
+"term": "unanimity",
+"level": "B2",
+"pos": "n",
+"definition_en": "complete agreement by all participants"
+},
+{
+"id": "diplomacy-0254",
+"term": "veto",
+"level": "B2",
+"pos": "n",
+"definition_en": "the power to block a decision"
+},
+{
+"id": "diplomacy-0255",
+"term": "abstention",
+"level": "B2",
+"pos": "n",
+"definition_en": "a decision not to vote for or against a proposal"
+},
+{
+"id": "diplomacy-0256",
+"term": "resolution",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal decision or expression of views by a body"
+},
+{
+"id": "diplomacy-0257",
+"term": "draft resolution",
+"level": "C1",
+"pos": "n",
+"definition_en": "a proposed text of a resolution before adoption"
+},
+{
+"id": "diplomacy-0258",
+"term": "joint communiqué",
+"level": "C1",
+"pos": "n",
+"definition_en": "a jointly issued official statement after talks"
+},
+{
+"id": "diplomacy-0259",
+"term": "working language",
+"level": "B2",
+"pos": "n",
+"definition_en": "a language used for routine work in an organization"
+},
+{
+"id": "diplomacy-0260",
+"term": "official language",
+"level": "B2",
+"pos": "n",
+"definition_en": "a language formally recognized for an institution's work"
+},
+{
+"id": "diplomacy-0261",
+"term": "protocol of precedence",
+"level": "C1",
+"pos": "n",
+"definition_en": "rules determining diplomatic rank and order"
+},
+{
+"id": "diplomacy-0262",
+"term": "diplomatic protocol",
+"level": "B2",
+"pos": "n",
+"definition_en": "customary rules governing official diplomatic conduct"
+},
+{
+"id": "diplomacy-0263",
+"term": "courtesy call",
+"level": "C1",
+"pos": "n",
+"definition_en": "a formal social visit made as a matter of diplomatic courtesy"
+},
+{
+"id": "diplomacy-0264",
+"term": "state dinner",
+"level": "B2",
+"pos": "n",
+"definition_en": "a formal dinner hosted for a visiting head of state"
+},
+{
+"id": "diplomacy-0265",
+"term": "flag state",
+"level": "C1",
+"pos": "n",
+"definition_en": "the state whose nationality a ship possesses"
+},
+{
+"id": "diplomacy-0266",
+"term": "nationality",
+"level": "B2",
+"pos": "n",
+"definition_en": "the legal membership of a person in a state"
+},
+{
+"id": "diplomacy-0267",
+"term": "dual nationality",
+"level": "B2",
+"pos": "n",
+"definition_en": "the status of holding citizenship in two states"
+},
+{
+"id": "diplomacy-0268",
+"term": "citizenship",
+"level": "B2",
+"pos": "n",
+"definition_en": "the legal status of being a member of a state"
+},
+{
+"id": "diplomacy-0269",
+"term": "consular assistance",
+"level": "B2",
+"pos": "n",
+"definition_en": "help provided by a consulate to its nationals abroad"
+},
+{
+"id": "diplomacy-0270",
+"term": "visa",
+"level": "B2",
+"pos": "n",
+"definition_en": "an official authorization to enter or remain in a country"
+},
+{
+"id": "diplomacy-0271",
+"term": "visa waiver",
+"level": "C1",
+"pos": "n",
+"definition_en": "an exemption from a requirement to obtain a visa"
+},
+{
+"id": "diplomacy-0272",
+"term": "travel advisory",
+"level": "B2",
+"pos": "n",
+"definition_en": "official advice about risks of travel to a place"
+},
+{
+"id": "diplomacy-0273",
+"term": "border crossing",
+"level": "B2",
+"pos": "n",
+"definition_en": "a place or act of passing from one country into another"
+},
+{
+"id": "diplomacy-0274",
+"term": "cross-border cooperation",
+"level": "B2",
+"pos": "n",
+"definition_en": "cooperation between authorities or communities across a border"
+},
+{
+"id": "diplomacy-0275",
+"term": "international organization",
+"level": "B2",
+"pos": "n",
+"definition_en": "an institution created by states to pursue shared purposes"
+},
+{
+"id": "diplomacy-0276",
+"term": "intergovernmental organization",
+"level": "C1",
+"pos": "n",
+"definition_en": "an organization whose members are governments"
+},
+{
+"id": "diplomacy-0277",
+"term": "United Nations",
+"level": "B2",
+"pos": "n",
+"definition_en": "the international organization founded to promote peace and cooperation"
+},
+{
+"id": "diplomacy-0278",
+"term": "Security Council",
+"level": "B2",
+"pos": "n",
+"definition_en": "the UN body responsible for primary international peace and security duties"
+},
+{
+"id": "diplomacy-0279",
+"term": "General Assembly",
+"level": "B2",
+"pos": "n",
+"definition_en": "the main deliberative body of the United Nations"
+},
+{
+"id": "diplomacy-0280",
+"term": "secretary-general",
+"level": "B2",
+"pos": "n",
+"definition_en": "the chief administrative and representative official of an organization"
+},
+{
+"id": "diplomacy-0281",
+"term": "regional organization",
+"level": "B2",
+"pos": "n",
+"definition_en": "an organization formed by states of a particular region"
+},
+{
+"id": "diplomacy-0282",
+"term": "non-governmental organization",
+"level": "B2",
+"pos": "n",
+"definition_en": "an independent organization that is not part of a government"
+},
+{
+"id": "diplomacy-0283",
+"term": "civil society",
+"level": "B2",
+"pos": "n",
+"definition_en": "organizations and groups outside government and business"
+},
+{
+"id": "diplomacy-0284",
+"term": "stakeholder",
+"level": "B2",
+"pos": "n",
+"definition_en": "a person or group affected by or interested in an issue"
+},
+{
+"id": "diplomacy-0285",
+"term": "non-state actor",
+"level": "C1",
+"pos": "n",
+"definition_en": "an influential participant that is not a sovereign state"
+},
+{
+"id": "diplomacy-0286",
+"term": "international community",
+"level": "B2",
+"pos": "n",
+"definition_en": "states and organizations considered collectively"
+},
+{
+"id": "diplomacy-0287",
+"term": "observer mission",
+"level": "C1",
+"pos": "n",
+"definition_en": "a mission that observes events and reports without executive authority"
+},
+{
+"id": "diplomacy-0288",
+"term": "fact-finding mission",
+"level": "C1",
+"pos": "n",
+"definition_en": "a mission sent to establish and report facts about a situation"
+},
+{
+"id": "diplomacy-0289",
+"term": "good offices mission",
+"level": "C1",
+"pos": "n",
+"definition_en": "a mission intended to help parties begin or resume dialogue"
+},
+{
+"id": "diplomacy-0290",
+"term": "special envoy",
+"level": "B2",
+"pos": "n",
+"definition_en": "a representative appointed for a particular diplomatic task"
+},
+{
+"id": "diplomacy-0291",
+"term": "peace envoy",
+"level": "B2",
+"pos": "n",
+"definition_en": "a representative tasked with supporting peace negotiations"
+},
+{
+"id": "diplomacy-0292",
+"term": "crisis hotline",
+"level": "B2",
+"pos": "n",
+"definition_en": "a direct communication link for urgent contact between governments"
+},
+{
+"id": "diplomacy-0293",
+"term": "early warning",
+"level": "B2",
+"pos": "n",
+"definition_en": "information or analysis indicating a developing risk or crisis"
+},
+{
+"id": "diplomacy-0294",
+"term": "de-escalation",
+"level": "C1",
+"pos": "n",
+"definition_en": "the reduction of tension or intensity in a dispute"
+},
+{
+"id": "diplomacy-0295",
+"term": "escalation",
+"level": "B2",
+"pos": "n",
+"definition_en": "an increase in the seriousness or intensity of a dispute"
+},
+{
+"id": "diplomacy-0296",
+"term": "deterrence",
+"level": "C1",
+"pos": "n",
+"definition_en": "the prevention of action by threatening unacceptable consequences"
+},
+{
+"id": "diplomacy-0297",
+"term": "reassurance",
+"level": "C1",
+"pos": "n",
+"definition_en": "action intended to reduce another party's fear or uncertainty"
+},
+{
+"id": "diplomacy-0298",
+"term": "strategic communication",
+"level": "C1",
+"pos": "n",
+"definition_en": "planned communication used to achieve policy objectives"
+},
+{
+"id": "diplomacy-0299",
+"term": "misinformation",
+"level": "B2",
+"pos": "n",
+"definition_en": "false or inaccurate information spread without necessarily intending harm"
+},
+{
+"id": "diplomacy-0300",
+"term": "disinformation",
+"level": "C1",
+"pos": "n",
+"definition_en": "deliberately false information spread to deceive"
+},
+{
+"id": "diplomacy-0301",
+"term": "narrative",
+"level": "B2",
+"pos": "n",
+"definition_en": "a structured account used to explain events or promote a viewpoint"
+},
+{
+"id": "diplomacy-0302",
+"term": "propaganda",
+"level": "B2",
+"pos": "n",
+"definition_en": "information designed to influence opinion, often misleadingly"
+},
+{
+"id": "diplomacy-0303",
+"term": "information warfare",
+"level": "C1",
+"pos": "n",
+"definition_en": "the use of information and communication to gain advantage in conflict"
+},
+{
+"id": "diplomacy-0304",
+"term": "cyber diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic engagement concerning cyberspace and digital security"
+},
+{
+"id": "diplomacy-0305",
+"term": "cybersecurity",
+"level": "B2",
+"pos": "n",
+"definition_en": "protection of digital systems and information from attack or misuse"
+},
+{
+"id": "diplomacy-0306",
+"term": "climate diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "negotiation among states on climate-related commitments and interests"
+},
+{
+"id": "diplomacy-0307",
+"term": "energy diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic activity concerning energy supply, trade, and security"
+},
+{
+"id": "diplomacy-0308",
+"term": "water diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "negotiation and cooperation over shared water resources"
+},
+{
+"id": "diplomacy-0309",
+"term": "resource diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "diplomatic engagement concerning access to and management of resources"
+},
+{
+"id": "diplomacy-0310",
+"term": "migration diplomacy",
+"level": "C1",
+"pos": "n",
+"definition_en": "international negotiation and cooperation concerning migration"
+}
+]
+}

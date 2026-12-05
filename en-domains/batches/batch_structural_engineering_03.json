@@ -1,0 +1,721 @@
+{
+"domain": "structural_engineering",
+"batch": 3,
+"of": 3,
+"terms": [
+{
+"id": "structural_engineering-0209",
+"term": "beam-column",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a member subjected to combined axial force and bending"
+},
+{
+"id": "structural_engineering-0210",
+"term": "cantilever",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a member fixed at one end and free at the other"
+},
+{
+"id": "structural_engineering-0211",
+"term": "simply supported beam",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a beam supported by idealized pin and roller supports"
+},
+{
+"id": "structural_engineering-0212",
+"term": "continuous beam",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a beam extending over more than two supports"
+},
+{
+"id": "structural_engineering-0213",
+"term": "arch",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a curved structure that carries loads mainly through compression"
+},
+{
+"id": "structural_engineering-0214",
+"term": "cable",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a flexible tension member"
+},
+{
+"id": "structural_engineering-0215",
+"term": "suspension bridge",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a bridge whose deck is suspended from main cables"
+},
+{
+"id": "structural_engineering-0216",
+"term": "cable-stayed bridge",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a bridge whose deck is supported by cables connected directly to towers"
+},
+{
+"id": "structural_engineering-0217",
+"term": "deck",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the roadway or floor surface carried by a bridge or structure"
+},
+{
+"id": "structural_engineering-0218",
+"term": "expansion joint",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a joint allowing movement from temperature or other effects"
+},
+{
+"id": "structural_engineering-0219",
+"term": "construction joint",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a planned interface between separate concrete placements"
+},
+{
+"id": "structural_engineering-0220",
+"term": "movement joint",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a joint provided to accommodate dimensional movement"
+},
+{
+"id": "structural_engineering-0221",
+"term": "waterproofing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a layer or treatment that limits water penetration"
+},
+{
+"id": "structural_engineering-0222",
+"term": "durability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to retain required performance over time"
+},
+{
+"id": "structural_engineering-0223",
+"term": "serviceability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "performance under normal use, including deflection and cracking limits"
+},
+{
+"id": "structural_engineering-0224",
+"term": "ultimate limit state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a design condition associated with collapse or loss of safety"
+},
+{
+"id": "structural_engineering-0225",
+"term": "serviceability limit state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a design condition associated with unacceptable use or appearance"
+},
+{
+"id": "structural_engineering-0226",
+"term": "factor of safety",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a ratio comparing resistance with the relevant demand"
+},
+{
+"id": "structural_engineering-0227",
+"term": "limit state",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a condition beyond which a specified performance requirement is not met"
+},
+{
+"id": "structural_engineering-0228",
+"term": "code",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a set of rules and requirements for design or construction"
+},
+{
+"id": "structural_engineering-0229",
+"term": "specification",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a written requirement for materials, workmanship, or performance"
+},
+{
+"id": "structural_engineering-0230",
+"term": "quality control",
+"level": "B2",
+"pos": "noun",
+"definition_en": "procedures used to check and maintain construction quality"
+},
+{
+"id": "structural_engineering-0231",
+"term": "inspection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "systematic examination of materials, work, or structural condition"
+},
+{
+"id": "structural_engineering-0232",
+"term": "non-destructive testing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "testing that evaluates material or structure without damaging it"
+},
+{
+"id": "structural_engineering-0233",
+"term": "condition assessment",
+"level": "C1",
+"pos": "noun",
+"definition_en": "evaluation of a structure's current state and performance"
+},
+{
+"id": "structural_engineering-0234",
+"term": "retrofit",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an alteration that improves an existing structure's performance"
+},
+{
+"id": "structural_engineering-0235",
+"term": "strengthening",
+"level": "B2",
+"pos": "noun",
+"definition_en": "work that increases the resistance or capacity of a structure"
+},
+{
+"id": "structural_engineering-0236",
+"term": "rehabilitation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "repair or improvement that restores useful structural performance"
+},
+{
+"id": "structural_engineering-0237",
+"term": "repair",
+"level": "B2",
+"pos": "noun",
+"definition_en": "work that restores a damaged or defective component"
+},
+{
+"id": "structural_engineering-0238",
+"term": "maintenance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "planned work that preserves performance and condition"
+},
+{
+"id": "structural_engineering-0239",
+"term": "structural health monitoring",
+"level": "C1",
+"pos": "noun",
+"definition_en": "continuous or repeated measurement used to assess structural behavior"
+},
+{
+"id": "structural_engineering-0240",
+"term": "crack width",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the measured opening of a crack"
+},
+{
+"id": "structural_engineering-0241",
+"term": "settlement",
+"level": "B2",
+"pos": "noun",
+"definition_en": "downward movement of a foundation or supporting ground"
+},
+{
+"id": "structural_engineering-0242",
+"term": "differential settlement",
+"level": "C1",
+"pos": "noun",
+"definition_en": "unequal settlement between parts of a structure"
+},
+{
+"id": "structural_engineering-0243",
+"term": "soil bearing capacity",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pressure soil can support under specified conditions"
+},
+{
+"id": "structural_engineering-0244",
+"term": "liquefaction",
+"level": "C1",
+"pos": "noun",
+"definition_en": "loss of soil strength caused by cyclic loading and excess pore pressure"
+},
+{
+"id": "structural_engineering-0245",
+"term": "slope stability",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the resistance of a soil or rock slope to sliding"
+},
+{
+"id": "structural_engineering-0246",
+"term": "geotechnical investigation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "field and laboratory study of ground conditions for design"
+},
+{
+"id": "structural_engineering-0247",
+"term": "excavation",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the act or space of removing soil or rock"
+},
+{
+"id": "structural_engineering-0248",
+"term": "shoring",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary support provided to an excavation or structure"
+},
+{
+"id": "structural_engineering-0249",
+"term": "scaffolding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a temporary framework supporting workers and materials"
+},
+{
+"id": "structural_engineering-0250",
+"term": "falsework",
+"level": "C1",
+"pos": "noun",
+"definition_en": "temporary supports for a permanent structure during construction"
+},
+{
+"id": "structural_engineering-0251",
+"term": "erection",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the assembly and placement of structural components"
+},
+{
+"id": "structural_engineering-0252",
+"term": "sequence",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the planned order of construction operations"
+},
+{
+"id": "structural_engineering-0253",
+"term": "survey",
+"level": "B2",
+"pos": "noun",
+"definition_en": "measurement of positions, dimensions, or levels on a site"
+},
+{
+"id": "structural_engineering-0254",
+"term": "as-built",
+"level": "C1",
+"pos": "adjective",
+"definition_en": "describing the completed work as actually constructed"
+},
+{
+"id": "structural_engineering-0255",
+"term": "tolerance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the permitted variation from a specified dimension or condition"
+},
+{
+"id": "structural_engineering-0256",
+"term": "camber",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a deliberate curvature or upward offset provided in a member"
+},
+{
+"id": "structural_engineering-0257",
+"term": "clear span",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the unobstructed distance between supports"
+},
+{
+"id": "structural_engineering-0258",
+"term": "effective length",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the equivalent length used to assess member buckling"
+},
+{
+"id": "structural_engineering-0259",
+"term": "unbraced length",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the length over which a member lacks lateral restraint"
+},
+{
+"id": "structural_engineering-0260",
+"term": "fire resistance",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the ability to maintain required performance during fire exposure"
+},
+{
+"id": "structural_engineering-0261",
+"term": "thermal expansion",
+"level": "B2",
+"pos": "noun",
+"definition_en": "increase in dimension caused by temperature rise"
+},
+{
+"id": "structural_engineering-0262",
+"term": "wind tunnel",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a facility used to study airflow and wind effects on models"
+},
+{
+"id": "structural_engineering-0263",
+"term": "windward",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "facing the direction from which wind approaches"
+},
+{
+"id": "structural_engineering-0264",
+"term": "leeward",
+"level": "B2",
+"pos": "adjective",
+"definition_en": "sheltered from or facing away from the prevailing wind"
+},
+{
+"id": "structural_engineering-0265",
+"term": "vortex shedding",
+"level": "C1",
+"pos": "noun",
+"definition_en": "alternating release of vortices that can cause oscillating force"
+},
+{
+"id": "structural_engineering-0266",
+"term": "fatigue life",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the number of cycles a component can withstand before fatigue failure"
+},
+{
+"id": "structural_engineering-0267",
+"term": "corrosion allowance",
+"level": "C1",
+"pos": "noun",
+"definition_en": "extra material provided to tolerate expected corrosion"
+},
+{
+"id": "structural_engineering-0268",
+"term": "protective coating",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a surface layer applied to reduce deterioration"
+},
+{
+"id": "structural_engineering-0269",
+"term": "masonry",
+"level": "B2",
+"pos": "noun",
+"definition_en": "construction using units such as brick, block, or stone"
+},
+{
+"id": "structural_engineering-0270",
+"term": "brickwork",
+"level": "B2",
+"pos": "noun",
+"definition_en": "masonry made primarily from bricks"
+},
+{
+"id": "structural_engineering-0271",
+"term": "concrete block",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a manufactured masonry unit made from concrete"
+},
+{
+"id": "structural_engineering-0272",
+"term": "stonework",
+"level": "B2",
+"pos": "noun",
+"definition_en": "construction made from natural or cut stone"
+},
+{
+"id": "structural_engineering-0273",
+"term": "rubble",
+"level": "B2",
+"pos": "noun",
+"definition_en": "rough broken stone or masonry fragments"
+},
+{
+"id": "structural_engineering-0274",
+"term": "unit masonry",
+"level": "C1",
+"pos": "noun",
+"definition_en": "masonry assembled from separate standardized units"
+},
+{
+"id": "structural_engineering-0275",
+"term": "bond",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the arrangement or interlocking pattern of masonry units"
+},
+{
+"id": "structural_engineering-0276",
+"term": "masonry bond",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the pattern by which masonry units are laid and connected"
+},
+{
+"id": "structural_engineering-0277",
+"term": "masonry veneer",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a non-load-bearing masonry facing attached to a backing wall"
+},
+{
+"id": "structural_engineering-0278",
+"term": "architrave",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the lowest main beam of a classical entablature or a trim around an opening"
+},
+{
+"id": "structural_engineering-0279",
+"term": "facade",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the external face of a building"
+},
+{
+"id": "structural_engineering-0280",
+"term": "parapet",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a low protective wall at a roof edge or bridge side"
+},
+{
+"id": "structural_engineering-0281",
+"term": "coping",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a cap or top course protecting a wall from weather"
+},
+{
+"id": "structural_engineering-0282",
+"term": "vault",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a roof or ceiling formed by an arch or series of arches"
+},
+{
+"id": "structural_engineering-0283",
+"term": "dome",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a curved roof or shell spanning an area"
+},
+{
+"id": "structural_engineering-0284",
+"term": "shell",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a thin curved structural surface carrying loads through its shape"
+},
+{
+"id": "structural_engineering-0285",
+"term": "folded plate",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a structure made from connected flat plates arranged at angles"
+},
+{
+"id": "structural_engineering-0286",
+"term": "space truss",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a three-dimensional truss carrying loads through spatial action"
+},
+{
+"id": "structural_engineering-0287",
+"term": "membrane structure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a structure that carries load primarily through tension in a thin surface"
+},
+{
+"id": "structural_engineering-0288",
+"term": "fabric structure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a lightweight structure using tensioned fabric as a primary surface"
+},
+{
+"id": "structural_engineering-0289",
+"term": "geodesic dome",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a dome formed from a network of short straight members"
+},
+{
+"id": "structural_engineering-0290",
+"term": "modular construction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "construction using prefabricated units assembled on site"
+},
+{
+"id": "structural_engineering-0291",
+"term": "prefabrication",
+"level": "B2",
+"pos": "noun",
+"definition_en": "manufacture of components before delivery to the construction site"
+},
+{
+"id": "structural_engineering-0292",
+"term": "off-site fabrication",
+"level": "C1",
+"pos": "noun",
+"definition_en": "production of building components away from their final location"
+},
+{
+"id": "structural_engineering-0293",
+"term": "building information modeling",
+"level": "C1",
+"pos": "noun",
+"definition_en": "digital representation and management of building information"
+},
+{
+"id": "structural_engineering-0294",
+"term": "shop drawing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a detailed fabrication or installation drawing"
+},
+{
+"id": "structural_engineering-0295",
+"term": "erection drawing",
+"level": "C1",
+"pos": "noun",
+"definition_en": "a drawing showing how structural components are assembled"
+},
+{
+"id": "structural_engineering-0296",
+"term": "structural drawing",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a drawing showing the structural arrangement and requirements"
+},
+{
+"id": "structural_engineering-0297",
+"term": "schedule",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a tabulated list of members, materials, or work activities"
+},
+{
+"id": "structural_engineering-0298",
+"term": "bill of quantities",
+"level": "B2",
+"pos": "noun",
+"definition_en": "a measured list of work items and quantities for a project"
+},
+{
+"id": "structural_engineering-0299",
+"term": "constructability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the extent to which a design can be built efficiently and safely"
+},
+{
+"id": "structural_engineering-0300",
+"term": "buildability",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the practical ease of constructing a design"
+},
+{
+"id": "structural_engineering-0301",
+"term": "risk",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the possibility of an unwanted event affecting structural performance"
+},
+{
+"id": "structural_engineering-0302",
+"term": "robustness",
+"level": "C1",
+"pos": "noun",
+"definition_en": "the ability to withstand local damage without disproportionate collapse"
+},
+{
+"id": "structural_engineering-0303",
+"term": "progressive collapse",
+"level": "C1",
+"pos": "noun",
+"definition_en": "spread of failure from an initial local damage"
+},
+{
+"id": "structural_engineering-0304",
+"term": "design life",
+"level": "B2",
+"pos": "noun",
+"definition_en": "the period for which a structure is intended to perform"
+},
+{
+"id": "structural_engineering-0305",
+"term": "overturning",
+"level": "B2",
+"pos": "noun",
+"definition_en": "rotation of a structure or component about an edge or support"
+},
+{
+"id": "structural_engineering-0306",
+"term": "sliding",
+"level": "B2",
+"pos": "noun",
+"definition_en": "movement along a contact surface caused by insufficient resistance"
+},
+{
+"id": "structural_engineering-0307",
+"term": "uplift",
+"level": "B2",
+"pos": "noun",
+"definition_en": "an upward force or movement acting on a structure"
+},
+{
+"id": "structural_engineering-0308",
+"term": "bearing pressure",
+"level": "C1",
+"pos": "noun",
+"definition_en": "contact pressure transferred between a support and a member"
+},
+{
+"id": "structural_engineering-0309",
+"term": "contact stress",
+"level": "C1",
+"pos": "noun",
+"definition_en": "localized stress where two bodies touch"
+},
+{
+"id": "structural_engineering-0310",
+"term": "friction",
+"level": "B2",
+"pos": "noun",
+"definition_en": "resistance to sliding between contacting surfaces"
+}
+]
+}
